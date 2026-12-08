@@ -1,4 +1,4 @@
-package com.khmerculture.api.record;
+package com.khmerculture.api.record.model;
 
 import com.fasterxml.jackson.annotation.JsonCreator;
 import com.fasterxml.jackson.annotation.JsonValue;
@@ -6,6 +6,7 @@ import java.util.Arrays;
 import java.util.Locale;
 import java.util.stream.Collectors;
 
+/** Kind of cultural heritage a record describes. Written as lowercase text in JSON and the database. */
 public enum Category {
     FESTIVAL,
     FOOD,
@@ -30,11 +31,15 @@ public enum Category {
                 }
             }
         }
-        throw new IllegalArgumentException(
-                "Unknown category '" + value + "'. Allowed: " + allowedValues());
+        throw new IllegalArgumentException("Unknown category '" + value + "'. Allowed: " + allowedValues());
     }
 
     public static String allowedValues() {
         return Arrays.stream(values()).map(Category::value).collect(Collectors.joining(", "));
+    }
+
+    @Override
+    public String toString() {
+        return value();
     }
 }

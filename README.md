@@ -21,6 +21,31 @@ Run the tests with:
 mvn test
 ```
 
+## Project structure
+
+```text
+src/main/java/com/khmerculture/api
+├── KhmerCultureApplication.java   Entry point
+├── common/                        Shared by all features
+│   ├── ApiError.java              JSON body for every error response
+│   ├── GlobalExceptionHandler.java Maps exceptions to HTTP status + ApiError
+│   ├── NotFoundException.java     Thrown for missing resources (404)
+│   └── PageResponse.java          Paged list response
+├── config/                        CORS settings
+├── health/                        GET /health
+└── record/                        Cultural heritage records
+    ├── controller/                HTTP routes; no business logic
+    ├── dto/                       Request bodies and their validation
+    ├── model/                     Category, CultureRecord, search criteria
+    ├── repository/                SQL for the records table
+    ├── service/                   Business rules (not-found, paging)
+    └── seed/                      Loads sample data into an empty database
+```
+
+A request flows **controller → service → repository**. Controllers only map
+HTTP to service calls, services hold the rules, and repositories hold the SQL.
+Tests mirror the same packages under `src/test/java`.
+
 ## Configuration
 
 | Variable | Default | Purpose |

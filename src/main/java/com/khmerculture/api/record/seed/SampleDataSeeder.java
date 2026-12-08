@@ -1,7 +1,9 @@
-package com.khmerculture.api.record;
+package com.khmerculture.api.record.seed;
 
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.khmerculture.api.record.dto.RecordRequest;
+import com.khmerculture.api.record.service.RecordService;
 import java.io.IOException;
 import java.io.InputStream;
 import java.util.List;
@@ -13,7 +15,10 @@ import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.core.io.ClassPathResource;
 import org.springframework.stereotype.Component;
 
-/** Loads sample-records.json into the database on startup, but only when it has no records yet. */
+/**
+ * Adds the records from {@value #SAMPLE_FILE} on startup when the database is empty.
+ * Turn it off with {@code SEED_SAMPLE_DATA=false}.
+ */
 @Component
 @ConditionalOnProperty(name = "app.seed-sample-data", havingValue = "true", matchIfMissing = true)
 public class SampleDataSeeder implements ApplicationRunner {
@@ -22,25 +27,25 @@ public class SampleDataSeeder implements ApplicationRunner {
 
     private static final Logger log = LoggerFactory.getLogger(SampleDataSeeder.class);
 
-    private final RecordRepository repository;
+    private final RecordService recordService;
     private final ObjectMapper objectMapper;
 
-    public SampleDataSeeder(RecordRepository repository, ObjectMapper objectMapper) {
-        this.repository = repository;
+    public SampleDataSeeder(RecordService recordService, ObjectMapper objectMapper) {
+        this.recordService = recordService;
         this.objectMapper = objectMapper;
     }
 
     @Override
     public void run(ApplicationArguments args) throws IOException {
-        if (repository.count() > 0) {
+        if (!recordService.isEmpty()) {
             return;
         }
-        List<RecordRequest> samples = loadSamples(objectMapper);
-        samples.forEach(repository::insert);
+        List<RecordRequest> samples = loadSamples();
+        samples.forEach(recordService::create);
         log.info("Database was empty; added {} sample records", samples.size());
     }
 
-    static List<RecordRequest> loadSamples(ObjectMapper objectMapper) throws IOException {
+    List<RecordRequest> loadSamples() throws IOException {
         try (InputStream in = new ClassPathResource(SAMPLE_FILE).getInputStream()) {
             return objectMapper.readValue(in, new TypeReference<>() { });
         }
