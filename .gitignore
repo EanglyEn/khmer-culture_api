@@ -1,0 +1,6 @@
+target/
+culture.db
+culture.db-*
+*.iml
+.idea/
+.vscode/

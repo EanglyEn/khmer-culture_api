@@ -1,0 +1,88 @@
+# Khmer Culture API
+
+A Java 17 and Spring Boot REST API for Khmer cultural heritage records. It
+stores festivals, food, crafts, dance, music, sites, customs, and other records
+in SQLite.
+
+## Run locally
+
+Install Java 17+ and Maven 3.6.3+, then run:
+
+```bash
+mvn spring-boot:run
+```
+
+The API listens at `http://localhost:8080`. The SQLite database is created as
+`culture.db` in the project directory.
+
+Run the tests with:
+
+```bash
+mvn test
+```
+
+## Configuration
+
+| Variable | Default | Purpose |
+| --- | --- | --- |
+| `DATABASE_URL` | `jdbc:sqlite:./culture.db` | JDBC URL for the SQLite database |
+| `CORS_ORIGINS` | `http://localhost:3000,http://localhost:5173` | Comma-separated frontend origins |
+| `SEED_SAMPLE_DATA` | `true` | Add sample records when the database is empty |
+
+## Sample data
+
+On startup, if the database has no records, the API adds 18 sample records
+from [`sample-records.json`](src/main/resources/sample-records.json). They
+cover every category, for example Khmer New Year, Fish Amok, Hol silk, Apsara
+dance, Chapei Dang Veng, and Angkor Wat, and their tags include the Khmer name.
+A database that already has records is left unchanged. To start with an empty
+database instead, set `SEED_SAMPLE_DATA=false`. To reload the samples, stop the
+API, delete `culture.db`, and start it again.
+
+## Routes
+
+| Method | Route | Description |
+| --- | --- | --- |
+| GET | `/health` | Health check |
+| GET | `/api/v1/records` | List/search; supports `q`, `category`, `province`, `limit`, `offset` |
+| GET | `/api/v1/records/{id}` | Get one record |
+| POST | `/api/v1/records` | Create a record |
+| PUT | `/api/v1/records/{id}` | Replace a record |
+| DELETE | `/api/v1/records/{id}` | Delete a record |
+
+Categories: `festival`, `food`, `craft`, `dance`, `music`, `site`, `custom`,
+and `other`.
+
+Example create request:
+
+```json
+{
+  "title": "Khmer New Year",
+  "category": "festival",
+  "description": "A traditional celebration marking the Khmer New Year.",
+  "province": "Phnom Penh",
+  "tags": ["new year", "tradition"]
+}
+```
+
+`title` and `category` are required; `description`, `province`, and `tags` are
+optional. A successful create returns `201 Created` with the stored record
+(including `id`, `createdAt`, and `updatedAt`) and a `Location` header.
+
+### Listing and search
+
+- `q` matches title, description, province, and tags (substring match).
+- `category` filters by exact category; `province` matches ignoring case.
+- `limit` defaults to 20 (1–100); `offset` defaults to 0.
+
+```json
+{ "items": [ ... ], "total": 42, "limit": 20, "offset": 0 }
+```
+
+### Errors
+
+Errors return JSON with a message and any details, for example a `400`:
+
+```json
+{ "error": "Validation failed", "details": ["title: must not be blank"] }
+```

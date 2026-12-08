@@ -1,0 +1,118 @@
+[
+  {
+    "title": "Khmer New Year (Choul Chnam Thmey)",
+    "category": "festival",
+    "description": "Three-day celebration in mid-April marking the end of the harvest season. Families visit pagodas, build sand stupas, splash water and flour, and play traditional games such as Bos Angkunh and Chol Chhoung. The three days are Maha Songkran, Virak Vanabat, and Virak Loeung Sak.",
+    "tags": ["ចូលឆ្នាំថ្មី", "new year", "april", "tradition"]
+  },
+  {
+    "title": "Water Festival (Bon Om Touk)",
+    "category": "festival",
+    "description": "Held at the full moon of the Khmer month of Kadeuk (October or November), when the Tonle Sap river reverses its flow. Long dragon boats race on the river in Phnom Penh, followed by illuminated floats, fireworks, and Ak Ambok, a ceremony of eating pounded rice under the moon.",
+    "province": "Phnom Penh",
+    "tags": ["បុណ្យអុំទូក", "boat racing", "tonle sap", "full moon"]
+  },
+  {
+    "title": "Pchum Ben",
+    "category": "festival",
+    "description": "Fifteen-day ancestor festival in September or October. Families bring food to monks at pagodas, and in the early morning throw balls of sticky rice (bay ben) to feed the spirits of relatives who may be wandering without offerings.",
+    "tags": ["ភ្ជុំបិណ្ឌ", "ancestors", "pagoda", "buddhism"]
+  },
+  {
+    "title": "Fish Amok (Amok Trey)",
+    "category": "food",
+    "description": "Freshwater fish steamed in a banana-leaf cup with coconut milk, egg, and kroeung, a pounded paste of lemongrass, galangal, turmeric, and kaffir lime. It is traditionally layered with slok ngor (noni) leaves and topped with thick coconut cream.",
+    "tags": ["អាម៉ុក", "fish", "curry", "coconut", "kroeung"]
+  },
+  {
+    "title": "Num Banh Chok",
+    "category": "food",
+    "description": "Fresh fermented rice noodles served with a green fish gravy made from kroeung and topped with raw banana flower, cucumber, long beans, and herbs. A popular breakfast sold by street vendors across the country.",
+    "tags": ["នំបញ្ចុក", "noodles", "breakfast", "street food"]
+  },
+  {
+    "title": "Prahok",
+    "category": "food",
+    "description": "Salted, fermented fish paste made after the annual fish migration from the Tonle Sap. It flavours soups, dips, and stir-fries and is eaten grilled in banana leaves (prahok ang) or as a dip with fresh vegetables (prahok ktis).",
+    "tags": ["ប្រហុក", "fermented", "fish", "tonle sap"]
+  },
+  {
+    "title": "Hol Silk Weaving",
+    "category": "craft",
+    "description": "Weft ikat silk in which threads are tied and dyed before weaving so the pattern appears as the cloth is made. Hol cloth is worn as sampot at ceremonies, and Takeo province is known for its weaving villages.",
+    "province": "Takeo",
+    "tags": ["ហូល", "silk", "ikat", "textile", "sampot"]
+  },
+  {
+    "title": "Kampong Chhnang Pottery",
+    "category": "craft",
+    "description": "Earthenware cooking pots, water jars, and stoves shaped by hand in villages such as Andong Russei, traditionally by women walking around the pot instead of using a wheel. The province's name means \"port of pots\".",
+    "province": "Kampong Chhnang",
+    "tags": ["pottery", "clay", "handmade"]
+  },
+  {
+    "title": "Krama",
+    "category": "craft",
+    "description": "Checked cotton scarf woven on hand looms and used every day as a head covering, sun shade, towel, sling for babies, or belt. It is one of the most recognisable symbols of Cambodian identity.",
+    "tags": ["ក្រមា", "scarf", "cotton", "weaving"]
+  },
+  {
+    "title": "Apsara Dance (Robam Tep Apsara)",
+    "category": "dance",
+    "description": "Classical court dance whose costumes and gestures are drawn from the celestial dancers carved on Angkor's temple walls. Part of the Royal Ballet of Cambodia, which UNESCO recognises as intangible cultural heritage.",
+    "province": "Phnom Penh",
+    "tags": ["របាំអប្សរា", "royal ballet", "classical", "unesco"]
+  },
+  {
+    "title": "Lakhon Khol",
+    "category": "dance",
+    "description": "Masked dance-drama performed by men that tells episodes of the Reamker, the Khmer Ramayana. The troupe of Wat Svay Andet keeps the tradition alive, and UNESCO listed it as heritage in need of urgent safeguarding in 2018.",
+    "province": "Kandal",
+    "tags": ["ល្ខោនខោល", "masked dance", "reamker", "unesco"]
+  },
+  {
+    "title": "Chapei Dang Veng",
+    "category": "music",
+    "description": "Long-necked, two-stringed lute that accompanies a singer who improvises verses mixing Buddhist teaching, social commentary, and humour. UNESCO listed it as heritage in need of urgent safeguarding in 2016.",
+    "tags": ["ចាប៉ីដងវែង", "lute", "storytelling", "unesco"]
+  },
+  {
+    "title": "Pinpeat Ensemble",
+    "category": "music",
+    "description": "Orchestra of percussion and wind instruments that accompanies court dance, masked theatre, shadow puppetry, and religious ceremonies. Its instruments include the roneat (xylophone), kong vong (circle of gongs), sralai (oboe), and skor thom (drums).",
+    "tags": ["ពិណពាទ្យ", "orchestra", "roneat", "ceremony"]
+  },
+  {
+    "title": "Angkor Wat",
+    "category": "site",
+    "description": "Temple built in the early 12th century under King Suryavarman II and dedicated to Vishnu, later becoming a Buddhist site. It is the largest religious monument in the world, appears on the national flag, and is part of the Angkor UNESCO World Heritage Site.",
+    "province": "Siem Reap",
+    "tags": ["អង្គរវត្ត", "temple", "angkor", "unesco"]
+  },
+  {
+    "title": "Preah Vihear Temple",
+    "category": "site",
+    "description": "Temple dedicated to Shiva and built mostly in the 11th century on a cliff of the Dangrek Mountains, with a series of gopuras climbing toward the summit. Inscribed as a UNESCO World Heritage Site in 2008.",
+    "province": "Preah Vihear",
+    "tags": ["ប្រាសាទព្រះវិហារ", "temple", "mountain", "unesco"]
+  },
+  {
+    "title": "Sampeah Greeting",
+    "category": "custom",
+    "description": "Greeting made by pressing the palms together in front of the body with a slight bow. The higher the hands are held, the more respect is shown: chest level for peers, face level for elders, and forehead level for monks and the king.",
+    "tags": ["សំពះ", "greeting", "respect", "etiquette"]
+  },
+  {
+    "title": "Sbek Thom",
+    "category": "other",
+    "description": "Large shadow theatre in which performers dance with big leather puppets in front of a lit screen while a narrator and a Pinpeat ensemble tell the Reamker. UNESCO recognises it as intangible cultural heritage.",
+    "province": "Siem Reap",
+    "tags": ["ស្បែកធំ", "shadow puppets", "reamker", "unesco"]
+  },
+  {
+    "title": "Kun Lbokator",
+    "category": "other",
+    "description": "Traditional Khmer martial art using strikes, kicks, locks, and weapons, with movements inspired by animals. UNESCO inscribed it as intangible cultural heritage in 2022.",
+    "tags": ["ល្បុក្កតោ", "martial art", "bokator", "unesco"]
+  }
+]

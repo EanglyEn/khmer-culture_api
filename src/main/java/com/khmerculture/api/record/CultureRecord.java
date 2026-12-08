@@ -1,0 +1,15 @@
+package com.khmerculture.api.record;
+
+import java.time.Instant;
+import java.util.List;
+
+public record CultureRecord(
+        long id,
+        String title,
+        Category category,
+        String description,
+        String province,
+        List<String> tags,
+        Instant createdAt,
+        Instant updatedAt) {
+}
