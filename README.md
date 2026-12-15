@@ -79,7 +79,20 @@ API, delete `culture.db`, and start it again.
 | GET | `/api/v1/provinces` | Provinces in use with record counts, most first |
 | GET | `/api/v1/tags` | Tags in use with record counts, most first |
 
+| GET | `/api/v1/items` | All cultural items for the apps; supports `q`, `category`, `featured` |
+| GET | `/api/v1/items/{id}` | One item, e.g. `angkor_wat` (id ignores case) |
+| GET | `/api/v1/items/categories` | The 10 item categories with English/Khmer names and counts |
+
 The three browse routes return a list of `{ "name": "...", "count": 3 }`.
+
+### Items for the apps
+
+The Android app (`khmer_calture`) and Flutter app (`khmer_calture_flutter`) have no content of
+their own: they load all 43 items from `/api/v1/items` at startup, in the JSON shape of
+[`culture-items.json`](src/main/resources/culture-items.json). That file fills the `items` table
+the first time the API starts; after that the database is the source. Categories are
+`ARCHITECTURE`, `DANCE`, `FINE_ARTS`, `CLOTHING`, `FESTIVALS`, `CUISINE`, `INSTRUMENTS`,
+`MARTIAL_ARTS`, `LITERATURE` and `BELIEFS`.
 `/records/random` returns `404` when no record matches.
 
 Categories: `festival`, `food`, `craft`, `dance`, `music`, `site`, `custom`,
