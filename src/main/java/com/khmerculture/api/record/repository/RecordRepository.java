@@ -5,12 +5,15 @@ import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.khmerculture.api.record.model.Category;
 import com.khmerculture.api.record.model.CultureRecord;
+import com.khmerculture.api.record.model.NameCount;
 import com.khmerculture.api.record.model.RecordData;
 import com.khmerculture.api.record.model.RecordSearch;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.time.Instant;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.Optional;
 import org.springframework.jdbc.core.namedparam.MapSqlParameterSource;
 import org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate;
@@ -53,6 +56,53 @@ public class RecordRepository {
         return jdbc.query("SELECT * FROM records WHERE id = :id", new MapSqlParameterSource("id", id), this::mapRow)
                 .stream()
                 .findFirst();
+    }
+
+    public Optional<CultureRecord> findRandom(Category category) {
+        MapSqlParameterSource params = new MapSqlParameterSource();
+        String where = "";
+        if (category != null) {
+            where = " WHERE category = :category";
+            params.addValue("category", category.value());
+        }
+        return jdbc.query("SELECT * FROM records" + where + " ORDER BY RANDOM() LIMIT 1", params, this::mapRow)
+                .stream()
+                .findFirst();
+    }
+
+    /** Record count per category value; categories with no records are absent. */
+    public Map<String, Long> countByCategory() {
+        Map<String, Long> counts = new HashMap<>();
+        jdbc.query("SELECT category, COUNT(*) AS n FROM records GROUP BY category",
+                rs -> {
+                    counts.put(rs.getString("category"), rs.getLong("n"));
+                });
+        return counts;
+    }
+
+    /** Provinces ignoring case and blanks, most records first. */
+    public List<NameCount> countByProvince() {
+        return jdbc.query("""
+                SELECT MIN(TRIM(province)) AS name, COUNT(*) AS n
+                FROM records
+                WHERE province IS NOT NULL AND TRIM(province) <> ''
+                GROUP BY TRIM(province) COLLATE NOCASE
+                ORDER BY n DESC, name
+                """, this::mapNameCount);
+    }
+
+    /** Tags across all records (stored as JSON arrays), most records first. */
+    public List<NameCount> countByTag() {
+        return jdbc.query("""
+                SELECT tag.value AS name, COUNT(DISTINCT records.id) AS n
+                FROM records, json_each(records.tags) AS tag
+                GROUP BY tag.value
+                ORDER BY n DESC, name
+                """, this::mapNameCount);
+    }
+
+    private NameCount mapNameCount(ResultSet rs, int rowNum) throws SQLException {
+        return new NameCount(rs.getString("name"), rs.getLong("n"));
     }
 
     public CultureRecord insert(RecordData data) {

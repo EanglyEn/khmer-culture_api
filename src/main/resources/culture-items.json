@@ -1,0 +1,3022 @@
+[
+  {
+    "id": "angkor_wat",
+    "title": "Angkor Wat",
+    "khmerTitle": "ប្រាសាទអង្គរវត្ត",
+    "category": "ARCHITECTURE",
+    "shortDescription": "The world's largest religious monument and crown jewel of Khmer architecture.",
+    "description": "Angkor Wat is a monumental Hindu-turned-Buddhist temple complex built in the early 12th century by King Suryavarman II. Serving initially as a state temple and ultimate mausoleum, its five iconic towers represent the sacred peaks of Mount Meru. Surrounded by a massive 1.5 km by 1.3 km moat, the outer galleries feature thousands of square meters of intricate bas-relief carvings depicting epic Hindu legends like the Churning of the Ocean of Milk.",
+    "historicalEra": "Khmer Empire (12th Century, c. 1113–1150 AD)",
+    "location": {
+      "name": "Angkor Archaeological Park",
+      "province": "Siem Reap",
+      "latitude": 13.4125,
+      "longitude": 103.867,
+      "addressDetail": "Angkor Archaeological Park, Krong Siem Reap, Cambodia"
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/960px-Angkor_Wat.jpg",
+    "imageCredit": {
+      "author": "Bjørn Christian Tørrissen",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg"
+    },
+    "funFacts": [
+      "Angkor Wat faces west, unlike most Khmer temples, symbolizing its association with Vishnu and funerary rituals.",
+      "It appears on Cambodia's national flag, making Cambodia one of only two nations with a building on its flag.",
+      "The sandstone blocks were brought from Mount Kulen, over 40 km away, via a system of canals."
+    ],
+    "significance": "Symbol of national pride, spiritual heart of Cambodia, and UNESCO World Heritage site since 1992.",
+    "tags": [
+      "UNESCO",
+      "Temple",
+      "Angkorian",
+      "Siem Reap",
+      "Suryavarman II",
+      "Wonder of the World"
+    ],
+    "isFeatured": true,
+    "rating": 5.0,
+    "details": {
+      "type": "Architecture",
+      "builtBy": "King Suryavarman II",
+      "architecturalStyle": "Angkor Wat Style",
+      "unescoStatus": "UNESCO World Heritage Site (1992)",
+      "architecturalFeatures": [
+        "Five lotus-bud central towers",
+        "Bas-reliefs of Churning of the Ocean of Milk",
+        "Apsara carvings numbering over 3,000",
+        "Massive moat 190 meters wide"
+      ],
+      "constructionPeriod": "1113 – 1150 AD"
+    },
+    "khmer": {
+      "shortDescription": "វិមានសាសនាធំជាងគេបំផុតលើពិភពលោក និងជាត្បូងនៃស្ថាបត្យកម្មខ្មែរ។",
+      "description": "ប្រាសាទអង្គរវត្តជាប្រាសាទដ៏ធំមហិមា ដែលព្រះបាទសូរ្យវរ្ម័នទី២ បានកសាងនៅដើមសតវត្សរ៍ទី១២ ដំបូងឡើយសម្រាប់សាសនាហិណ្ឌូ ហើយក្រោយមកក្លាយជាទីសក្ការៈព្រះពុទ្ធសាសនា។ ប្រាសាទនេះជាប្រាសាទរដ្ឋ និងជាទីតម្កល់ព្រះសព ហើយកំពូលទាំងប្រាំរបស់វាតំណាងឲ្យកំពូលភ្នំព្រះសុមេរុដ៏ពិសិដ្ឋ។ ប្រាសាទព័ទ្ធជុំវិញដោយគូទឹកទំហំ ១,៥ គីឡូម៉ែត្រ គុណ ១,៣ គីឡូម៉ែត្រ ហើយថែវខាងក្រៅមានចម្លាក់លៀនរាប់ពាន់ម៉ែត្រការ៉េ ពណ៌នារឿងព្រេងហិណ្ឌូ ដូចជាការកូរសមុទ្រទឹកដោះ។",
+      "significance": "និមិត្តរូបនៃមោទនភាពជាតិ បេះដូងខាងវិញ្ញាណនៃកម្ពុជា និងជាបេតិកភណ្ឌពិភពលោករបស់យូណេស្កូតាំងពីឆ្នាំ ១៩៩២។",
+      "funFacts": [
+        "អង្គរវត្តបែរមុខទៅទិសខាងលិច ខុសពីប្រាសាទខ្មែរភាគច្រើន ដែលតំណាងឲ្យទំនាក់ទំនងជាមួយព្រះវិស្ណុ និងពិធីបុណ្យសព។",
+        "អង្គរវត្តមាននៅលើទង់ជាតិកម្ពុជា ដែលធ្វើឲ្យកម្ពុជាជាប្រទេសមួយក្នុងចំណោមប្រទេសតែពីរ ដែលមានរូបអគារលើទង់ជាតិ។",
+        "ថ្មភក់ត្រូវបានដឹកនាំមកពីភ្នំគូលែន ដែលនៅឆ្ងាយជាង ៤០ គីឡូម៉ែត្រ តាមប្រព័ន្ធប្រឡាយទឹក។"
+      ],
+      "historicalEra": "ចក្រភពខ្មែរ (សតវត្សរ៍ទី១២ ប្រហែល ១១១៣–១១៥០ គ.ស.)",
+      "details": {
+        "type": "Architecture",
+        "builtBy": "ព្រះបាទសូរ្យវរ្ម័នទី២",
+        "architecturalStyle": "រចនាបថអង្គរវត្ត",
+        "unescoStatus": "បេតិកភណ្ឌពិភពលោករបស់យូណេស្កូ (១៩៩២)",
+        "architecturalFeatures": [
+          "កំពូលកណ្ដាលទាំងប្រាំ រាងដូចផ្កាឈូកក្រពុំ",
+          "ចម្លាក់លៀនរឿងកូរសមុទ្រទឹកដោះ",
+          "ចម្លាក់អប្សរាជាង ៣ ០០០",
+          "គូទឹកធំទូលាយ ១៩០ ម៉ែត្រ"
+        ],
+        "constructionPeriod": "១១១៣ – ១១៥០ គ.ស."
+      }
+    }
+  },
+  {
+    "id": "bayon_temple",
+    "title": "Bayon Temple",
+    "khmerTitle": "ប្រាសាទបាយ័ន",
+    "category": "ARCHITECTURE",
+    "shortDescription": "Iconic 12th-century state temple adorned with over 200 serene smiling stone faces.",
+    "description": "Bayon Temple stands at the exact center of King Jayavarman VII's royal capital, Angkor Thom. Renowned for its gothic architectural complexity and serene stone towers featuring 216 giant faces of Lokeshvara/Jayavarman VII, Bayon presents a deeply spiritual Mahayana Buddhist vision. Its outer bas-reliefs vividly depict everyday 12th-century Khmer life, market scenes, naval battles against the Cham, and royal processions.",
+    "historicalEra": "Late 12th to Early 13th Century (Jayavarman VII)",
+    "location": {
+      "name": "Angkor Thom",
+      "province": "Siem Reap",
+      "latitude": 13.4413,
+      "longitude": 103.8587,
+      "addressDetail": "Center of Angkor Thom, Siem Reap"
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Bayon%2C_Angkor_Thom%2C_Camboya%2C_2013-08-17%2C_DD_37.JPG/960px-Bayon%2C_Angkor_Thom%2C_Camboya%2C_2013-08-17%2C_DD_37.JPG",
+    "imageCredit": {
+      "author": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bayon,_Angkor_Thom,_Camboya,_2013-08-17,_DD_37.JPG"
+    },
+    "funFacts": [
+      "The smiling faces face all four cardinal directions, representing omnipresent royal vigilance and compassion.",
+      "It features over 11,000 carved figures across 1.2 kilometers of outer wall reliefs."
+    ],
+    "significance": "Masterpiece of Mahayana Buddhist Khmer architecture and Jayavarman VII's legacy.",
+    "tags": [
+      "Angkor Thom",
+      "Smiling Faces",
+      "Jayavarman VII",
+      "Siem Reap",
+      "Buddhist Temple"
+    ],
+    "isFeatured": true,
+    "rating": 4.9,
+    "details": {
+      "type": "Architecture",
+      "builtBy": "King Jayavarman VII",
+      "architecturalStyle": "Bayon Style",
+      "unescoStatus": "UNESCO World Heritage Site (1992)",
+      "architecturalFeatures": [
+        "54 towers with 216 enigmatic smiling faces",
+        "Intricate bas-reliefs of historical Khmer everyday life",
+        "Concentric enclosure towers and maze-like galleries"
+      ],
+      "constructionPeriod": "c. 1190 – 1210 AD"
+    },
+    "khmer": {
+      "shortDescription": "ប្រាសាទរដ្ឋសតវត្សរ៍ទី១២ ដ៏ល្បី ដែលមានព្រះភក្ត្រញញឹមស្ងប់ស្ងាត់ជាង ២០០។",
+      "description": "ប្រាសាទបាយ័នស្ថិតនៅចំកណ្ដាលរាជធានីអង្គរធំ របស់ព្រះបាទជ័យវរ្ម័នទី៧។ ប្រាសាទនេះល្បីដោយសារសំណង់ស្មុគស្មាញ និងកំពូលថ្មដែលមានព្រះភក្ត្រធំៗចំនួន ២១៦ នៃព្រះលោកេស្វរៈ ឬព្រះបាទជ័យវរ្ម័នទី៧ ហើយបង្ហាញពីទស្សនៈព្រះពុទ្ធសាសនាមហាយាន។ ចម្លាក់លៀនខាងក្រៅពណ៌នាយ៉ាងរស់រវើកពីជីវិតប្រចាំថ្ងៃរបស់ខ្មែរក្នុងសតវត្សរ៍ទី១២ ផ្សារ សមរភូមិទឹកជាមួយចាម និងក្បួនដង្ហែរាជវាំង។",
+      "significance": "ស្នាដៃស្ថាបត្យកម្មខ្មែរនៃព្រះពុទ្ធសាសនាមហាយាន និងកេរដំណែលរបស់ព្រះបាទជ័យវរ្ម័នទី៧។",
+      "funFacts": [
+        "ព្រះភក្ត្របែរមុខទៅទិសទាំងបួន ដែលតំណាងឲ្យការឃ្លាំមើល និងសេចក្ដីមេត្តាករុណារបស់ព្រះមហាក្សត្រគ្រប់ទីកន្លែង។",
+        "ប្រាសាទនេះមានរូបចម្លាក់ជាង ១១ ០០០ នៅលើជញ្ជាំងខាងក្រៅប្រវែង ១,២ គីឡូម៉ែត្រ។"
+      ],
+      "historicalEra": "ចុងសតវត្សរ៍ទី១២ ដល់ដើមសតវត្សរ៍ទី១៣ (ព្រះបាទជ័យវរ្ម័នទី៧)",
+      "details": {
+        "type": "Architecture",
+        "builtBy": "ព្រះបាទជ័យវរ្ម័នទី៧",
+        "architecturalStyle": "រចនាបថបាយ័ន",
+        "unescoStatus": "បេតិកភណ្ឌពិភពលោករបស់យូណេស្កូ (១៩៩២)",
+        "architecturalFeatures": [
+          "កំពូល ៥៤ ដែលមានព្រះភក្ត្រញញឹមអាថ៌កំបាំង ២១៦",
+          "ចម្លាក់លៀនដ៏ល្អិតល្អន់ពីជីវិតប្រចាំថ្ងៃរបស់ខ្មែរ",
+          "កំពែងជាជាន់ៗ និងថែវស្មុគស្មាញដូចផ្លូវវង្វេង"
+        ],
+        "constructionPeriod": "ប្រហែល ១១៩០ – ១២១០ គ.ស."
+      }
+    }
+  },
+  {
+    "id": "banteay_srei",
+    "title": "Banteay Srei",
+    "khmerTitle": "ប្រាសាទបន្ទាយស្រី",
+    "category": "ARCHITECTURE",
+    "shortDescription": "The 'Jewel of Khmer Art', renowned for miniature scale and exquisite pink sandstone carvings.",
+    "description": "Banteay Srei ('Citadel of Women' or 'Citadel of Beauty') is a 10th-century Hindu temple dedicated to Shiva. Unlike the grand imperial temples, Banteay Srei was built by a royal courtier named Yajnavaraha. Built almost entirely of fine-grained pink sandstone, its carvings possess a delicate three-dimensional depth and crisp detail unmatched anywhere in Southeast Asia.",
+    "historicalEra": "10th Century (967 AD, King Rajendravarman)",
+    "location": {
+      "name": "Banteay Srei District",
+      "province": "Siem Reap",
+      "latitude": 13.5989,
+      "longitude": 103.9631,
+      "addressDetail": "25 km northeast of main Angkor group, Siem Reap"
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Banteay_Srei_full2.jpg/960px-Banteay_Srei_full2.jpg",
+    "imageCredit": {
+      "author": "Tsui",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banteay_Srei_full2.jpg"
+    },
+    "funFacts": [
+      "Carvings are so detailed that folklore claimed they could only have been sculpted by women with delicate hands.",
+      "It was rediscovered in 1914 and famously restored using anastylosis."
+    ],
+    "significance": "Peak of classic Khmer stone carving craftsmanship.",
+    "tags": [
+      "Pink Sandstone",
+      "Shiva",
+      "Banteay Srei",
+      "Detailed Reliefs"
+    ],
+    "isFeatured": false,
+    "rating": 4.8,
+    "details": {
+      "type": "Architecture",
+      "builtBy": "Yajnavaraha (Royal Brahmin Scholar)",
+      "architecturalStyle": "Banteay Srei Style",
+      "unescoStatus": "UNESCO World Heritage Site (1992)",
+      "architecturalFeatures": [
+        "Intricate red/pink sandstone carvings",
+        "Miniature proportioned pediments and lintels",
+        "Deeply carved Devata and guardian statues"
+      ],
+      "constructionPeriod": "967 AD"
+    },
+    "khmer": {
+      "shortDescription": "«ត្បូងនៃសិល្បៈខ្មែរ» ល្បីដោយទំហំតូច និងចម្លាក់ថ្មភក់ពណ៌ផ្កាឈូកដ៏ល្អឥតខ្ចោះ។",
+      "description": "ប្រាសាទបន្ទាយស្រី («បន្ទាយរបស់ស្ត្រី» ឬ «បន្ទាយនៃសម្រស់») ជាប្រាសាទហិណ្ឌូសតវត្សរ៍ទី១០ ឧទ្ទិសដល់ព្រះឥសូរ។ ខុសពីប្រាសាទធំៗរបស់ព្រះមហាក្សត្រ បន្ទាយស្រីត្រូវបានកសាងដោយមន្ត្រីរាជការម្នាក់ឈ្មោះ យជ្ញវរាហៈ។ ប្រាសាទស្ទើរតែទាំងមូលធ្វើពីថ្មភក់ពណ៌ផ្កាឈូកគ្រាប់ល្អិត ហើយចម្លាក់របស់វាមានជម្រៅ និងភាពល្អិតល្អន់ដែលគ្មានកន្លែងណាផ្សេងក្នុងអាស៊ីអាគ្នេយ៍ប្រៀបផ្ទឹមបាន។",
+      "significance": "កំពូលនៃសិល្បៈចម្លាក់ថ្មខ្មែរបុរាណ។",
+      "funFacts": [
+        "ចម្លាក់ល្អិតល្អន់ខ្លាំងណាស់ ដល់ថ្នាក់រឿងព្រេងនិយាយថា មានតែស្ត្រីដែលមានដៃទន់ភ្លន់ទេ ទើបអាចឆ្លាក់បាន។",
+        "ប្រាសាទនេះត្រូវបានរកឃើញឡើងវិញនៅឆ្នាំ ១៩១៤ ហើយត្រូវបានជួសជុលដោយវិធីសាស្ត្ររុះរើ និងតម្លើងឡើងវិញ (anastylosis)។"
+      ],
+      "historicalEra": "សតវត្សរ៍ទី១០ (៩៦៧ គ.ស. ព្រះបាទរាជេន្ទ្រវរ្ម័ន)",
+      "details": {
+        "type": "Architecture",
+        "builtBy": "យជ្ញវរាហៈ (ព្រាហ្មណ៍បណ្ឌិតក្នុងរាជវាំង)",
+        "architecturalStyle": "រចនាបថបន្ទាយស្រី",
+        "unescoStatus": "បេតិកភណ្ឌពិភពលោករបស់យូណេស្កូ (១៩៩២)",
+        "architecturalFeatures": [
+          "ចម្លាក់ថ្មភក់ពណ៌ក្រហមផ្កាឈូកដ៏ល្អិតល្អន់",
+          "ហោជាង និងផ្ដែរទំហំតូចៗសមសួន",
+          "រូបទេវតា និងទ្វារបាលឆ្លាក់យ៉ាងជ្រៅ"
+        ],
+        "constructionPeriod": "៩៦៧ គ.ស."
+      }
+    }
+  },
+  {
+    "id": "preah_vihear",
+    "title": "Preah Vihear Temple",
+    "khmerTitle": "ប្រាសាទព្រះវិហារ",
+    "category": "ARCHITECTURE",
+    "shortDescription": "Spectacular cliffside mountain sanctuary dedicated to Lord Shiva atop Dângrêk Mountains.",
+    "description": "Sacred Hindu temple perched on a 525-meter cliff in the Dângrêk Mountains overlooking the plains of Cambodia. Built over a period of 300 years by successive Khmer kings, its unique 800-meter axial layout leads visitors up grand staircases and sanctuaries toward the summit edge.",
+    "historicalEra": "9th to 12th Century (Yasovarman I to Suryavarman II)",
+    "location": {
+      "name": "Dângrêk Mountains",
+      "province": "Preah Vihear",
+      "latitude": 14.3917,
+      "longitude": 104.68,
+      "addressDetail": "Choam Khsant District, Preah Vihear Province"
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/03_Prasat_Preah_Vihear-nX-06478.jpg/960px-03_Prasat_Preah_Vihear-nX-06478.jpg",
+    "imageCredit": {
+      "author": "PsamatheM",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:03_Prasat_Preah_Vihear-nX-06478.jpg"
+    },
+    "funFacts": [
+      "The layout follows a north-south axis rather than the customary east-facing rectangular plan.",
+      "Perched on a dramatic 525m cliff top with sweeping panoramic views."
+    ],
+    "significance": "UNESCO World Heritage Site designated in 2008 for its exceptional landscape integration and architectural masterpiece.",
+    "tags": [
+      "UNESCO",
+      "Mountain Temple",
+      "Preah Vihear",
+      "Shiva",
+      "Cliffside"
+    ],
+    "isFeatured": true,
+    "rating": 4.9,
+    "details": {
+      "type": "Architecture",
+      "builtBy": "Kings Yasovarman I, Suryavarman I, and Suryavarman II",
+      "architecturalStyle": "Kheng & Koh Ker to Angkor Wat transition",
+      "unescoStatus": "UNESCO World Heritage Site (2008)",
+      "architecturalFeatures": [
+        "800-meter long ceremonial processional causeway",
+        "Five gopura entrance pavilions ascending the cliff",
+        "Carved lintels depicting Shiva's cosmic dance"
+      ],
+      "constructionPeriod": "893 – 1150 AD"
+    },
+    "khmer": {
+      "shortDescription": "ប្រាសាទលើកំពូលច្រាំងថ្មដ៏អស្ចារ្យ ឧទ្ទិសដល់ព្រះឥសូរ លើជួរភ្នំដងរែក។",
+      "description": "ប្រាសាទហិណ្ឌូដ៏ពិសិដ្ឋ ស្ថិតលើច្រាំងថ្មកម្ពស់ ៥២៥ ម៉ែត្រ លើជួរភ្នំដងរែក មើលចុះទៅវាលទំនាបនៃកម្ពុជា។ ប្រាសាទនេះត្រូវបានកសាងអស់រយៈពេល ៣០០ ឆ្នាំ ដោយព្រះមហាក្សត្រខ្មែរជាច្រើនអង្គ ហើយប្លង់តាមអ័ក្សប្រវែង ៨០០ ម៉ែត្ររបស់វា នាំភ្ញៀវឡើងតាមជណ្ដើរ និងទីសក្ការៈជាច្រើន ឆ្ពោះទៅគែមកំពូលភ្នំ។",
+      "significance": "បេតិកភណ្ឌពិភពលោករបស់យូណេស្កូក្នុងឆ្នាំ ២០០៨ ដោយសារការរួមបញ្ចូលគ្នាយ៉ាងពិសេសជាមួយទេសភាព និងជាស្នាដៃស្ថាបត្យកម្ម។",
+      "funFacts": [
+        "ប្លង់ប្រាសាទដើរតាមអ័ក្សខាងជើង-ខាងត្បូង ជាជាងប្លង់ចតុកោណបែរទៅខាងកើតដូចធម្មតា។",
+        "ស្ថិតលើកំពូលច្រាំងថ្មកម្ពស់ ៥២៥ ម៉ែត្រ ដែលមានទេសភាពស្រស់ស្អាតជុំវិញ។"
+      ],
+      "historicalEra": "សតវត្សរ៍ទី៩ ដល់ទី១២ (ព្រះបាទយសោវរ្ម័នទី១ ដល់ព្រះបាទសូរ្យវរ្ម័នទី២)",
+      "details": {
+        "type": "Architecture",
+        "builtBy": "ព្រះបាទយសោវរ្ម័នទី១ ព្រះបាទសូរ្យវរ្ម័នទី១ និងព្រះបាទសូរ្យវរ្ម័នទី២",
+        "architecturalStyle": "ការផ្លាស់ប្ដូរពីរចនាបថឃ្លាំង និងកោះកេរ្តិ៍ ទៅរចនាបថអង្គរវត្ត",
+        "unescoStatus": "បេតិកភណ្ឌពិភពលោករបស់យូណេស្កូ (២០០៨)",
+        "architecturalFeatures": [
+          "ផ្លូវដង្ហែប្រវែង ៨០០ ម៉ែត្រ",
+          "ខ្លោងទ្វារ (គោបុរៈ) ប្រាំ ឡើងតាមច្រាំងថ្ម",
+          "ផ្ដែរឆ្លាក់រូបព្រះឥសូររាំរបាំសកលលោក"
+        ],
+        "constructionPeriod": "៨៩៣ – ១១៥០ គ.ស."
+      }
+    }
+  },
+  {
+    "id": "sambor_prei_kuk",
+    "title": "Sambor Prei Kuk",
+    "khmerTitle": "ប្រាសាទសម្បូរព្រៃគុក",
+    "category": "ARCHITECTURE",
+    "shortDescription": "7th-century pre-Angkorian capital of Ishanapura featuring unique octagonal brick temples.",
+    "description": "Sambor Prei Kuk ('The Temple in the Rich Forest') was the capital of the Chenla Kingdom during the 6th to 7th centuries AD under King Isanavarman I. Nestled in lush forest, it contains over 100 brick temples, including distinctive octagonal structures and carved sandstone lintels that laid the foundation for Angkorian architecture.",
+    "historicalEra": "Pre-Angkorian / Chenla Period (7th Century AD)",
+    "location": {
+      "name": "Ishanapura Ruins",
+      "province": "Kampong Thom",
+      "latitude": 12.868,
+      "longitude": 105.0425,
+      "addressDetail": "Prasat Sambour District, Kampong Thom Province"
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sambor_Prei_Kuk_N16_%282%29_en_2014.jpg/960px-Sambor_Prei_Kuk_N16_%282%29_en_2014.jpg",
+    "imageCredit": {
+      "author": "Pierre André",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk_N16_(2)_en_2014.jpg"
+    },
+    "funFacts": [
+      "Features rare octagonal brick shrines not seen anywhere else in Southeast Asia.",
+      "Ancient banyan tree roots intertwine with the 1,400-year-old brickwork."
+    ],
+    "significance": "UNESCO World Heritage site (2017) marking the dawn of Khmer temple architecture.",
+    "tags": [
+      "UNESCO",
+      "Pre-Angkorian",
+      "Chenla",
+      "Kampong Thom",
+      "Brick Temple"
+    ],
+    "isFeatured": false,
+    "rating": 4.7,
+    "details": {
+      "type": "Architecture",
+      "builtBy": "King Isanavarman I",
+      "architecturalStyle": "Sambor Prei Kuk Pre-Angkorian Style",
+      "unescoStatus": "UNESCO World Heritage Site (2017)",
+      "architecturalFeatures": [
+        "Octagonal brick temple towers",
+        "Flying palaces ('Palais Volants') reliefs",
+        "Original Sanskrit inscription stelae"
+      ],
+      "constructionPeriod": "615 – 650 AD"
+    },
+    "khmer": {
+      "shortDescription": "រាជធានីឦសានបុរៈ សម័យមុនអង្គរ សតវត្សរ៍ទី៧ ដែលមានប្រាសាទឥដ្ឋរាងប្រាំបីជ្រុងប្លែកពីគេ។",
+      "description": "សំបូរព្រៃគុក («ប្រាសាទក្នុងព្រៃដ៏សម្បូរ») ជារាជធានីនៃនគរចេនឡា ក្នុងសតវត្សរ៍ទី៦ ដល់ទី៧ នៃគ.ស. ក្រោមរជ្ជកាលព្រះបាទឦសានវរ្ម័នទី១។ ស្ថិតក្នុងព្រៃខៀវស្រងាត់ វាមានប្រាសាទឥដ្ឋជាង ១០០ រួមទាំងសំណង់រាងប្រាំបីជ្រុងប្លែកពីគេ និងផ្ដែរថ្មភក់ឆ្លាក់ ដែលបានចាក់គ្រឹះឲ្យស្ថាបត្យកម្មសម័យអង្គរ។",
+      "significance": "បេតិកភណ្ឌពិភពលោករបស់យូណេស្កូ (២០១៧) ដែលជាការចាប់ផ្ដើមនៃស្ថាបត្យកម្មប្រាសាទខ្មែរ។",
+      "funFacts": [
+        "មានប្រាសាទឥដ្ឋរាងប្រាំបីជ្រុងដ៏កម្រ ដែលមិនឃើញនៅកន្លែងណាផ្សេងក្នុងអាស៊ីអាគ្នេយ៍។",
+        "ឫសដើមជ្រៃចាស់ៗ ព័ទ្ធជាប់នឹងឥដ្ឋដែលមានអាយុ ១ ៤០០ ឆ្នាំ។"
+      ],
+      "historicalEra": "សម័យមុនអង្គរ / ចេនឡា (សតវត្សរ៍ទី៧ គ.ស.)",
+      "details": {
+        "type": "Architecture",
+        "builtBy": "ព្រះបាទឦសានវរ្ម័នទី១",
+        "architecturalStyle": "រចនាបថសំបូរព្រៃគុក សម័យមុនអង្គរ",
+        "unescoStatus": "បេតិកភណ្ឌពិភពលោករបស់យូណេស្កូ (២០១៧)",
+        "architecturalFeatures": [
+          "ប្រាសាទឥដ្ឋរាងប្រាំបីជ្រុង",
+          "ចម្លាក់ «វិមានហោះ» លើជញ្ជាំងឥដ្ឋ",
+          "សិលាចារឹកភាសាសំស្ក្រឹតដើម"
+        ],
+        "constructionPeriod": "៦១៥ – ៦៥០ គ.ស."
+      }
+    }
+  },
+  {
+    "id": "apsara_dance",
+    "title": "Robam Tep Apsara",
+    "khmerTitle": "របាំទេពអប្សរា",
+    "category": "DANCE",
+    "shortDescription": "The sacred classical royal ballet portraying heavenly nymphs with refined fluid hand gestures.",
+    "description": "Robam Tep Apsara is the epitome of Khmer classical dance drama. Developed under the patronage of Queen Sisowath Kossamak in the mid-20th century, inspired by the ancient Apsara bas-reliefs of Angkor Wat. Dancers undergo rigorous training from childhood to master over 4,500 subtle hand gestures (Kbach) representing flowers, fruit, nature, and emotional states. Accompanied by the Pinpeat orchestra, the lead dancer wears a high golden crown (Mokot) and hand-stitched golden silk garments.",
+    "historicalEra": "Angkorian origins, formalized in 20th Century by Queen Kossamak",
+    "location": {
+      "name": "Royal Palace & Chaktomuk Theatre",
+      "province": "Phnom Penh",
+      "latitude": 11.5625,
+      "longitude": 104.9315
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Apsara_Cambodia12.jpg",
+    "imageCredit": {
+      "author": "Apsara dancer",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apsara_Cambodia12.jpg"
+    },
+    "funFacts": [
+      "Princess Norodom Buppha Devi was the most celebrated Apsara prima ballerina of Cambodia.",
+      "Dancers' fingers are so supple they can bend backward almost touching the wrist.",
+      "In 2003, Royal Ballet of Cambodia was inscribed on the UNESCO Intangible Cultural Heritage list."
+    ],
+    "significance": "Embodiment of Cambodian graceful heritage, spiritual bridge to divinities.",
+    "tags": [
+      "UNESCO",
+      "Royal Ballet",
+      "Apsara",
+      "Classical Dance",
+      "Pinpeat"
+    ],
+    "isFeatured": true,
+    "rating": 5.0,
+    "details": {
+      "type": "Dance",
+      "danceType": "Classical Royal Ballet",
+      "costumeDetails": "Golden Mokot crown, tight silk sampot, golden sbaai shawl, chest ornaments & flower tassels",
+      "handGesturesCount": 4500,
+      "keyPerformances": [
+        "Apsara Mera Dance",
+        "Tep Monorom",
+        "Robam Moni Mekhala"
+      ],
+      "unescoStatus": "UNESCO Intangible Cultural Heritage (2003)"
+    },
+    "khmer": {
+      "shortDescription": "របាំបុរាណរាជវាំងដ៏ពិសិដ្ឋ ដែលបង្ហាញពីទេពអប្សរា ដោយកាយវិការដៃទន់ភ្លន់។",
+      "description": "របាំទេពអប្សរា ជាកំពូលនៃរបាំបុរាណខ្មែរ។ របាំនេះត្រូវបានរៀបចំឡើងក្រោមការឧបត្ថម្ភរបស់សម្ដេចព្រះមហាក្សត្រី ស៊ីសុវត្ថិ កុសុមៈ នៅពាក់កណ្ដាលសតវត្សរ៍ទី២០ ដោយបំផុសគំនិតពីចម្លាក់អប្សរានៅអង្គរវត្ត។ អ្នករាំហ្វឹកហាត់យ៉ាងតឹងរ៉ឹងតាំងពីកុមារភាព ដើម្បីស្ទាត់ក្បាច់ដៃ (ក្បាច់) ជាង ៤ ៥០០ ដែលតំណាងឲ្យផ្កា ផ្លែឈើ ធម្មជាតិ និងអារម្មណ៍។ ដោយមានវង់ភ្លេងពិណពាទ្យអម អ្នករាំឯកពាក់មកុដមាសខ្ពស់ និងសម្លៀកបំពាក់សូត្រមាសដែលដេរដោយដៃ។",
+      "significance": "តំណាងឲ្យបេតិកភណ្ឌដ៏ទន់ភ្លន់របស់កម្ពុជា និងជាស្ពានខាងវិញ្ញាណទៅកាន់ទេវតា។",
+      "funFacts": [
+        "សម្ដេចរាជបុត្រី នរោត្តម បុប្ផាទេវី ជាអ្នករាំអប្សរាឯកដ៏ល្បីល្បាញបំផុតរបស់កម្ពុជា។",
+        "ម្រាមដៃអ្នករាំទន់ខ្លាំង ដល់ថ្នាក់អាចបត់ថយក្រោយស្ទើរប៉ះកដៃ។",
+        "នៅឆ្នាំ ២០០៣ របាំព្រះរាជទ្រព្យកម្ពុជា ត្រូវបានចុះក្នុងបញ្ជីបេតិកភណ្ឌវប្បធម៌អរូបីរបស់យូណេស្កូ។"
+      ],
+      "historicalEra": "មានប្រភពពីសម័យអង្គរ រៀបចំជាផ្លូវការនៅសតវត្សរ៍ទី២០ ដោយសម្ដេចព្រះមហាក្សត្រី កុសុមៈ",
+      "details": {
+        "type": "Dance",
+        "danceType": "របាំបុរាណរាជវាំង",
+        "costumeDetails": "មកុដមាស សំពត់សូត្រតឹង ស្បៃមាស គ្រឿងលម្អទ្រូង និងផ្កាព្យួរ",
+        "handGesturesCount": 4500,
+        "keyPerformances": [
+          "របាំអប្សរាមេរា",
+          "របាំទេពមនោរម្យ",
+          "របាំមណីមេខលា"
+        ],
+        "unescoStatus": "បេតិកភណ្ឌវប្បធម៌អរូបីរបស់យូណេស្កូ (២០០៣)"
+      }
+    }
+  },
+  {
+    "id": "lakhon_khol",
+    "title": "Lakhon Khol Wat Svay Andet",
+    "khmerTitle": "ល្ខោនខោលវត្តស្វាយអណ្ដែត",
+    "category": "DANCE",
+    "shortDescription": "Ancient masked dance-drama performed exclusively by male dancers enacting the Reamker epic.",
+    "description": "Lakhon Khol is an ancient Cambodian male masked dance theater originating from the Angkorian era. Dancers wear elaborate hand-carved papier-mâché masks representing gods, demons (Yak), monkeys (Hanuman), and kings. At Wat Svay Andet in Kandal Province, Lakhon Khol is performed annually after the rice harvest to invoke rain and blessings from guardian spirits (Neak Ta).",
+    "historicalEra": "Angkorian Era (10th Century AD)",
+    "location": {
+      "name": "Wat Svay Andet",
+      "province": "Kandal",
+      "latitude": 11.5133,
+      "longitude": 105.0211,
+      "addressDetail": "Kien Svay District, Kandal Province"
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Cambodian_Lakhon_Khol_C.20th_Century.jpg",
+    "imageCredit": {
+      "author": "Nara1989",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cambodian_Lakhon_Khol_C.20th_Century.jpg"
+    },
+    "funFacts": [
+      "Masks are sacred objects requiring ritual blessing before dancers put them on.",
+      "Performances traditionally last three consecutive nights under moonlight."
+    ],
+    "significance": "UNESCO Urgent Safeguarding List (2018) preserving male ritual theater.",
+    "tags": [
+      "UNESCO",
+      "Masked Dance",
+      "Reamker",
+      "Wat Svay Andet",
+      "Kandal"
+    ],
+    "isFeatured": true,
+    "rating": 4.8,
+    "details": {
+      "type": "Dance",
+      "danceType": "Ritual Masked Dance-Drama",
+      "costumeDetails": "Elaborate character masks (Monkey, Demon, Deity), embroidered silk jackets, sampot chang kben",
+      "handGesturesCount": 1200,
+      "keyPerformances": [
+        "Battle of Lanka",
+        "Hanuman vs Ravana",
+        "Rama in Exile"
+      ],
+      "unescoStatus": "UNESCO Intangible Cultural Heritage in Need of Urgent Safeguarding (2018)"
+    },
+    "khmer": {
+      "shortDescription": "ល្ខោនពាក់មុខបុរាណ ដែលសម្ដែងដោយតួបុរសសុទ្ធ សម្ដែងរឿងរាមកេរ្តិ៍។",
+      "description": "ល្ខោនខោលជាល្ខោនរបាំពាក់មុខរបស់បុរសខ្មែរ ដែលមានប្រភពតាំងពីសម័យអង្គរ។ អ្នករាំពាក់របាំងមុខក្រដាសធ្វើដោយដៃយ៉ាងល្អិតល្អន់ តំណាងឲ្យទេវតា យក្ស ស្វា (ហនុមាន) និងស្ដេច។ នៅវត្តស្វាយអណ្ដែត ខេត្តកណ្ដាល ល្ខោនខោលត្រូវបានសម្ដែងរៀងរាល់ឆ្នាំ ក្រោយពេលច្រូតកាត់ ដើម្បីសុំភ្លៀង និងពរជ័យពីអ្នកតា។",
+      "significance": "បញ្ជីការពារបន្ទាន់របស់យូណេស្កូ (២០១៨) ដើម្បីថែរក្សាល្ខោនពិធីរបស់បុរស។",
+      "funFacts": [
+        "របាំងមុខជាវត្ថុពិសិដ្ឋ ដែលត្រូវធ្វើពិធីសូត្រមន្តមុនពេលអ្នករាំពាក់។",
+        "ការសម្ដែងតាមប្រពៃណីមានរយៈពេលបីយប់ជាប់ៗគ្នា ក្រោមពន្លឺព្រះចន្ទ។"
+      ],
+      "historicalEra": "សម័យអង្គរ (សតវត្សរ៍ទី១០ គ.ស.)",
+      "details": {
+        "type": "Dance",
+        "danceType": "ល្ខោនរបាំពាក់មុខក្នុងពិធី",
+        "costumeDetails": "របាំងមុខតួអង្គ (ស្វា យក្ស ទេវតា) អាវសូត្រប៉ាក់ និងសំពត់ចងក្បិន",
+        "handGesturesCount": 1200,
+        "keyPerformances": [
+          "សមរភូមិក្រុងលង្កា",
+          "ហនុមានប្រយុទ្ធនឹងក្រុងរាពណ៍",
+          "ព្រះរាមនិរទេស"
+        ],
+        "unescoStatus": "បេតិកភណ្ឌវប្បធម៌អរូបីរបស់យូណេស្កូ ដែលត្រូវការការពារជាបន្ទាន់ (២០១៨)"
+      }
+    }
+  },
+  {
+    "id": "robam_trot",
+    "title": "Robam Trot",
+    "khmerTitle": "របាំត្រុដិ",
+    "category": "DANCE",
+    "shortDescription": "Lively folk ritual dance performed during Khmer New Year to ward off bad luck and welcome rain.",
+    "description": "Robam Trot ('Trot' meaning ending of the old year) is a popular traditional folk dance originally from the Pear ethnic group in Siem Reap/Battambang. Dancers play hunters, a golden stag (Samros), peacocks, giant demons, and village folk. Dancers hold wooden rattles (Kanjchong) and dance to energetic drumming, dramatizing the hunting of a deer to symbolize expelling misfortune.",
+    "historicalEra": "Pre-Angkorian Indigenous origins",
+    "location": {
+      "name": "Siem Reap & Battambang Villages",
+      "province": "Siem Reap",
+      "latitude": 13.3671,
+      "longitude": 103.8448
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Trot_Dances.jpg",
+    "imageCredit": {
+      "author": "Thyreach01",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trot_Dances.jpg"
+    },
+    "funFacts": [
+      "When the deer is symbolically captured, it brings rain and prosperity for the upcoming farming season.",
+      "Dancers perform house-to-house during Khmer New Year to bless families."
+    ],
+    "significance": "Essential festive folk ritual binding communities during solar New Year.",
+    "tags": [
+      "Folk Dance",
+      "Khmer New Year",
+      "Trot",
+      "Siem Reap",
+      "Harvest Ritual"
+    ],
+    "isFeatured": false,
+    "rating": 4.7,
+    "details": {
+      "type": "Dance",
+      "danceType": "Folk Ritual Dance",
+      "costumeDetails": "Stag horn headpiece, peacock tail feathers, villager silk scarves, wooden rattles",
+      "handGesturesCount": null,
+      "keyPerformances": [
+        "The Hunt of the Golden Deer",
+        "New Year Blessing Ritual"
+      ],
+      "unescoStatus": null
+    },
+    "khmer": {
+      "shortDescription": "របាំប្រជាប្រិយដ៏រស់រវើក ក្នុងពិធីចូលឆ្នាំខ្មែរ ដើម្បីបណ្ដេញសំណាងអាក្រក់ និងស្វាគមន៍ភ្លៀង។",
+      "description": "របាំត្រុដិ (ត្រុដិ មានន័យថា ការបញ្ចប់ឆ្នាំចាស់) ជារបាំប្រជាប្រិយដ៏ពេញនិយម ដែលមានដើមកំណើតពីជនជាតិពារ៍ នៅសៀមរាប និងបាត់ដំបង។ អ្នករាំសម្ដែងជាព្រាន ទន្សោងមាស ក្ងោក យក្ស និងអ្នកភូមិ។ ពួកគេកាន់ឧបករណ៍ឈើបន្លឺសំឡេង ហើយរាំតាមចង្វាក់ស្គរ ដោយសម្ដែងការបរបាញ់សត្វទន្សោង ដែលជានិមិត្តរូបនៃការបណ្ដេញគ្រោះកាច។",
+      "significance": "ពិធីប្រជាប្រិយដ៏សំខាន់ ដែលភ្ជាប់សហគមន៍ចូលគ្នាក្នុងពេលចូលឆ្នាំ។",
+      "funFacts": [
+        "ពេលចាប់បានសត្វទន្សោង គេជឿថានាំមកនូវភ្លៀង និងភាពរុងរឿងសម្រាប់រដូវធ្វើស្រែខាងមុខ។",
+        "អ្នករាំដើររាំពីផ្ទះមួយទៅផ្ទះមួយក្នុងពេលចូលឆ្នាំខ្មែរ ដើម្បីជូនពរដល់គ្រួសារ។"
+      ],
+      "historicalEra": "មានប្រភពពីជនជាតិដើមភាគតិច មុនសម័យអង្គរ",
+      "details": {
+        "type": "Dance",
+        "danceType": "របាំប្រជាប្រិយក្នុងពិធី",
+        "costumeDetails": "មួកស្នែងទន្សោង រោមកន្ទុយក្ងោក ក្រមាសូត្រអ្នកភូមិ និងឧបករណ៍ឈើបន្លឺសំឡេង",
+        "handGesturesCount": null,
+        "keyPerformances": [
+          "ការបរបាញ់ទន្សោងមាស",
+          "ពិធីជូនពរចូលឆ្នាំ"
+        ],
+        "unescoStatus": null
+      }
+    }
+  },
+  {
+    "id": "pailin_peacock_dance",
+    "title": "Robam Kngaek Pailin",
+    "khmerTitle": "របាំកងោកប៉ៃលិន",
+    "category": "DANCE",
+    "shortDescription": "Graceful folk dance of the Kula ethnic group depicting peacocks courting in Pailin.",
+    "description": "Robam Kngaek Pailin (Pailin Peacock Dance) originated among the Kula ethnic minority living in Pailin province, known for gem mining. Dancers wear elaborate peacock wings and tails made of vibrant fabrics and bamboo. The dance mimics the elegant movements, head tilts, and tail fanning of peacocks during courtship, symbolizing harmony with nature.",
+    "historicalEra": "19th Century (Kula ethnic tradition)",
+    "location": {
+      "name": "Pailin Province",
+      "province": "Pailin",
+      "latitude": 12.8489,
+      "longitude": 102.6093
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2016_Phnom_Penh%2C_Tradycyjny_Kambod%C5%BCa%C5%84ski_Pokaz_Ta%C5%84ca_%28076%29.jpg/960px-2016_Phnom_Penh%2C_Tradycyjny_Kambod%C5%BCa%C5%84ski_Pokaz_Ta%C5%84ca_%28076%29.jpg",
+    "imageCredit": {
+      "author": "Marcin Konsek",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Tradycyjny_Kambod%C5%BCa%C5%84ski_Pokaz_Ta%C5%84ca_(076).jpg"
+    },
+    "funFacts": [
+      "Peacocks are revered by the Kula people as symbols of loyalty, happiness, and good fortune.",
+      "The wooden tail frame expands and contracts dramatically during the dance climax."
+    ],
+    "significance": "Cultural jewel of western Cambodia's gem-mining heritage.",
+    "tags": [
+      "Folk Dance",
+      "Pailin",
+      "Peacock",
+      "Kula People",
+      "Nature"
+    ],
+    "isFeatured": false,
+    "rating": 4.6,
+    "details": {
+      "type": "Dance",
+      "danceType": "Ethnic Folk Dance",
+      "costumeDetails": "Articulated bamboo and peacock feather tail wings, colorful silk vests, peacock crest headdresses",
+      "handGesturesCount": null,
+      "keyPerformances": [
+        "Peacock Courtship Dance",
+        "Pailin Gem Blessing"
+      ],
+      "unescoStatus": null
+    },
+    "khmer": {
+      "shortDescription": "របាំប្រជាប្រិយដ៏ទន់ភ្លន់របស់ជនជាតិកុឡា បង្ហាញពីក្ងោកស្នេហាគ្នានៅប៉ៃលិន។",
+      "description": "របាំក្ងោកប៉ៃលិន មានប្រភពពីជនជាតិភាគតិចកុឡា ដែលរស់នៅខេត្តប៉ៃលិន ដែលល្បីខាងរុករកត្បូង។ អ្នករាំពាក់ស្លាប និងកន្ទុយក្ងោកដ៏ស្រស់ស្អាត ធ្វើពីក្រណាត់ពណ៌ចម្រុះ និងឫស្សី។ របាំនេះធ្វើត្រាប់តាមចលនាដ៏ឆើតឆាយ ការងាកក្បាល និងការលាតកន្ទុយរបស់ក្ងោកពេលស្នេហាគ្នា ដែលជានិមិត្តរូបនៃភាពសុខដុមជាមួយធម្មជាតិ។",
+      "significance": "ត្បូងវប្បធម៌នៃបេតិកភណ្ឌរុករកត្បូងនៅភាគខាងលិចកម្ពុជា។",
+      "funFacts": [
+        "ជនជាតិកុឡាគោរពក្ងោក ជានិមិត្តរូបនៃភក្ដីភាព សុភមង្គល និងសំណាងល្អ។",
+        "គ្រោងកន្ទុយធ្វើពីឈើ លាត និងបត់យ៉ាងអស្ចារ្យនៅពេលដល់ចំណុចកំពូលនៃរបាំ។"
+      ],
+      "historicalEra": "សតវត្សរ៍ទី១៩ (ប្រពៃណីជនជាតិកុឡា)",
+      "details": {
+        "type": "Dance",
+        "danceType": "របាំប្រជាប្រិយជនជាតិ",
+        "costumeDetails": "ស្លាប និងកន្ទុយក្ងោកធ្វើពីឫស្សី និងរោមក្ងោក អាវសូត្រចម្រុះពណ៌ និងមួកសក់ក្ងោក",
+        "handGesturesCount": null,
+        "keyPerformances": [
+          "របាំក្ងោកស្នេហា",
+          "ពិធីជូនពរត្បូងប៉ៃលិន"
+        ],
+        "unescoStatus": null
+      }
+    }
+  },
+  {
+    "id": "sbek_thom",
+    "title": "Sbek Thom Shadow Theater",
+    "khmerTitle": "ស្បែកធំ",
+    "category": "FINE_ARTS",
+    "shortDescription": "Sacred shadow puppet theater featuring large translucent cowhide puppets.",
+    "description": "Sbek Thom is a sacred Khmer shadow theater featuring two-meter-tall non-articulated puppets carved from cured cowhide. Performances take place at night outdoors in front of a white screen illuminated by coconut shell fire or lanterns. Master puppeteers hold the heavy puppets above their heads, dancing rhythmically while two narrators recite passages from the Reamker accompanied by a Pinpeat orchestra.",
+    "historicalEra": "Pre-Angkorian Era (7th Century AD)",
+    "location": {
+      "name": "Wat Bo & Kampot Theater",
+      "province": "Siem Reap",
+      "latitude": 13.3592,
+      "longitude": 103.8583
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Rama_removes_the_arrow_that_wounded_Laksmana%2C_Nang_Sbek%2C_Cambodia_-_Museu_do_Oriente_-_Lisbon%2C_Portugal_-_DSC06803.JPG/960px-Rama_removes_the_arrow_that_wounded_Laksmana%2C_Nang_Sbek%2C_Cambodia_-_Museu_do_Oriente_-_Lisbon%2C_Portugal_-_DSC06803.JPG",
+    "imageCredit": {
+      "author": "Daderot",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rama_removes_the_arrow_that_wounded_Laksmana,_Nang_Sbek,_Cambodia_-_Museu_do_Oriente_-_Lisbon,_Portugal_-_DSC06803.JPG"
+    },
+    "funFacts": [
+      "Puppets are carved from leather during sacred rituals using natural dyes from bark.",
+      "Puppet masters must undergo initiation ceremonies (Sampeah Kru) before handling divine character puppets."
+    ],
+    "significance": "UNESCO Intangible Cultural Heritage of Humanity (2005).",
+    "tags": [
+      "UNESCO",
+      "Shadow Puppets",
+      "Sbek Thom",
+      "Cowhide",
+      "Pinpeat"
+    ],
+    "isFeatured": true,
+    "rating": 4.9,
+    "details": {
+      "type": "FineArts",
+      "artMedium": "Cured cowhide leather, bamboo supports, natural bark dyes",
+      "craftingProcess": [
+        "Curing cowhide with salt and sun drying",
+        "Tracing intricate character designs from ancient master templates",
+        "Chiseling pattern holes with special hand punches",
+        "Dyeing with natural tree bark extracts (Krolok)"
+      ],
+      "historicalOrigin": "Angkorian court and temple ritual ceremonies",
+      "unescoStatus": "UNESCO Intangible Cultural Heritage of Humanity (2005)"
+    },
+    "khmer": {
+      "shortDescription": "ល្ខោនស្បែកដ៏ពិសិដ្ឋ ដែលប្រើតួអង្គស្បែកគោធំៗ ដែលពន្លឺអាចចាំងកាត់បាន។",
+      "description": "ល្ខោនស្បែកធំ ជាល្ខោនស្រមោលដ៏ពិសិដ្ឋរបស់ខ្មែរ ដែលប្រើតួអង្គកម្ពស់ពីរម៉ែត្រ ឆ្លាក់ពីស្បែកគោសម្ងួត ហើយមិនមានសន្លាក់ធ្វើចលនា។ ការសម្ដែងធ្វើឡើងពេលយប់ នៅទីវាល ពីមុខវាំងននពណ៌ស ដែលបំភ្លឺដោយភ្លើងសម្បកដូង ឬចង្កៀង។ អ្នកសម្ដែងលើកតួអង្គធ្ងន់ៗពីលើក្បាល ហើយរាំតាមចង្វាក់ ខណៈអ្នកនិទានពីរនាក់សូត្រអត្ថបទពីរឿងរាមកេរ្តិ៍ ដោយមានវង់ភ្លេងពិណពាទ្យអម។",
+      "significance": "បេតិកភណ្ឌវប្បធម៌អរូបីនៃមនុស្សជាតិរបស់យូណេស្កូ (២០០៥)។",
+      "funFacts": [
+        "តួអង្គត្រូវបានឆ្លាក់ពីស្បែកក្នុងពិធីពិសិដ្ឋ ដោយប្រើពណ៌ធម្មជាតិពីសំបកឈើ។",
+        "អ្នកសម្ដែងត្រូវឆ្លងកាត់ពិធីសំពះគ្រូ មុននឹងកាន់តួអង្គទេវតា។"
+      ],
+      "historicalEra": "សម័យមុនអង្គរ (សតវត្សរ៍ទី៧ គ.ស.)",
+      "details": {
+        "type": "FineArts",
+        "artMedium": "ស្បែកគោសម្ងួត ទ្រនាប់ឫស្សី និងពណ៌ធម្មជាតិពីសំបកឈើ",
+        "craftingProcess": [
+          "សម្ងួតស្បែកគោដោយអំបិល និងហាលថ្ងៃ",
+          "គូសគំនូរតួអង្គតាមគំរូបុរាណរបស់គ្រូ",
+          "ចោះក្បាច់ដោយដែកចោះពិសេស",
+          "លាបពណ៌ដោយសំបកឈើធម្មជាតិ (ក្រឡុក)"
+        ],
+        "historicalOrigin": "ពិធីក្នុងរាជវាំង និងប្រាសាទ សម័យអង្គរ",
+        "unescoStatus": "បេតិកភណ្ឌវប្បធម៌អរូបីនៃមនុស្សជាតិរបស់យូណេស្កូ (២០០៥)"
+      }
+    }
+  },
+  {
+    "id": "khmer_silk_weaving",
+    "title": "Khmer Golden Silk Weaving (Hol & Pidau)",
+    "khmerTitle": "ហូល និង ពិដាន",
+    "category": "FINE_ARTS",
+    "shortDescription": "Ancient ikat silk weaving using golden silkworms and natural plant dyes.",
+    "description": "Khmer silk weaving is famed for its golden yellow silk produced by native Cambodian silkworms (Bombyx mori). Weavers in Takeo, Kampong Cham, and Siem Reap practice the complex resist-dyeing technique called ikat (Hol). Thousands of silk threads are tied and dyed in up to 5 colors using natural sources like lac insects (red), indigo (blue), and prohut tree bark (yellow) before being hand-loomed into intricate tapestry banners (Pidau) and skirts.",
+    "historicalEra": "Angkorian Era (described by Zhou Daguan in 1296 AD)",
+    "location": {
+      "name": "Phnom Srok & Koh Dach Silk Island",
+      "province": "Phnom Penh",
+      "latitude": 11.6667,
+      "longitude": 104.95
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Khmer_silk_weaving_golden.jpg/960px-Khmer_silk_weaving_golden.jpg",
+    "imageCredit": {
+      "author": "MoonsMoon",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khmer_silk_weaving_golden.jpg"
+    },
+    "funFacts": [
+      "Golden silk threads are naturally yellow without artificial bleaches.",
+      "A single Hol Pidau tapestry wall hanging can take over 6 months of continuous master weaving."
+    ],
+    "significance": "World-renowned textile art tradition celebrating Khmer geometric and mythical symbolism.",
+    "tags": [
+      "Golden Silk",
+      "Ikat",
+      "Hol",
+      "Pidau",
+      "Takeo",
+      "Koh Dach"
+    ],
+    "isFeatured": true,
+    "rating": 4.8,
+    "details": {
+      "type": "FineArts",
+      "artMedium": "Raw golden silk thread, natural vegetable & insect dyes",
+      "craftingProcess": [
+        "Rearing yellow silkworms on mulberry leaves",
+        "Reeling raw silk filaments into fine yarn",
+        "Tying resist knots on warp/weft threads for Ikat pattern",
+        "Dyeing in natural dye vats (lac, indigo, prohut bark)",
+        "Hand weaving on traditional wooden foot-pedal looms"
+      ],
+      "historicalOrigin": "1st Century Funan and Angkorian royal courts",
+      "unescoStatus": null
+    },
+    "khmer": {
+      "shortDescription": "ការត្បាញសូត្រហូលបុរាណ ដោយប្រើដង្កូវនាងសូត្រមាស និងពណ៌ធម្មជាតិពីរុក្ខជាតិ។",
+      "description": "ការត្បាញសូត្រខ្មែរល្បីល្បាញដោយសូត្រពណ៌លឿងមាស ដែលផលិតដោយដង្កូវនាងក្នុងស្រុកកម្ពុជា។ អ្នកត្បាញនៅតាកែវ កំពង់ចាម និងសៀមរាប ប្រើបច្ចេកទេសចងជ្រលក់ពណ៌ដ៏ស្មុគស្មាញ ហៅថា ហូល។ ខ្សែសូត្ររាប់ពាន់សរសៃត្រូវបានចង និងជ្រលក់ពណ៌រហូតដល់ ៥ ពណ៌ ពីប្រភពធម្មជាតិ ដូចជាល័ក្ខ (ពណ៌ក្រហម) ត្រាំ (ពណ៌ខៀវ) និងសំបកឈើប្រហុត (ពណ៌លឿង) មុននឹងត្បាញដោយដៃជាផ្ទាំងពិដាន និងសំពត់ដ៏ស្មុគស្មាញ។",
+      "significance": "សិល្បៈវាយនភណ្ឌដ៏ល្បីល្បាញលើពិភពលោក ដែលអបអរនិមិត្តរូបធរណីមាត្រ និងទេវកថាខ្មែរ។",
+      "funFacts": [
+        "ខ្សែសូត្រមាសមានពណ៌លឿងដោយធម្មជាតិ ដោយមិនប្រើសារធាតុគីមីបន្ទោរពណ៌។",
+        "ផ្ទាំងពិដានមួយផ្ទាំង អាចចំណាយពេលត្បាញជាង ៦ ខែជាប់គ្នា ដោយជាងជំនាញ។"
+      ],
+      "historicalEra": "សម័យអង្គរ (មានការពិពណ៌នាដោយ ជីវ តាក្វាន់ ឆ្នាំ ១២៩៦)",
+      "details": {
+        "type": "FineArts",
+        "artMedium": "សូត្រមាសឆៅ និងពណ៌ធម្មជាតិពីរុក្ខជាតិ និងសត្វល្អិត",
+        "craftingProcess": [
+          "ចិញ្ចឹមដង្កូវនាងពណ៌លឿងដោយស្លឹកមន",
+          "សាវសរសៃសូត្រឆៅឲ្យក្លាយជាអំបោះល្អិត",
+          "ចងសរសៃអំបោះ ដើម្បីបង្កើតក្បាច់ហូល",
+          "ជ្រលក់ពណ៌ធម្មជាតិ (ល័ក្ខ ត្រាំ សំបកប្រហុត)",
+          "ត្បាញដោយដៃលើកីឈើបែបប្រពៃណី"
+        ],
+        "historicalOrigin": "នគរហ្វូណនសតវត្សរ៍ទី១ និងរាជវាំងអង្គរ",
+        "unescoStatus": null
+      }
+    }
+  },
+  {
+    "id": "khmer_silverware",
+    "title": "Khmer Silverware Crafting",
+    "khmerTitle": "ចម្លាក់ប្រាក់ខ្មែរ",
+    "category": "FINE_ARTS",
+    "shortDescription": "Intricate repoussé silver crafting of betel boxes, bowls, and royal ceremonial objects.",
+    "description": "Khmer silver and gold smithing reached peak prestige during the Royal Court periods. Master smiths in Kompong Luong and Phnom Penh utilize repoussé and chasing techniques to hammer sheets of pure silver into intricate 3D shapes depicting lotus blossoms, dragons, and animals of the zodiac. Traditional silver betel boxes (Hup) shaped like pumpkin fruits or elephants remain prized heirlooms.",
+    "historicalEra": "11th Century Angkorian era to Royal Phnom Penh era",
+    "location": {
+      "name": "Kompong Luong Silversmith Village",
+      "province": "Kandal",
+      "latitude": 11.8211,
+      "longitude": 104.7533
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Download~2_Apsara_motif_silver_Khmer_Cambodian_kbach.jpg",
+    "imageCredit": {
+      "author": "MoonsMoon",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Download~2_Apsara_motif_silver_Khmer_Cambodian_kbach.jpg"
+    },
+    "funFacts": [
+      "Royal silversmiths crafted animal-shaped betel nut containers for Cambodian kings.",
+      "The silver is kept malleable during hammering by filling containers with warm pitch resin."
+    ],
+    "significance": "Symbol of royal prestige and craftsmanship excellence.",
+    "tags": [
+      "Silverware",
+      "Repoussé",
+      "Betel Box",
+      "Kandal",
+      "Royal Craft"
+    ],
+    "isFeatured": false,
+    "rating": 4.7,
+    "details": {
+      "type": "FineArts",
+      "artMedium": "Fine sterling silver (92.5%+ pure), pitch resin, steel chisels",
+      "craftingProcess": [
+        "Melting and rolling silver ingots into flat sheets",
+        "Filling the hollow shape with tree resin pitch base",
+        "Hammering outlines from behind (repoussé)",
+        "Chasing fine surface detail from the front with precision punches",
+        "Polishing with tamarind solution"
+      ],
+      "historicalOrigin": "Angkorian court metalsmith guilds",
+      "unescoStatus": null
+    },
+    "khmer": {
+      "shortDescription": "សិប្បកម្មប្រាក់ចម្លាក់លៀន សម្រាប់ធ្វើប្រអប់ស្លាម្លូ ចាន និងវត្ថុពិធីរាជវាំង។",
+      "description": "សិប្បកម្មប្រាក់ និងមាសខ្មែរ ទទួលបានកិត្យានុភាពខ្ពស់បំផុតក្នុងសម័យរាជវាំង។ ជាងជំនាញនៅកំពង់លួង និងភ្នំពេញ ប្រើបច្ចេកទេសវាយលៀន និងឆ្លាក់ ដើម្បីវាយសន្លឹកប្រាក់សុទ្ធឲ្យក្លាយជារូបរាងបីវិមាត្រ ដូចជាផ្កាឈូក នាគ និងសត្វនៃឆ្នាំទាំង ១២។ ប្រអប់ស្លាម្លូប្រាក់ (ហិប) រាងផ្លែល្ពៅ ឬដំរី នៅតែជាកេរដំណែលដ៏មានតម្លៃ។",
+      "significance": "និមិត្តរូបនៃកិត្យានុភាពរាជវាំង និងភាពល្អឥតខ្ចោះនៃសិប្បកម្ម។",
+      "funFacts": [
+        "ជាងប្រាក់រាជវាំងបានធ្វើប្រអប់ស្លាម្លូរាងសត្វថ្វាយព្រះមហាក្សត្រខ្មែរ។",
+        "ពេលវាយ គេបំពេញក្នុងវត្ថុដោយជ័រក្ដៅៗ ដើម្បីឲ្យប្រាក់នៅទន់ងាយស្រួលវាយ។"
+      ],
+      "historicalEra": "ពីសតវត្សរ៍ទី១១ សម័យអង្គរ ដល់សម័យរាជធានីភ្នំពេញ",
+      "details": {
+        "type": "FineArts",
+        "artMedium": "ប្រាក់សុទ្ធ (៩២,៥%+) ជ័រឈើ និងដែកឆ្លាក់",
+        "craftingProcess": [
+          "រំលាយ និងរំងាប់ដុំប្រាក់ឲ្យទៅជាសន្លឹក",
+          "បំពេញខាងក្នុងដោយជ័រឈើ",
+          "វាយក្បាច់ពីខាងក្រោយ (វាយលៀន)",
+          "ឆ្លាក់ក្បាច់ល្អិតពីខាងមុខ ដោយដែកឆ្លាក់",
+          "ដុសខាត់ដោយទឹកអម្ពិល"
+        ],
+        "historicalOrigin": "ក្រុមជាងដែករាជវាំង សម័យអង្គរ",
+        "unescoStatus": null
+      }
+    }
+  },
+  {
+    "id": "terracotta_pottery",
+    "title": "Kampong Chhnang Earthenware",
+    "khmerTitle": "កុលាលភាជន៍កំពង់ឆ្នាំង",
+    "category": "FINE_ARTS",
+    "shortDescription": "Traditional handmade clay pots crafted using ancient paddle-and-anvil techniques.",
+    "description": "Kampong Chhnang literally means 'Port of Pottery'. Artisans in villages surrounding Phnom Krang Dey have shaped clay pots for centuries without pottery wheels. Women artisans use a wooden paddle (Khnang) and a smooth river stone anvil (Thmor) to shape clay water jars, stoves (Chhnang Krang), and cooking vessels, fired in open straw burnings.",
+    "historicalEra": "Neolithic & Pre-Angkorian origins",
+    "location": {
+      "name": "Phnom Krang Dey Pottery Village",
+      "province": "Kampong Chhnang",
+      "latitude": 12.25,
+      "longitude": 104.6667
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Cambodian_pottery_on_cow_cart.JPG/960px-Cambodian_pottery_on_cow_cart.JPG",
+    "imageCredit": {
+      "author": "Kiensvay",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cambodian_pottery_on_cow_cart.JPG"
+    },
+    "funFacts": [
+      "Pots are fired outdoors under mounds of burning rice straw rather than brick kilns.",
+      "Kampong Chhnang clay water jars naturally keep drinking water cool even in tropical heat."
+    ],
+    "significance": "Essential ancient utilitarian craft sustaining rural livelihoods.",
+    "tags": [
+      "Pottery",
+      "Kampong Chhnang",
+      "Terracotta",
+      "Clay",
+      "Folk Art"
+    ],
+    "isFeatured": false,
+    "rating": 4.6,
+    "details": {
+      "type": "FineArts",
+      "artMedium": "Natural alluvial river clay, wood ash, rice straw",
+      "craftingProcess": [
+        "Digging and kneading natural red clay with water",
+        "Hand-paddling walls using wooden paddle and river stone inside",
+        "Inscribing traditional geometric comb patterns",
+        "Air-drying under shade",
+        "Open bonfire firing using rice straw and palm leaves"
+      ],
+      "historicalOrigin": "Prehistoric Funan era settlements",
+      "unescoStatus": null
+    },
+    "khmer": {
+      "shortDescription": "ឆ្នាំងដីធ្វើដោយដៃតាមប្រពៃណី ដោយប្រើបច្ចេកទេសវាយដោយឈើ និងទ្រដោយថ្មតាំងពីបុរាណ។",
+      "description": "កំពង់ឆ្នាំង មានន័យថា «កំពង់នៃឆ្នាំង»។ សិប្បករនៅតាមភូមិជុំវិញភ្នំក្រាំងដី បានសូនឆ្នាំងដីអស់ជាច្រើនសតវត្សរ៍ ដោយមិនប្រើកង់ស្មូនឡើយ។ ស្ត្រីសិប្បករប្រើឈើវាយ និងថ្មរលោងពីទន្លេជាទ្រនាប់ ដើម្បីសូនក្អមទឹក ចង្ក្រាន និងឆ្នាំងចម្អិនអាហារ រួចដុតក្នុងគំនរចំបើងនៅទីវាល។",
+      "significance": "សិប្បកម្មប្រើប្រាស់ប្រចាំថ្ងៃតាំងពីបុរាណ ដែលទ្រទ្រង់ជីវភាពប្រជាជនជនបទ។",
+      "funFacts": [
+        "ឆ្នាំងត្រូវបានដុតនៅទីវាល ក្រោមគំនរចំបើងឆេះ ជាជាងក្នុងឡឥដ្ឋ។",
+        "ក្អមដីកំពង់ឆ្នាំង រក្សាទឹកផឹកឲ្យត្រជាក់ដោយធម្មជាតិ សូម្បីតែក្នុងអាកាសធាតុក្ដៅ។"
+      ],
+      "historicalEra": "មានប្រភពតាំងពីយុគថ្មរំលីង និងសម័យមុនអង្គរ",
+      "details": {
+        "type": "FineArts",
+        "artMedium": "ដីឥដ្ឋល្បាប់ទន្លេ ផេះឈើ និងចំបើង",
+        "craftingProcess": [
+          "ជីក និងច្របាច់ដីឥដ្ឋក្រហមជាមួយទឹក",
+          "វាយជញ្ជាំងឆ្នាំងដោយឈើវាយ និងថ្មទ្រខាងក្នុង",
+          "ឆ្លាក់ក្បាច់ធរណីមាត្របុរាណ",
+          "ហាលឲ្យស្ងួតនៅក្រោមម្លប់",
+          "ដុតនៅទីវាល ដោយចំបើង និងស្លឹកត្នោត"
+        ],
+        "historicalOrigin": "ភូមិបុរាណសម័យហ្វូណន",
+        "unescoStatus": null
+      }
+    }
+  },
+  {
+    "id": "sampot_chang_kben",
+    "title": "Sampot Chang Kben",
+    "khmerTitle": "សំពត់ចងក្បិន",
+    "category": "CLOTHING",
+    "shortDescription": "Traditional Khmer lower garment wrapped around legs and tucked at the lower back.",
+    "description": "Sampot Chang Kben is an iconic rectangular cloth measuring 3 meters long by 1 meter wide. Worn by both men and women for formal ceremonies, weddings, and royal events. The fabric is wrapped around the waist, twisted between the legs, and tucked securely into the lower back waistband, creating a comfortable pant-like drape resembling knickerbockers.",
+    "historicalEra": "Funan Era (1st–6th Century AD) influenced by Indian dhoti, popularized in Angkor",
+    "location": {
+      "name": "National Museum of Cambodia",
+      "province": "Phnom Penh",
+      "latitude": 11.5658,
+      "longitude": 104.9288
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Emile-gsell-femme-cambodgienne-1_6de777ed4c5f4948fc8924edc23620f8.webp",
+    "imageCredit": {
+      "author": "Emile Gsell",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emile-gsell-femme-cambodgienne-1_6de777ed4c5f4948fc8924edc23620f8.webp"
+    },
+    "funFacts": [
+      "Historically, specific colors of Sampot Chang Kben were worn on specific days of the week following astrology.",
+      "Sunday was Red, Monday was Orange, Tuesday was Purple, Wednesday was Mustard, Thursday was Green, Friday was Blue, Saturday was Dark Violet."
+    ],
+    "significance": "Quintessential ceremonial garment of Khmer nobility and traditional weddings.",
+    "tags": [
+      "Sampot",
+      "Chang Kben",
+      "Formal Wear",
+      "Weddings",
+      "Traditional Fashion"
+    ],
+    "isFeatured": true,
+    "rating": 4.8,
+    "details": {
+      "type": "Clothing",
+      "garmentType": "Ceremonial Lower Garment",
+      "material": "Heavy Woven Silk or Cotton",
+      "wearingOccasion": "Weddings, Royal Ceremonies, Khmer New Year, Official Functions",
+      "genderTarget": "Unisex (Men and Women)"
+    },
+    "khmer": {
+      "shortDescription": "សំលៀកបំពាក់ផ្នែកខាងក្រោមរបស់ខ្មែរ ដែលរុំជុំជើង ហើយចាប់ខ្សែនៅខ្នងផ្នែកខាងក្រោម។",
+      "description": "សំពត់ចងក្បិនជាក្រណាត់ចតុកោណដ៏ល្បី ប្រវែង ៣ ម៉ែត្រ ទទឹង ១ ម៉ែត្រ ដែលបុរស និងស្ត្រីស្លៀកក្នុងពិធីផ្លូវការ អាពាហ៍ពិពាហ៍ និងព្រឹត្តិការណ៍រាជវាំង។ ក្រណាត់ត្រូវរុំជុំចង្កេះ មួលកាត់ចន្លោះជើង រួចចាប់ខ្សែយ៉ាងណែននៅខ្សែក្រវាត់ខាងក្រោយ ធ្វើឲ្យមានរូបរាងដូចខោដ៏ស្រួលពាក់។",
+      "significance": "សម្លៀកបំពាក់ពិធីដ៏សំខាន់របស់អភិជនខ្មែរ និងអាពាហ៍ពិពាហ៍ប្រពៃណី។",
+      "funFacts": [
+        "កាលពីមុន គេស្លៀកសំពត់ចងក្បិនពណ៌ផ្សេងៗតាមថ្ងៃនីមួយៗនៃសប្ដាហ៍ ដោយយោងតាមហោរាសាស្ត្រ។",
+        "ថ្ងៃអាទិត្យពណ៌ក្រហម ថ្ងៃច័ន្ទពណ៌ទឹកក្រូច ថ្ងៃអង្គារពណ៌ស្វាយ ថ្ងៃពុធពណ៌លឿងទុំ ថ្ងៃព្រហស្បតិ៍ពណ៌បៃតង ថ្ងៃសុក្រពណ៌ខៀវ និងថ្ងៃសៅរ៍ពណ៌ស្វាយចាស់។"
+      ],
+      "historicalEra": "សម័យហ្វូណន (សតវត្សរ៍ទី១–៦ គ.ស.) ទទួលឥទ្ធិពលពីសំពត់ឥណ្ឌា ហើយពេញនិយមនៅសម័យអង្គរ",
+      "details": {
+        "type": "Clothing",
+        "garmentType": "សម្លៀកបំពាក់ផ្នែកខាងក្រោម សម្រាប់ពិធី",
+        "material": "សូត្រ ឬកប្បាសត្បាញក្រាស់",
+        "wearingOccasion": "អាពាហ៍ពិពាហ៍ ពិធីរាជវាំង ចូលឆ្នាំខ្មែរ និងពិធីផ្លូវការ",
+        "genderTarget": "ទាំងបុរស និងស្ត្រី"
+      }
+    }
+  },
+  {
+    "id": "khmer_krama",
+    "title": "Khmer Krama",
+    "khmerTitle": "ក្រមា",
+    "category": "CLOTHING",
+    "shortDescription": "Iconic Cambodian checkered scarf used as a headwrap, belt, towel, and baby sling.",
+    "description": "The Krama is the national scarf and ultimate symbol of Cambodian everyday life. Typically woven with red, blue, or black checkered patterns on a white background, the Krama is worn by farmers, monks, royalty, and urban youth. It serves dozens of functions: sun protection, face mask, belt, towel, hammock for infants, weapon wrapper (Bokator), and fashion accessory.",
+    "historicalEra": "Pre-Angkorian origins",
+    "location": {
+      "name": "Takeo Weaving Centers",
+      "province": "Takeo",
+      "latitude": 10.9833,
+      "longitude": 104.7833
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Krama_-_%E3%81%8A%E5%9C%9F%E7%94%A3%E3%81%AB%E8%B2%B7%E3%81%A3%E3%81%9F%E3%82%AF%E3%83%AD%E3%83%9E%E3%83%BC%EF%BC%88%E3%83%9E%E3%83%95%E3%83%A9%E3%83%BC%EF%BC%89.jpg/960px-Krama_-_%E3%81%8A%E5%9C%9F%E7%94%A3%E3%81%AB%E8%B2%B7%E3%81%A3%E3%81%9F%E3%82%AF%E3%83%AD%E3%83%9E%E3%83%BC%EF%BC%88%E3%83%9E%E3%83%95%E3%83%A9%E3%83%BC%EF%BC%89.jpg",
+    "imageCredit": {
+      "author": "Ik T",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krama_-_%E3%81%8A%E5%9C%9F%E7%94%A3%E3%81%AB%E8%B2%B7%E3%81%A3%E3%81%9F%E3%82%AF%E3%83%AD%E3%83%9E%E3%83%BC%EF%BC%88%E3%83%9E%E3%83%95%E3%83%A9%E3%83%BC%EF%BC%89.jpg"
+    },
+    "funFacts": [
+      "In 2018, Cambodians set a Guinness World Record by weaving a 1,149-meter long Krama in Phnom Penh.",
+      "Bokator martial artists use stiff rolled Kramas as defensive blocks and binding tools."
+    ],
+    "significance": "National symbol of resilience, versatility, and everyday Cambodian identity.",
+    "tags": [
+      "Krama",
+      "Scarf",
+      "Everyday Wear",
+      "Bokator",
+      "National Symbol"
+    ],
+    "isFeatured": true,
+    "rating": 4.9,
+    "details": {
+      "type": "Clothing",
+      "garmentType": "Multipurpose Scarf / Wrap",
+      "material": "100% Cotton or Soft Silk",
+      "wearingOccasion": "Daily life, Farming, Travel, Martial Arts, Fashion",
+      "genderTarget": "Unisex"
+    },
+    "khmer": {
+      "shortDescription": "ក្រមាឆ្នូតក្រឡាដ៏ល្បីរបស់កម្ពុជា ប្រើជាក្រមាពាក់ក្បាល ខ្សែក្រវាត់ កន្សែង និងអង្រឹងទារក។",
+      "description": "ក្រមាជាកន្សែងជាតិ និងជានិមិត្តរូបនៃជីវិតប្រចាំថ្ងៃរបស់ប្រជាជនកម្ពុជា។ ជាទូទៅត្បាញជាក្រឡាពណ៌ក្រហម ខៀវ ឬខ្មៅ លើផ្ទៃពណ៌ស ក្រមាត្រូវបានប្រើដោយកសិករ ព្រះសង្ឃ រាជវង្ស និងយុវជនទីក្រុង។ វាមានប្រយោជន៍រាប់សិប៖ ការពារកម្ដៅថ្ងៃ បិទមុខ ខ្សែក្រវាត់ កន្សែង អង្រឹងកូនតូច រុំអាវុធ (ល្បុក្កតោ) និងជាគ្រឿងលម្អម៉ូដ។",
+      "significance": "និមិត្តរូបជាតិនៃភាពធន់ ភាពបត់បែន និងអត្តសញ្ញាណប្រចាំថ្ងៃរបស់ខ្មែរ។",
+      "funFacts": [
+        "នៅឆ្នាំ ២០១៨ ប្រជាជនកម្ពុជាបានបង្កើតកំណត់ត្រាពិភពលោក Guinness ដោយត្បាញក្រមាប្រវែង ១ ១៤៩ ម៉ែត្រ នៅភ្នំពេញ។",
+        "អ្នកហាត់ល្បុក្កតោប្រើក្រមារមូរឲ្យរឹង សម្រាប់ទប់ការវាយប្រហារ និងចងជាប់។"
+      ],
+      "historicalEra": "មានប្រភពតាំងពីមុនសម័យអង្គរ",
+      "details": {
+        "type": "Clothing",
+        "garmentType": "កន្សែងប្រើបានច្រើនយ៉ាង",
+        "material": "កប្បាស ១០០% ឬសូត្រទន់",
+        "wearingOccasion": "ជីវិតប្រចាំថ្ងៃ ការធ្វើស្រែ ការធ្វើដំណើរ ក្បាច់គុន និងម៉ូដ",
+        "genderTarget": "ទាំងបុរស និងស្ត្រី"
+      }
+    }
+  },
+  {
+    "id": "sampot_hol",
+    "title": "Sampot Hol",
+    "khmerTitle": "សំពត់ហូល",
+    "category": "CLOTHING",
+    "shortDescription": "Luxurious Khmer silk tube skirt featuring intricate tie-dyed geometric ikat patterns.",
+    "description": "Sampot Hol is a traditional female tube skirt woven from fine silk yarn using the ikat technique. It features over 200 classic pattern variations such as sirey (lanterns), floral vines, and geometric lattices. Available in 5 distinct types (Hol Pnong, Hol Somrity, etc.), it forms the core of women's dress for religious holidays and celebrations.",
+    "historicalEra": "Angkorian Court Fashion",
+    "location": {
+      "name": "Prek Changkran Silk Village",
+      "province": "Kampong Cham",
+      "latitude": 12.0,
+      "longitude": 105.45
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Woman%27s_hip_wrapper_from_Cambodia%2C_Honolulu_Museum_of_Art_11104.1.JPG/960px-Woman%27s_hip_wrapper_from_Cambodia%2C_Honolulu_Museum_of_Art_11104.1.JPG",
+    "imageCredit": {
+      "author": "Hiart",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woman%27s_hip_wrapper_from_Cambodia,_Honolulu_Museum_of_Art_11104.1.JPG"
+    },
+    "funFacts": [
+      "Authentic Sampot Hol contains no modern synthetic dyes, relying on traditional tree bark and lac recipes."
+    ],
+    "significance": "Elegance of Cambodian women's formal silk attire.",
+    "tags": [
+      "Sampot Hol",
+      "Silk Skirt",
+      "Ikat",
+      "Formal Wear",
+      "Women Fashion"
+    ],
+    "isFeatured": false,
+    "rating": 4.7,
+    "details": {
+      "type": "Clothing",
+      "garmentType": "Traditional Silk Skirt",
+      "material": "Pure Cambodian Golden Silk",
+      "wearingOccasion": "Religious festivals, Temple visits, Formal receptions",
+      "genderTarget": "Women"
+    },
+    "khmer": {
+      "shortDescription": "សំពត់សូត្រហូលដ៏ប្រណិត ដែលមានក្បាច់ធរណីមាត្រចងជ្រលក់ពណ៌ដ៏ស្មុគស្មាញ។",
+      "description": "សំពត់ហូលជាសំពត់ស្ត្រីប្រពៃណី ត្បាញពីសូត្រល្អិតដោយបច្ចេកទេសហូល។ វាមានក្បាច់បុរាណជាង ២០០ ប្រភេទ ដូចជាគោម វល្លិផ្កា និងក្រឡាធរណីមាត្រ។ មាន ៥ ប្រភេទខុសៗគ្នា (ហូលព្នង ហូលសម្រិទ្ធ ជាដើម) ហើយវាជាសម្លៀកបំពាក់សំខាន់របស់ស្ត្រីក្នុងថ្ងៃបុណ្យសាសនា និងពិធីអបអរ។",
+      "significance": "ភាពឆើតឆាយនៃសម្លៀកបំពាក់សូត្រផ្លូវការរបស់ស្ត្រីកម្ពុជា។",
+      "funFacts": [
+        "សំពត់ហូលពិតប្រាកដ មិនប្រើពណ៌សំយោគទំនើបទេ គឺប្រើរូបមន្តប្រពៃណីពីសំបកឈើ និងល័ក្ខ។"
+      ],
+      "historicalEra": "ម៉ូដរាជវាំងសម័យអង្គរ",
+      "details": {
+        "type": "Clothing",
+        "garmentType": "សំពត់សូត្រប្រពៃណី",
+        "material": "សូត្រមាសកម្ពុជាសុទ្ធ",
+        "wearingOccasion": "ពិធីបុណ្យសាសនា ការទៅវត្ត និងពិធីទទួលភ្ញៀវផ្លូវការ",
+        "genderTarget": "ស្ត្រី"
+      }
+    }
+  },
+  {
+    "id": "royal_ceremonial_attire",
+    "title": "Chut Preah Reach Pithi",
+    "khmerTitle": "ឈុតព្រះរាជពិធី",
+    "category": "CLOTHING",
+    "shortDescription": "Opulent royal ceremonial dress featuring gold-embroidered Sbaai shawls and jewelry.",
+    "description": "Chut Preah Reach Pithi represents the grandest pinnacle of Cambodian high fashion worn during royal coronations, state banquets, and high-tier wedding rituals. Women wear an intricately beaded golden diagonal shawl (Sbaai) draped across the left shoulder over a gold-brocaded Sampot, complemented by ornate brass/gold armlets (Krom), necklaces, and waist belts.",
+    "historicalEra": "Angkorian Royalty to Modern Constitutional Monarchy",
+    "location": {
+      "name": "Royal Palace Museum",
+      "province": "Phnom Penh",
+      "latitude": 11.5625,
+      "longitude": 104.9315
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Traditional_clothes_Cambodian_queen_Phnom_Penh.jpg",
+    "imageCredit": {
+      "author": "dalbera",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traditional_clothes_Cambodian_queen_Phnom_Penh.jpg"
+    },
+    "funFacts": [
+      "The Sbaai shawl is wrapped so meticulously that it takes two expert dressers up to 2 hours to fit the bride or dancer."
+    ],
+    "significance": "Majesty of Khmer royal heritage and wedding ceremonies.",
+    "tags": [
+      "Royal Attire",
+      "Sbaai",
+      "Gold Embroidery",
+      "Wedding",
+      "Royalty"
+    ],
+    "isFeatured": false,
+    "rating": 4.9,
+    "details": {
+      "type": "Clothing",
+      "garmentType": "Royal Ceremonial Ensemble",
+      "material": "Metallic Gold Thread, Silk Brocade, Precious Gems",
+      "wearingOccasion": "Coronations, Royal Weddings, Formal Diplomatic Galas",
+      "genderTarget": "Women (and complementary Royal Men Ensemble)"
+    },
+    "khmer": {
+      "shortDescription": "សម្លៀកបំពាក់ពិធីរាជវាំងដ៏ប្រណិត ដែលមានស្បៃប៉ាក់មាស និងគ្រឿងអលង្ការ។",
+      "description": "ឈុតព្រះរាជពិធី តំណាងឲ្យកំពូលនៃម៉ូដខ្មែរ ដែលពាក់ក្នុងពិធីគ្រងរាជ្យ ពិធីលៀងរដ្ឋ និងពិធីអាពាហ៍ពិពាហ៍ធំៗ។ ស្ត្រីពាក់ស្បៃមាសដេរអង្កាំដ៏ល្អិតល្អន់ ឆៀងពីលើស្មាឆ្វេង លើសំពត់ប៉ាក់មាស ព្រមជាមួយកងដៃ កងក និងខ្សែក្រវាត់ ធ្វើពីលង្ហិន ឬមាស។",
+      "significance": "ភាពអង់អាចនៃបេតិកភណ្ឌរាជវាំងខ្មែរ និងពិធីអាពាហ៍ពិពាហ៍។",
+      "funFacts": [
+        "ស្បៃត្រូវរុំយ៉ាងល្អិតល្អន់ ដែលត្រូវការអ្នកស្លៀកពាក់ជំនាញពីរនាក់ រហូតដល់ ២ ម៉ោង ដើម្បីតុបតែងកូនក្រមុំ ឬអ្នករាំ។"
+      ],
+      "historicalEra": "ពីរាជវង្សសម័យអង្គរ ដល់របបរាជានិយមអាស្រ័យរដ្ឋធម្មនុញ្ញសព្វថ្ងៃ",
+      "details": {
+        "type": "Clothing",
+        "garmentType": "ឈុតពិធីរាជវាំង",
+        "material": "អំបោះមាស សូត្រប៉ាក់ និងត្បូងមានតម្លៃ",
+        "wearingOccasion": "ពិធីគ្រងរាជ្យ អាពាហ៍ពិពាហ៍រាជវង្ស និងពិធីលៀងការទូត",
+        "genderTarget": "ស្ត្រី (និងឈុតបុរសរាជវង្សដែលផ្គូផ្គងគ្នា)"
+      }
+    }
+  },
+  {
+    "id": "khmer_new_year",
+    "title": "Choul Chnam Thmey",
+    "khmerTitle": "បុណ្យចូលឆ្នាំថ្មីប្រពៃណីជាតិ",
+    "category": "FESTIVALS",
+    "shortDescription": "Three-day solar New Year celebration in mid-April filled with games, water rituals, and joy.",
+    "description": "Choul Chnam Thmey ('Enter the New Year') is Cambodia's largest national holiday, celebrated for three days starting April 13th or 14th marking the end of the harvest season. Day 1 (Maha Songkran) welcomes the new New Year Angel (Devada). Day 2 (Virak Vanabat) is dedicated to charity and honoring parents. Day 3 (Vearak Loek Sak) involves bathing Buddha statues and elders with scented water (Srang Preah) for blessings.",
+    "historicalEra": "Ancient Solar Calendar (Angkorian Era)",
+    "location": {
+      "name": "Nationwide (Angkor Sankranta in Siem Reap)",
+      "province": "Siem Reap",
+      "latitude": 13.4125,
+      "longitude": 103.867
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Khmer_New_Year_Sand_Hill_Ceremony.jpg",
+    "imageCredit": {
+      "author": "Dethsovann002",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khmer_New_Year_Sand_Hill_Ceremony.jpg"
+    },
+    "funFacts": [
+      "Villagers gather at pagodas to play ancient games like Bos Angkunh (nut tossing) and Leak Kanseng.",
+      "Mounds of sand (Phnom Sandik) are built at temples to seek forgiveness for past mistakes."
+    ],
+    "significance": "Grandest annual cultural reunion, renewal of family ties and spiritual clearing.",
+    "tags": [
+      "Khmer New Year",
+      "Sankranta",
+      "April",
+      "Water Ritual",
+      "Angkor Sankranta"
+    ],
+    "isFeatured": true,
+    "rating": 5.0,
+    "details": {
+      "type": "Festivals",
+      "seasonOrDate": "April 13–16 (Solar New Year)",
+      "traditions": [
+        "Welcoming the New Year Angel (Devada)",
+        "Building Sand Mounds (Phnom Sandik)",
+        "Bathing Buddha Statues & Parents (Srang Preah)",
+        "Traditional Folk Games (Bos Angkunh, Chhoung)"
+      ],
+      "keyActivities": [
+        "Angkor Sankranta festival",
+        "Pagoda food offerings",
+        "Robam Trot performances"
+      ],
+      "durationDays": 3
+    },
+    "khmer": {
+      "shortDescription": "ពិធីបុណ្យចូលឆ្នាំបីថ្ងៃ នៅពាក់កណ្ដាលខែមេសា ពោរពេញដោយល្បែងប្រជាប្រិយ ពិធីស្រង់ទឹក និងក្ដីរីករាយ។",
+      "description": "បុណ្យចូលឆ្នាំថ្មី ជាថ្ងៃបុណ្យជាតិធំជាងគេរបស់កម្ពុជា ប្រារព្ធរយៈពេលបីថ្ងៃ ចាប់ពីថ្ងៃទី ១៣ ឬ ១៤ ខែមេសា ដែលជាការបញ្ចប់រដូវច្រូតកាត់។ ថ្ងៃទី១ (មហាសង្រ្កាន្ត) ទទួលទេវតាឆ្នាំថ្មី។ ថ្ងៃទី២ (វារៈវ័នបត) ឧទ្ទិសដល់ការធ្វើទាន និងការគោរពឪពុកម្ដាយ។ ថ្ងៃទី៣ (វារៈឡើងស័ក) មានពិធីស្រង់ព្រះ និងស្រង់ទឹកមនុស្សចាស់ ដើម្បីទទួលពរ។",
+      "significance": "ការជួបជុំវប្បធម៌ប្រចាំឆ្នាំដ៏ធំបំផុត ការពង្រឹងចំណងគ្រួសារ និងការជម្រះចិត្ត។",
+      "funFacts": [
+        "អ្នកភូមិជួបជុំគ្នានៅវត្ត ដើម្បីលេងល្បែងបុរាណ ដូចជា បោះអង្គុញ និងលាក់កន្សែង។",
+        "គេពូនភ្នំខ្សាច់នៅវត្ត ដើម្បីសុំខមាទោសចំពោះកំហុសកន្លងមក។"
+      ],
+      "historicalEra": "ប្រតិទិនសុរិយគតិបុរាណ (សម័យអង្គរ)",
+      "details": {
+        "type": "Festivals",
+        "seasonOrDate": "ថ្ងៃទី ១៣–១៦ ខែមេសា (ឆ្នាំថ្មីសុរិយគតិ)",
+        "traditions": [
+          "ទទួលទេវតាឆ្នាំថ្មី",
+          "ពូនភ្នំខ្សាច់ (ភ្នំសន្ធឹក)",
+          "ស្រង់ព្រះ និងស្រង់ទឹកឪពុកម្ដាយ",
+          "ល្បែងប្រជាប្រិយ (បោះអង្គុញ ចោលឈូង)"
+        ],
+        "keyActivities": [
+          "ពិធីអង្គរសង្ក្រាន្ត",
+          "ការប្រគេនចង្ហាន់នៅវត្ត",
+          "ការសម្ដែងរបាំត្រុដិ"
+        ],
+        "durationDays": 3
+      }
+    }
+  },
+  {
+    "id": "pchum_ben",
+    "title": "Phchum Ben (Ancestors' Day)",
+    "khmerTitle": "បុណ្យភ្ជុំបិណ្ឌ",
+    "category": "FESTIVALS",
+    "shortDescription": "15-day religious festival honoring seven generations of departed ancestors.",
+    "description": "Phchum Ben is a deeply moving 15-day Theravada Buddhist festival occurring in the 10th month of the Khmer lunar calendar (September/October). Cambodians visit at least seven pagodas to offer food, prayers, and merit to monks on behalf of deceased ancestors. Before dawn on the final day, devotees throw sweet rice balls (Bay Ben) into temple yards to feed hungry spirits (Preta).",
+    "historicalEra": "Angkorian Theravada Buddhist Tradition",
+    "location": {
+      "name": "Wat Botum & Pagodas Nationwide",
+      "province": "Phnom Penh",
+      "latitude": 11.5583,
+      "longitude": 104.9311
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Pchum_Ben_Day_-_Bay_Ben.jpg/960px-Pchum_Ben_Day_-_Bay_Ben.jpg",
+    "imageCredit": {
+      "author": "Wikikh1",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pchum_Ben_Day_-_Bay_Ben.jpg"
+    },
+    "funFacts": [
+      "It is believed the gates of hell open during this lunar period, allowing spirits to search for food offerings from living relatives.",
+      "Devotees wake up at 3:00 AM to perform the 'Boh Bay Ben' rice tossing ritual."
+    ],
+    "significance": "Deepest expression of filial piety, ancestor reverence, and community merit-making.",
+    "tags": [
+      "Phchum Ben",
+      "Ancestors",
+      "Pagoda",
+      "Buddhism",
+      "September"
+    ],
+    "isFeatured": true,
+    "rating": 4.9,
+    "details": {
+      "type": "Festivals",
+      "seasonOrDate": "September / October (15th day of waning moon of Bhadrapada)",
+      "traditions": [
+        "Visiting 7 different pagodas",
+        "Offering Bay Ben rice balls before dawn",
+        "Chanting Buddhist suttas for ancestors",
+        "Family reunion feasts"
+      ],
+      "keyActivities": [
+        "Boh Bay Ben pre-dawn ritual",
+        "Pagoda alms giving",
+        "Monk blessings"
+      ],
+      "durationDays": 15
+    },
+    "khmer": {
+      "shortDescription": "ពិធីបុណ្យសាសនា ១៥ ថ្ងៃ ដើម្បីឧទ្ទិសដល់ដូនតាប្រាំពីរជំនាន់ដែលបានទទួលមរណភាព។",
+      "description": "បុណ្យភ្ជុំបិណ្ឌ ជាពិធីបុណ្យព្រះពុទ្ធសាសនាថេរវាទ ១៥ ថ្ងៃ ដែលប្រព្រឹត្តទៅក្នុងខែភទ្របទ នៃប្រតិទិនចន្ទគតិខ្មែរ (កញ្ញា ឬតុលា)។ ប្រជាជនកម្ពុជាទៅវត្តយ៉ាងហោចណាស់ប្រាំពីរ ដើម្បីប្រគេនចង្ហាន់ សូត្រធម៌ និងឧទ្ទិសកុសលដល់ដូនតា។ មុនភ្លឺនៅថ្ងៃចុងក្រោយ ពុទ្ធបរិស័ទបោះបាយបិណ្ឌនៅទីធ្លាវត្ត ដើម្បីចែកដល់ប្រេតដែលស្រេកឃ្លាន។",
+      "significance": "ការបង្ហាញដ៏ជ្រាលជ្រៅបំផុតនៃកតញ្ញូ ការគោរពដូនតា និងការធ្វើបុណ្យរួមគ្នា។",
+      "funFacts": [
+        "គេជឿថា ទ្វារនរកបើកក្នុងរយៈពេលនេះ ដើម្បីឲ្យវិញ្ញាណក្ខន្ធស្វែងរកអាហារពីញាតិដែលនៅរស់។",
+        "ពុទ្ធបរិស័ទក្រោកពីម៉ោង ៣ ទៀបភ្លឺ ដើម្បីធ្វើពិធីបោះបាយបិណ្ឌ។"
+      ],
+      "historicalEra": "ប្រពៃណីព្រះពុទ្ធសាសនាថេរវាទសម័យអង្គរ",
+      "details": {
+        "type": "Festivals",
+        "seasonOrDate": "ខែកញ្ញា ឬតុលា (ថ្ងៃ ១៥ រោច ខែភទ្របទ)",
+        "traditions": [
+          "ទៅវត្តប្រាំពីរផ្សេងគ្នា",
+          "បោះបាយបិណ្ឌមុនភ្លឺ",
+          "សូត្រធម៌ឧទ្ទិសដល់ដូនតា",
+          "ការជួបជុំញ៉ាំអាហារជាមួយក្រុមគ្រួសារ"
+        ],
+        "keyActivities": [
+          "ពិធីបោះបាយបិណ្ឌមុនភ្លឺ",
+          "ការធ្វើទាននៅវត្ត",
+          "ការប្រទានពរពីព្រះសង្ឃ"
+        ],
+        "durationDays": 15
+      }
+    }
+  },
+  {
+    "id": "water_festival",
+    "title": "Bon Om Touk (Water & Moon Festival)",
+    "khmerTitle": "បុណ្យអុំទូក បណ្តែតប្រទីប និងសំពះព្រះខែ",
+    "category": "FESTIVALS",
+    "shortDescription": "Exhilarating November festival celebrating the flow reversal of Tonle Sap River.",
+    "description": "Bon Om Touk takes place at the November full moon, marking the natural phenomenon where the Tonle Sap River reverses its current back into the Mekong. Millions gather along the Phnom Penh riverfront to watch hundreds of colorful dragon boats (Toukngeak) race. At night, illuminated royal floats (Bandaet Pratip) glide across the water while crowds eat Ak Ambok (flattened rice) during moon worship (Sampeas Preah Khae).",
+    "historicalEra": "Angkorian Era (Naval victory celebrations of King Jayavarman VII)",
+    "location": {
+      "name": "Tonle Sap Riverfront",
+      "province": "Phnom Penh",
+      "latitude": 11.5683,
+      "longitude": 104.935
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Water_festival_in_Phnom_Penh_16.jpg/960px-Water_festival_in_Phnom_Penh_16.jpg",
+    "imageCredit": {
+      "author": "Codas",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_festival_in_Phnom_Penh_16.jpg"
+    },
+    "funFacts": [
+      "Dragon boats carry up to 80 rowers clad in matching uniforms paddling to rhythmic drumbeats.",
+      "The Tonle Sap is one of the only rivers in the world whose flow direction reverses twice a year."
+    ],
+    "significance": "Celebration of agricultural abundance, Mekong river life, and naval prowess.",
+    "tags": [
+      "Water Festival",
+      "Bon Om Touk",
+      "Boat Race",
+      "Tonle Sap",
+      "Phnom Penh"
+    ],
+    "isFeatured": true,
+    "rating": 4.9,
+    "details": {
+      "type": "Festivals",
+      "seasonOrDate": "November (Full Moon of Kadeuk lunar month)",
+      "traditions": [
+        "Dragon Boat Races (Om Touk)",
+        "Illuminated River Floats (Bandaet Pratip)",
+        "Moon Salutation (Sampeas Preah Khae)",
+        "Eating Flattened Rice with Banana & Coconut (Eat Ak Ambok)"
+      ],
+      "keyActivities": [
+        "National boat racing championships",
+        "Night fireworks show",
+        "Riverfront concerts"
+      ],
+      "durationDays": 3
+    },
+    "khmer": {
+      "shortDescription": "ពិធីបុណ្យដ៏សប្បាយរីករាយក្នុងខែវិច្ឆិកា អបអរការហូរត្រឡប់នៃទន្លេសាប។",
+      "description": "បុណ្យអុំទូក ប្រព្រឹត្តទៅនៅថ្ងៃពេញបូណ៌មីខែវិច្ឆិកា ដែលជាពេលទន្លេសាបហូរត្រឡប់ទៅទន្លេមេគង្គវិញ។ មនុស្សរាប់លាននាក់ជួបជុំគ្នាតាមមាត់ទន្លេភ្នំពេញ ដើម្បីទស្សនាការប្រណាំងទូកងរាប់រយគ្រឿង។ ពេលយប់ ប្រទីបបណ្ដែតភ្លឺចែងចាំងរសាត់លើទឹក ខណៈប្រជាជនហូបអំបុកក្នុងពិធីសំពះព្រះខែ។",
+      "significance": "ការអបអរភាពសម្បូរបែបនៃកសិកម្ម ជីវិតតាមទន្លេមេគង្គ និងកម្លាំងកងទ័ពជើងទឹក។",
+      "funFacts": [
+        "ទូកងនីមួយៗផ្ទុកអ្នកអុំរហូតដល់ ៨០ នាក់ ស្លៀកពាក់ឯកសណ្ឋានដូចគ្នា អុំតាមចង្វាក់ស្គរ។",
+        "ទន្លេសាបជាទន្លេមួយក្នុងចំណោមទន្លេតិចតួចលើពិភពលោក ដែលប្ដូរទិសហូរពីរដងក្នុងមួយឆ្នាំ។"
+      ],
+      "historicalEra": "សម័យអង្គរ (អបអរជ័យជម្នះនាវាចររបស់ព្រះបាទជ័យវរ្ម័នទី៧)",
+      "details": {
+        "type": "Festivals",
+        "seasonOrDate": "ខែវិច្ឆិកា (ថ្ងៃពេញបូណ៌មី ខែកត្តិក)",
+        "traditions": [
+          "ការប្រណាំងទូកង (អុំទូក)",
+          "ប្រទីបបណ្ដែតលើទឹក (បណ្ដែតប្រទីប)",
+          "ការសំពះព្រះខែ",
+          "ការហូបអំបុកជាមួយចេក និងដូង (អកអំបុក)"
+        ],
+        "keyActivities": [
+          "ការប្រកួតប្រណាំងទូកថ្នាក់ជាតិ",
+          "ការបាញ់កាំជ្រួចពេលយប់",
+          "ការប្រគុំតន្ត្រីតាមមាត់ទន្លេ"
+        ],
+        "durationDays": 3
+      }
+    }
+  },
+  {
+    "id": "royal_ploughing_ceremony",
+    "title": "Preah Reach Pithi Chrot Preah Neangkoal",
+    "khmerTitle": "ព្រះរាជពិធីច្រត់ព្រះនង្គ័ល",
+    "category": "FESTIVALS",
+    "shortDescription": "Ancient agricultural ritual predicting harvests by observing sacred royal oxen.",
+    "description": "Held in May to mark the beginning of the rice planting season, this royal ritual features a ceremonial ploughing of sacred ground led by royal representatives. Afterwards, two sacred royal oxen (Preah Neangkoal) are offered seven trays of food: rice, corn, beans, sesame, grass, water, and wine. Astrologers interpret which crops the oxen eat to forecast annual rainfall, crop yields, and weather.",
+    "historicalEra": "Funan/Angkorian Royal Agricultural Rites",
+    "location": {
+      "name": "Veal Preah Meru (Royal Park)",
+      "province": "Phnom Penh",
+      "latitude": 11.5647,
+      "longitude": 104.9292
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/26630682203_86a6494b44_o_-_Copy.jpg/960px-26630682203_86a6494b44_o_-_Copy.jpg",
+    "imageCredit": {
+      "author": "United States Embassy Phnom Penh, Cambodia photo by Un Yarat",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:26630682203_86a6494b44_o_-_Copy.jpg"
+    },
+    "funFacts": [
+      "If the royal oxen choose rice and corn, abundant grain harvests are predicted for the year.",
+      "If they drink wine, astrologers warn of potential security disturbances or disputes."
+    ],
+    "significance": "Royal blessing for the nation's farmers and agricultural prosperity.",
+    "tags": [
+      "Royal Ploughing",
+      "Agriculture",
+      "Royal Oxen",
+      "Rice Planting",
+      "May"
+    ],
+    "isFeatured": false,
+    "rating": 4.7,
+    "details": {
+      "type": "Festivals",
+      "seasonOrDate": "May (4th day of waning moon of Visak lunar month)",
+      "traditions": [
+        "Ceremonial triple ploughing of sacred field",
+        "Royal Oxen food selection prediction",
+        "Blessing of rice seeds distributed to farmers"
+      ],
+      "keyActivities": [
+        "Royal procession",
+        "Oxen feeding ritual",
+        "Astrological harvest declaration"
+      ],
+      "durationDays": 1
+    },
+    "khmer": {
+      "shortDescription": "ពិធីកសិកម្មបុរាណ ដែលទស្សន៍ទាយទិន្នផលដំណាំ ដោយមើលគោឧសភរាជពិសិដ្ឋ។",
+      "description": "ព្រះរាជពិធីច្រត់ព្រះនង្គ័ល ប្រារព្ធនៅខែឧសភា ដើម្បីចាប់ផ្ដើមរដូវដាំស្រូវ ដោយមានការភ្ជួរដីពិសិដ្ឋដឹកនាំដោយតំណាងរាជវាំង។ បន្ទាប់មក គោឧសភរាជពីរ ត្រូវបានគេជូនថាសអាហារប្រាំពីរ៖ ស្រូវ ពោត សណ្ដែក ល្ង ស្មៅ ទឹក និងស្រា។ ហោរាបកស្រាយថា គោស៊ីអ្វី ដើម្បីទស្សន៍ទាយទឹកភ្លៀង ទិន្នផលដំណាំ និងអាកាសធាតុប្រចាំឆ្នាំ។",
+      "significance": "ពរជ័យរាជវាំងសម្រាប់កសិករទូទាំងប្រទេស និងភាពរុងរឿងនៃកសិកម្ម។",
+      "funFacts": [
+        "បើគោឧសភរាជស៊ីស្រូវ និងពោត គេទស្សន៍ទាយថា ឆ្នាំនោះនឹងមានទិន្នផលគ្រាប់ធញ្ញជាតិច្រើន។",
+        "បើគោផឹកស្រា ហោរាព្រមានពីភាពចលាចល ឬជម្លោះដែលអាចកើតមាន។"
+      ],
+      "historicalEra": "ពិធីកសិកម្មរាជវាំង សម័យហ្វូណន / អង្គរ",
+      "details": {
+        "type": "Festivals",
+        "seasonOrDate": "ខែឧសភា (ថ្ងៃ ៤ រោច ខែពិសាខ)",
+        "traditions": [
+          "ការភ្ជួរដីពិសិដ្ឋបីជុំ",
+          "ការទស្សន៍ទាយពីអាហារដែលគោឧសភរាជជ្រើសរើស",
+          "ការប្រទានពរគ្រាប់ពូជស្រូវ ចែកដល់កសិករ"
+        ],
+        "keyActivities": [
+          "ក្បួនដង្ហែរាជវាំង",
+          "ពិធីជូនអាហារគោ",
+          "ការប្រកាសទស្សន៍ទាយផលដំណាំ"
+        ],
+        "durationDays": 1
+      }
+    }
+  },
+  {
+    "id": "fish_amok",
+    "title": "Fish Amok",
+    "khmerTitle": "អាម៉ុកត្រី",
+    "category": "CUISINE",
+    "shortDescription": "The national dish of Cambodia: silky steamed fish curry wrapped in banana leaf cups.",
+    "description": "Fish Amok (Amok Trey) is Cambodia's undisputed culinary masterpiece. Fresh snakehead or catfish fillets are gently coated in rich coconut cream, fresh egg, fish sauce, and freshly pounded green Kroeung (lemongrass, galangal, kaffir lime zest, turmeric, garlic, shallots). The mixture is placed over torn wild noni leaves (Sleok Yor) in folded banana leaf bowls and gently steamed into a mousseline-like soufflé.",
+    "historicalEra": "Angkorian Royal Cuisine Tradition",
+    "location": {
+      "name": "Traditional Khmer Restaurants",
+      "province": "Siem Reap",
+      "latitude": 13.3611,
+      "longitude": 103.8597
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Fish_Amok_with_Rice.jpg/960px-Fish_Amok_with_Rice.jpg",
+    "imageCredit": {
+      "author": "sharonang",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fish_Amok_with_Rice.jpg"
+    },
+    "funFacts": [
+      "Noni leaves give authentic Amok a subtle herbal bitterness that balances rich coconut cream.",
+      "Steaming inside banana leaf cups infuses a delicate sweet floral aroma."
+    ],
+    "significance": "National culinary icon representing the harmony of freshwater fish and aromatic herbs.",
+    "tags": [
+      "Fish Amok",
+      "National Dish",
+      "Curry",
+      "Steamed",
+      "Kroeung",
+      "Coconut"
+    ],
+    "isFeatured": true,
+    "rating": 5.0,
+    "details": {
+      "type": "Cuisine",
+      "flavorProfile": "Silky, aromatic, creamy coconut with subtle citrus and earthy turmeric notes",
+      "keyIngredients": [
+        "Fresh river fish (Snakehead/Catfish)",
+        "Green Kroeung paste (Lemongrass, Galangal, Kaffir Lime, Turmeric)",
+        "Fresh Coconut Cream & Milk",
+        "Wild Noni leaves (Sleok Yor)",
+        "Prahok (Fermented fish paste)"
+      ],
+      "recipeOverview": [
+        "Pound fresh herbs into Kroeung paste using a stone mortar",
+        "Whisk coconut cream, egg, fish sauce, Kroeung, and fish fillets",
+        "Line folded banana leaf cups with fresh noni leaves",
+        "Pour mixture into cups and steam over boiling water for 20 minutes",
+        "Garnish with sliced red chili and kaffir lime ribbons"
+      ],
+      "spiceLevel": "Mild"
+    },
+    "khmer": {
+      "shortDescription": "ម្ហូបជាតិរបស់កម្ពុជា៖ អាម៉ុកត្រីចំហុយទន់រលោង ក្នុងស្បង់ស្លឹកចេក។",
+      "description": "អាម៉ុកត្រី ជាស្នាដៃម្ហូបដ៏ល្បីបំផុតរបស់កម្ពុជា។ សាច់ត្រីរ៉ស់ ឬត្រីអណ្ដែងស្រស់ ត្រូវបានលាយជាមួយខ្ទិះដូង ពង ទឹកត្រី និងគ្រឿងខ្មែរពណ៌បៃតងបុកថ្មីៗ (ស្លឹកគ្រៃ រំដេង ស្បែកក្រូចសើច រមៀត ខ្ទឹមស និងខ្ទឹមក្រហម)។ គេដាក់គ្រឿងនេះលើស្លឹកញ៉រ ក្នុងស្បង់ស្លឹកចេក រួចចំហុយថ្នមៗរហូតដល់ទន់ដូចនំ។",
+      "significance": "និមិត្តរូបម្ហូបជាតិ ដែលបង្ហាញពីភាពសុខដុមរវាងត្រីទឹកសាប និងរុក្ខជាតិក្លិនក្រអូប។",
+      "funFacts": [
+        "ស្លឹកញ៉រធ្វើឲ្យអាម៉ុកពិតប្រាកដមានរសជាតិល្វីងបន្តិច ដែលធ្វើឲ្យខ្ទិះដូងមិនជ្រាយពេក។",
+        "ការចំហុយក្នុងស្បង់ស្លឹកចេក ផ្ដល់នូវក្លិនក្រអូបផ្អែមស្រាលៗ។"
+      ],
+      "historicalEra": "ប្រពៃណីម្ហូបរាជវាំងសម័យអង្គរ",
+      "details": {
+        "type": "Cuisine",
+        "flavorProfile": "ទន់រលោង ក្រអូប ខ្ទិះដូងឈ្ងុយ មានរសជាតិក្រូចឆ្មារ និងរមៀតស្រាលៗ",
+        "keyIngredients": [
+          "ត្រីទន្លេស្រស់ (ត្រីរ៉ស់ ឬត្រីអណ្ដែង)",
+          "គ្រឿងបៃតង (ស្លឹកគ្រៃ រំដេង ក្រូចសើច រមៀត)",
+          "ខ្ទិះ និងទឹកដោះដូងស្រស់",
+          "ស្លឹកញ៉រ",
+          "ប្រហុក"
+        ],
+        "recipeOverview": [
+          "បុកគ្រឿងស្រស់ក្នុងត្បាល់ថ្ម",
+          "លាយខ្ទិះដូង ពង ទឹកត្រី គ្រឿង និងសាច់ត្រី",
+          "ក្រាលស្លឹកញ៉រក្នុងស្បង់ស្លឹកចេក",
+          "ចាក់ល្បាយចូលស្បង់ ហើយចំហុយលើទឹកពុះ ២០ នាទី",
+          "លម្អដោយម្ទេសក្រហម និងស្លឹកក្រូចសើចហាន់ស្ដើងៗ"
+        ],
+        "spiceLevel": "ហឹរតិច"
+      }
+    }
+  },
+  {
+    "id": "samlor_korko",
+    "title": "Samlor Korko",
+    "khmerTitle": "សម្លកកូរ",
+    "category": "CUISINE",
+    "shortDescription": "Centuries-old nourishing harvest soup packed with green vegetables, fish, and toasted rice.",
+    "description": "Samlor Korko ('Stirring Soup') is widely considered Cambodia's true ancestral national dish. Traditionally consumed by farmers and royalty alike, it combines seasonal countryside vegetables (green papaya, green banana, eggplant, long beans, pumpkin, pumpkin leaves) with fresh river catfish or pork belly. The signature thickness and smoky flavor come from ground toasted rice (Rith) stirred into green Kroeung and Prahok broth.",
+    "historicalEra": "Pre-Angkorian Indigenous Culinary Tradition",
+    "location": {
+      "name": "Kampong Thom & Countryside Kitchens",
+      "province": "Kampong Thom",
+      "latitude": 12.7111,
+      "longitude": 104.8889
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Samlor_Korko_Khmer_at_Peace_Cafe.jpg/960px-Samlor_Korko_Khmer_at_Peace_Cafe.jpg",
+    "imageCredit": {
+      "author": "Mx. Granger",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samlor_Korko_Khmer_at_Peace_Cafe.jpg"
+    },
+    "funFacts": [
+      "Legend says a true Samlor Korko should contain at least 10 different green vegetables and herbs.",
+      "'Korko' means to continuously stir as ingredients are added in sequence."
+    ],
+    "significance": "Ultimate comforting home-style soup showcasing Cambodian biodiversity.",
+    "tags": [
+      "Samlor Korko",
+      "Soup",
+      "Harvest",
+      "Health",
+      "Traditional"
+    ],
+    "isFeatured": true,
+    "rating": 4.8,
+    "details": {
+      "type": "Cuisine",
+      "flavorProfile": "Savory, herbal, smoky, complex, deeply comforting",
+      "keyIngredients": [
+        "Toasted ground rice (Rith)",
+        "Green Kroeung paste",
+        "Prahok fermented fish paste",
+        "River catfish or pork belly",
+        "Green papaya, raw banana, pumpkin, eggplant, Moringa leaves"
+      ],
+      "recipeOverview": [
+        "Sear fish/meat with Kroeung and Prahok until fragrant",
+        "Add hard green vegetables and simmer in stock",
+        "Stir in toasted ground rice to thicken broth",
+        "Add delicate green leaf vegetables right before serving"
+      ],
+      "spiceLevel": "Mild"
+    },
+    "khmer": {
+      "shortDescription": "សម្លរបុរាណដ៏មានជីវជាតិ ពោរពេញដោយបន្លែបៃតង ត្រី និងអង្ករលីង។",
+      "description": "សម្លកកូរ ត្រូវបានគេចាត់ទុកថាជាម្ហូបជាតិពីដូនតាពិតប្រាកដរបស់កម្ពុជា។ ទាំងកសិករ និងរាជវង្សតែងបរិភោគ វាផ្សំបន្លែតាមរដូវនៅជនបទ (ល្ហុងខ្ចី ចេកខ្ចី ត្រប់ សណ្ដែកកួរ ល្ពៅ និងស្លឹកល្ពៅ) ជាមួយត្រីឆ្ដោ ឬសាច់ជ្រូកបីជាន់។ ភាពខាប់ និងក្លិនឈ្ងុយប្លែករបស់វា មកពីអង្ករលីងបុក ដែលកូរចូលក្នុងគ្រឿងបៃតង និងទឹកប្រហុក។",
+      "significance": "សម្លផ្ទះដ៏កក់ក្ដៅ ដែលបង្ហាញពីជីវចម្រុះរបស់កម្ពុជា។",
+      "funFacts": [
+        "រឿងព្រេងនិយាយថា សម្លកកូរពិតប្រាកដ ត្រូវមានបន្លែ និងរុក្ខជាតិបៃតងយ៉ាងហោចណាស់ ១០ មុខ។",
+        "«កកូរ» មានន័យថា កូរជាប់ជានិច្ច ខណៈដាក់គ្រឿងផ្សំម្ដងមួយៗ។"
+      ],
+      "historicalEra": "ប្រពៃណីម្ហូបជនជាតិដើម មុនសម័យអង្គរ",
+      "details": {
+        "type": "Cuisine",
+        "flavorProfile": "ឈ្ងុយ មានរសជាតិរុក្ខជាតិ ក្លិនលីង ស្មុគស្មាញ និងកក់ក្ដៅ",
+        "keyIngredients": [
+          "អង្ករលីងបុក",
+          "គ្រឿងបៃតង",
+          "ប្រហុក",
+          "ត្រីឆ្ដោ ឬសាច់ជ្រូកបីជាន់",
+          "ល្ហុងខ្ចី ចេកខ្ចី ល្ពៅ ត្រប់ និងស្លឹកម្រុំ"
+        ],
+        "recipeOverview": [
+          "ឆាត្រី ឬសាច់ជាមួយគ្រឿង និងប្រហុក រហូតឈ្ងុយ",
+          "ដាក់បន្លែរឹងៗ ហើយស្ងោរក្នុងទឹកស៊ុប",
+          "កូរអង្ករលីងចូល ដើម្បីឲ្យសម្លខាប់",
+          "ដាក់បន្លែស្លឹកទន់ៗ មុនពេលលើក"
+        ],
+        "spiceLevel": "ហឹរតិច"
+      }
+    }
+  },
+  {
+    "id": "nom_banh_chok",
+    "title": "Nom Banh Chok",
+    "khmerTitle": "នំបាញ់ចុក",
+    "category": "CUISINE",
+    "shortDescription": "Hand-pressed fermented rice noodles topped with warm lemongrass fish gravy and fresh herbs.",
+    "description": "Nom Banh Chok is Cambodia's beloved traditional breakfast. Fermented rice is laboriously stone-ground, pressed into fine noodles through copper dies into boiling water. Served at room temperature topped with a warm green fish curry gravy (Samlor Khmer) made from pounded river fish, coconut milk, yellow Kroeung, and fingerroot (Kchay), accompanied by a mountain of raw banana blossom, cucumbers, bean sprouts, and fresh mint.",
+    "historicalEra": "Angkorian Era (depicted in folklore tales of Devat-Nom Banh Chok)",
+    "location": {
+      "name": "Preah Dak Village",
+      "province": "Siem Reap",
+      "latitude": 13.4333,
+      "longitude": 103.95
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Num_Banh_Chok.jpg/960px-Num_Banh_Chok.jpg",
+    "imageCredit": {
+      "author": "Thomas Wanhoff from Siem Reap, Cambodia",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Num_Banh_Chok.jpg"
+    },
+    "funFacts": [
+      "Preah Dak village near Banteay Srei is world-famous as the epicenter of handmade Nom Banh Chok.",
+      "Women traditionally carried Nom Banh Chok baskets balanced on shoulder poles (Rong) through villages."
+    ],
+    "significance": "Essential daily Khmer breakfast and celebratory feast dish.",
+    "tags": [
+      "Nom Banh Chok",
+      "Rice Noodles",
+      "Breakfast",
+      "Preah Dak",
+      "Curry"
+    ],
+    "isFeatured": false,
+    "rating": 4.9,
+    "details": {
+      "type": "Cuisine",
+      "flavorProfile": "Fresh, earthy lemongrass, subtle fish richness, refreshing herbal crunch",
+      "keyIngredients": [
+        "Hand-pressed fermented rice noodles",
+        "De-boned minced river fish",
+        "Kroeung with fingerroot (Kchay) & turmeric",
+        "Thin coconut milk",
+        "Raw banana blossom, water lily stems, cucumber, mint, wild basil"
+      ],
+      "recipeOverview": [
+        "Boil fish with lemongrass and de-bone flesh",
+        "Pound fish with Kroeung and fingerroot in mortar",
+        "Simmer fish paste in coconut milk broth",
+        "Ladle warm gravy over fresh rice noodles and garnish with herbs"
+      ],
+      "spiceLevel": "Mild"
+    },
+    "khmer": {
+      "shortDescription": "នំបញ្ចុកសរសៃអង្ករជូរ ដែលច្របាច់ដោយដៃ ចាក់ជាមួយសម្លប្រហើរត្រីស្លឹកគ្រៃ និងបន្លែស្រស់។",
+      "description": "នំបញ្ចុក ជាអាហារពេលព្រឹកប្រពៃណីដែលខ្មែរស្រឡាញ់។ អង្ករត្រាំឲ្យជូរ ត្រូវបានកិនដោយត្បាល់ថ្ម រួចច្របាច់ជាសរសៃល្អិតៗ តាមផ្ដិតស្ពាន់ ចូលក្នុងទឹកពុះ។ គេបរិភោគនៅសីតុណ្ហភាពធម្មតា ចាក់សម្លខ្មែរពណ៌បៃតងក្ដៅៗ ធ្វើពីត្រីទន្លេបុក ខ្ទិះដូង គ្រឿងលឿង និងខ្ជាយ ព្រមជាមួយត្រយូងចេក ត្រសក់ សណ្ដែកបណ្ដុះ និងជីអង្កាមស្រស់ៗ។",
+      "significance": "អាហារពេលព្រឹកប្រចាំថ្ងៃដ៏សំខាន់របស់ខ្មែរ និងជាម្ហូបក្នុងពិធីបុណ្យ។",
+      "funFacts": [
+        "ភូមិព្រះដាក់ ក្បែរប្រាសាទបន្ទាយស្រី ល្បីល្បាញជាមជ្ឈមណ្ឌលនៃនំបញ្ចុកធ្វើដោយដៃ។",
+        "កាលពីមុន ស្ត្រីតែងរែកល្អីនំបញ្ចុក ដើរលក់តាមភូមិ។"
+      ],
+      "historicalEra": "សម័យអង្គរ (មាននៅក្នុងរឿងព្រេងទេវតានំបញ្ចុក)",
+      "details": {
+        "type": "Cuisine",
+        "flavorProfile": "ស្រស់ ក្លិនស្លឹកគ្រៃ រសជាតិត្រីស្រាល និងបន្លែស្រួយស្រស់",
+        "keyIngredients": [
+          "នំបញ្ចុកច្របាច់ដោយដៃ",
+          "សាច់ត្រីទន្លេបេះឆ្អឹង",
+          "គ្រឿងដាក់ខ្ជាយ និងរមៀត",
+          "ទឹកដោះដូងរាវ",
+          "ត្រយូងចេក ព្រលិត ត្រសក់ ជីអង្កាម និងជីរនាងវង"
+        ],
+        "recipeOverview": [
+          "ស្ងោរត្រីជាមួយស្លឹកគ្រៃ ហើយបេះឆ្អឹង",
+          "បុកត្រីជាមួយគ្រឿង និងខ្ជាយក្នុងត្បាល់",
+          "រំងាស់សាច់ត្រីក្នុងទឹកដោះដូង",
+          "ចាក់សម្លក្ដៅៗលើនំបញ្ចុក ហើយដាក់បន្លែ"
+        ],
+        "spiceLevel": "ហឹរតិច"
+      }
+    }
+  },
+  {
+    "id": "beef_lok_lak",
+    "title": "Beef Lok Lak",
+    "khmerTitle": "ឡុកឡាក់សាច់គោ",
+    "category": "CUISINE",
+    "shortDescription": "Wok-seared tender beef cubes served over crisp lettuce and Kampot pepper lime dip.",
+    "description": "Beef Lok Lak is a classic Cambodian wok stir-fry featuring tender marinated beef cubes seared on high heat. Served on a bed of crisp lettuce leaves, sliced ripe tomatoes, and sweet red onions. The soul of the dish is its dipping sauce: a zesty blend of freshly crushed Kampot black pepper, sea salt, and fresh lime juice.",
+    "historicalEra": "19th Century French Colonial era fusion with traditional Khmer seasoning",
+    "location": {
+      "name": "Kampot & Phnom Penh Bistros",
+      "province": "Kampot",
+      "latitude": 10.6167,
+      "longitude": 104.1833
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Cambodian_Lok_Lak.jpg",
+    "imageCredit": {
+      "author": "Stefan Fussan",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cambodian_Lok_Lak.jpg"
+    },
+    "funFacts": [
+      "'Lok Lak' refers to the rapid shaking action of the wok while flash-sear cooking the beef cubes.",
+      "Authentic Khmer Lok Lak must be served with Kampot Pepper lime dip, not tomato ketchup."
+    ],
+    "significance": "Popular celebration dish showcasing world-renowned Kampot pepper.",
+    "tags": [
+      "Beef Lok Lak",
+      "Kampot Pepper",
+      "Stir-fry",
+      "Wok",
+      "Phnom Penh"
+    ],
+    "isFeatured": false,
+    "rating": 4.7,
+    "details": {
+      "type": "Cuisine",
+      "flavorProfile": "Savory, tangy, peppery citrus kick, tender and juicy",
+      "keyIngredients": [
+        "Tenderloin beef cubes",
+        "Soy sauce, oyster sauce, garlic, palm sugar marinade",
+        "Crushed Kampot black pepper",
+        "Fresh lime juice",
+        "Crisp lettuce, tomato slices, onions"
+      ],
+      "recipeOverview": [
+        "Marinate beef cubes for 30 minutes in garlic soy mix",
+        "Mix Kampot pepper, salt, and fresh lime juice for dipping sauce",
+        "Flash sear beef cubes in smoking hot wok for 2 minutes",
+        "Plate over raw salad and serve hot with fried egg (optional)"
+      ],
+      "spiceLevel": "Medium"
+    },
+    "khmer": {
+      "shortDescription": "សាច់គោដុំៗឆាក្នុងខ្ទះភ្លើងខ្លាំង បរិភោគជាមួយសាឡាត់ និងទឹកជ្រលក់ម្រេចកំពតក្រូចឆ្មារ។",
+      "description": "ឡុកឡាក់សាច់គោ ជាម្ហូបឆាបុរាណរបស់កម្ពុជា ដែលមានសាច់គោប្រឡាក់គ្រឿងហាន់ជាដុំៗ ឆាលើភ្លើងខ្លាំង។ គេដាក់លើស្លឹកសាឡាត់ស្រួយ ប៉េងប៉ោះទុំ និងខ្ទឹមបារាំងក្រហម។ ព្រលឹងនៃម្ហូបនេះគឺទឹកជ្រលក់៖ ម្រេចខ្មៅកំពតបុកថ្មីៗ អំបិល និងទឹកក្រូចឆ្មារស្រស់។",
+      "significance": "ម្ហូបអបអរដ៏ពេញនិយម ដែលបង្ហាញពីម្រេចកំពតដ៏ល្បីល្បាញលើពិភពលោក។",
+      "funFacts": [
+        "«ឡុកឡាក់» សំដៅលើការអង្រួនខ្ទះយ៉ាងលឿន ពេលឆាសាច់គោ។",
+        "ឡុកឡាក់ខ្មែរពិតប្រាកដ ត្រូវបរិភោគជាមួយទឹកម្រេចកំពតក្រូចឆ្មារ មិនមែនទឹកប៉េងប៉ោះទេ។"
+      ],
+      "historicalEra": "សតវត្សរ៍ទី១៩ ការលាយបញ្ចូលគ្នាសម័យអាណានិគមបារាំង ជាមួយគ្រឿងទេសខ្មែរ",
+      "details": {
+        "type": "Cuisine",
+        "flavorProfile": "ឈ្ងុយ ជូរ ម្រេចហឹរ ក្រូចឆ្មារ សាច់ទន់ និងមានទឹក",
+        "keyIngredients": [
+          "សាច់គោល្អាត់ហាន់ជាដុំៗ",
+          "ទឹកស៊ីអ៊ីវ ប្រេងខ្យង ខ្ទឹមស និងស្ករត្នោត សម្រាប់ប្រឡាក់",
+          "ម្រេចខ្មៅកំពតបុក",
+          "ទឹកក្រូចឆ្មារស្រស់",
+          "សាឡាត់ ប៉េងប៉ោះ និងខ្ទឹមបារាំង"
+        ],
+        "recipeOverview": [
+          "ប្រឡាក់សាច់គោ ៣០ នាទី ក្នុងល្បាយខ្ទឹម និងស៊ីអ៊ីវ",
+          "លាយម្រេចកំពត អំបិល និងទឹកក្រូចឆ្មារ សម្រាប់ទឹកជ្រលក់",
+          "ឆាសាច់គោក្នុងខ្ទះក្ដៅខ្លាំង ២ នាទី",
+          "ដាក់លើសាឡាត់ ហើយបរិភោគក្ដៅៗ (អាចដាក់ពងទាចៀន)"
+        ],
+        "spiceLevel": "ហឹរមធ្យម"
+      }
+    }
+  },
+  {
+    "id": "kralan",
+    "title": "Kralan Sticky Rice",
+    "khmerTitle": "ក្រឡាន",
+    "category": "CUISINE",
+    "shortDescription": "Glutinous sticky rice, coconut milk, and black beans roasted inside bamboo cylinders.",
+    "description": "Kralan is a famous Cambodian countryside street snack. Fragrant sticky rice is mixed with sweet coconut milk, grated coconut meat, black beans, and a pinch of salt, then packed tightly into hollow fragrant bamboo shafts (Thmor bamboo). The open bamboo ends are sealed with coconut husks or banana leaves and roasted slowly over charcoal embers.",
+    "historicalEra": "Ancient Angkorian Military Rations & Countryside Tradition",
+    "location": {
+      "name": "Thma Kreb Kralan Village",
+      "province": "Kratie",
+      "latitude": 12.4833,
+      "longitude": 106.0167
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Roadside_kralan_vendor%2C_Siem_Reap_Province%2C_2018_%2801%29.jpg/960px-Roadside_kralan_vendor%2C_Siem_Reap_Province%2C_2018_%2801%29.jpg",
+    "imageCredit": {
+      "author": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roadside_kralan_vendor,_Siem_Reap_Province,_2018_(01).jpg"
+    },
+    "funFacts": [
+      "Khmer soldiers carried Kralan during ancient military marches because the bamboo kept rice fresh for days.",
+      "Thma Kreb in Kratie and Samrong Tong in Kampong Speu produce Cambodia's most prized Kralan."
+    ],
+    "significance": "Iconic eco-friendly snack baked in natural bamboo.",
+    "tags": [
+      "Kralan",
+      "Sticky Rice",
+      "Bamboo",
+      "Kratie",
+      "Street Food"
+    ],
+    "isFeatured": false,
+    "rating": 4.8,
+    "details": {
+      "type": "Cuisine",
+      "flavorProfile": "Sweet, rich coconut aroma, smoky wood-fired fragrance, chewy rice texture",
+      "keyIngredients": [
+        "Sticky glutinous rice (Ngap)",
+        "Fresh coconut cream & grated coconut",
+        "Pre-cooked black beans",
+        "Palm sugar & sea salt",
+        "Wild bamboo shafts & banana leaf plugs"
+      ],
+      "recipeOverview": [
+        "Soak sticky rice and mix with coconut cream, black beans, sugar, salt",
+        "Pack rice mixture into green bamboo cylinders",
+        "Plug ends with coconut husk",
+        "Roast over low charcoal embers turning frequently for 90 minutes",
+        "Peel outer burnt bamboo strip to expose clean inner husk before eating"
+      ],
+      "spiceLevel": "Sweet"
+    },
+    "khmer": {
+      "shortDescription": "បាយដំណើប ខ្ទិះដូង និងសណ្ដែកខ្មៅ ដុតក្នុងបំពង់ឫស្សី។",
+      "description": "ក្រឡាន ជាចំណីតាមផ្លូវដ៏ល្បីនៅជនបទកម្ពុជា។ អង្ករដំណើបក្រអូប ត្រូវបានលាយជាមួយខ្ទិះដូងផ្អែម សាច់ដូងកោស សណ្ដែកខ្មៅ និងអំបិលបន្តិច រួចញាត់យ៉ាងណែនក្នុងបំពង់ឫស្សីប្រហោង។ គេបិទចុងបំពង់ដោយសម្បកដូង ឬស្លឹកចេក រួចដុតយឺតៗលើរងើកធ្យូង។",
+      "significance": "ចំណីដ៏ល្បី និងស្រឡាញ់ធម្មជាតិ ដែលដុតក្នុងឫស្សី។",
+      "funFacts": [
+        "ទាហានខ្មែរបុរាណកាន់ក្រឡានពេលធ្វើដំណើរយោធា ព្រោះឫស្សីរក្សាបាយឲ្យស្រស់បានច្រើនថ្ងៃ។",
+        "ថ្មគ្រែ ខេត្តក្រចេះ និងសំរោងទង ខេត្តកំពង់ស្ពឺ ផលិតក្រឡានល្បីជាងគេបំផុតរបស់កម្ពុជា។"
+      ],
+      "historicalEra": "ស្បៀងយោធាបុរាណសម័យអង្គរ និងប្រពៃណីជនបទ",
+      "details": {
+        "type": "Cuisine",
+        "flavorProfile": "ផ្អែម ក្លិនខ្ទិះដូង ក្លិនឈ្ងុយភ្លើងឈើ និងបាយស្អិតខ្ចប",
+        "keyIngredients": [
+          "អង្ករដំណើប",
+          "ខ្ទិះដូង និងដូងកោស",
+          "សណ្ដែកខ្មៅចម្អិនរួច",
+          "ស្ករត្នោត និងអំបិល",
+          "បំពង់ឫស្សីព្រៃ និងស្លឹកចេកសម្រាប់បិទមាត់"
+        ],
+        "recipeOverview": [
+          "ត្រាំអង្ករដំណើប ហើយលាយជាមួយខ្ទិះដូង សណ្ដែកខ្មៅ ស្ករ និងអំបិល",
+          "ញាត់ល្បាយចូលក្នុងបំពង់ឫស្សីខ្ចី",
+          "បិទមាត់បំពង់ដោយសម្បកដូង",
+          "ដុតលើរងើកធ្យូងតិចៗ ហើយត្រឡប់ញឹកញាប់ ៩០ នាទី",
+          "បកសំបកឫស្សីដែលឆេះខាងក្រៅចេញ មុនពេលហូប"
+        ],
+        "spiceLevel": "ផ្អែម"
+      }
+    }
+  },
+  {
+    "id": "roneat_ek",
+    "title": "Roneat Ek",
+    "khmerTitle": "រនាតឯក",
+    "category": "INSTRUMENTS",
+    "shortDescription": "Primary lead wooden xylophone with 21 suspended bars over a curved boat soundbox.",
+    "description": "The Roneat Ek is the lead high-pitched xylophone of the sacred Pinpeat and Mahori orchestras. It consists of 21 rectangular wooden or bamboo bars (made of dense rosewood or bamboo) suspended by cord over an ornate boat-shaped sound resonator (Snaeng). The musician uses two mallets (padded for soft Mahori or hard for outdoor Pinpeat) to lead fast virtuosic melodic improvisations.",
+    "historicalEra": "Angkorian Era (bas-reliefs at Bayon and Angkor Wat)",
+    "location": {
+      "name": "Royal University of Fine Arts",
+      "province": "Phnom Penh",
+      "latitude": 11.5667,
+      "longitude": 104.9283
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Roneat_Ek.jpg",
+    "imageCredit": {
+      "author": "Emile Gsell",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roneat_Ek.jpg"
+    },
+    "funFacts": [
+      "The boat-shaped soundbox symbolizes the dragon/naga navigating sacred waters.",
+      "Bars are tuned by applying a mixture of beeswax and lead shavings underneath each bar end."
+    ],
+    "significance": "Leader of the classic Khmer Pinpeat royal court orchestra.",
+    "tags": [
+      "Roneat Ek",
+      "Xylophone",
+      "Pinpeat",
+      "Mahori",
+      "Rosewood"
+    ],
+    "isFeatured": true,
+    "rating": 4.9,
+    "details": {
+      "type": "Instruments",
+      "instrumentFamily": "Percussion Idiophone (Tuned Xylophone)",
+      "materialsUsed": [
+        "Neang Nuon / Rosewood bars",
+        "Carved teak soundbox",
+        "Beeswax tuning weight",
+        "Rawhide cord"
+      ],
+      "ensembleType": "Pinpeat & Mahori Orchestras",
+      "playingMethod": "Struck with two mallets (hard rawhide or padded cloth heads)"
+    },
+    "khmer": {
+      "shortDescription": "រនាតឯក ឧបករណ៍ឈើនាំមុខ មានបន្ទះ ២១ ព្យួរលើប្រអប់សំឡេងរាងទូក។",
+      "description": "រនាតឯក ជារនាតសំឡេងខ្ពស់ ដែលនាំមុខក្នុងវង់ភ្លេងពិណពាទ្យ និងមហោរី។ វាមានបន្ទះឈើ ឬឫស្សីចំនួន ២១ (ធ្វើពីឈើក្រញូង ឬឫស្សី) ព្យួរដោយខ្សែលើប្រអប់សំឡេងរាងទូកដ៏ស្អាត។ អ្នកលេងប្រើអន្លុងពីរ (រុំក្រណាត់សម្រាប់មហោរីទន់ ឬរឹងសម្រាប់ពិណពាទ្យនៅខាងក្រៅ) ដើម្បីនាំបទភ្លេងលឿនៗ និងច្នៃប្រឌិតដោយជំនាញ។",
+      "significance": "អ្នកនាំមុខនៃវង់ភ្លេងពិណពាទ្យរាជវាំងខ្មែរបុរាណ។",
+      "funFacts": [
+        "ប្រអប់សំឡេងរាងទូក ជានិមិត្តរូបនៃនាគ ដែលធ្វើដំណើរលើទឹកពិសិដ្ឋ។",
+        "បន្ទះនីមួយៗត្រូវបានតម្រូវសំឡេង ដោយបិទល្បាយក្រមួនឃ្មុំ និងកម្ទេចសំណនៅក្រោមចុងបន្ទះ។"
+      ],
+      "historicalEra": "សម័យអង្គរ (មានចម្លាក់លៀននៅប្រាសាទបាយ័ន និងអង្គរវត្ត)",
+      "details": {
+        "type": "Instruments",
+        "instrumentFamily": "ឧបករណ៍វាយ (រនាតមានសំឡេងកំណត់)",
+        "materialsUsed": [
+          "បន្ទះឈើនាងនួន ឬឈើក្រញូង",
+          "ប្រអប់សំឡេងឈើម៉ៃសាក់ឆ្លាក់",
+          "ក្រមួនឃ្មុំតម្រូវសំឡេង",
+          "ខ្សែស្បែក"
+        ],
+        "ensembleType": "វង់ភ្លេងពិណពាទ្យ និងមហោរី",
+        "playingMethod": "វាយដោយអន្លុងពីរ (ក្បាលរឹង ឬរុំក្រណាត់)"
+      }
+    }
+  },
+  {
+    "id": "chapei_dang_veng",
+    "title": "Chapei Dang Veng",
+    "khmerTitle": "ចាប៉ីដងវែង",
+    "category": "INSTRUMENTS",
+    "shortDescription": "Ancient long-necked plucked lute used in epic solo storytelling and song duels.",
+    "description": "The Chapei Dang Veng is a legendary two-stringed plucked lute featuring a long carved wooden neck (up to 1.8 meters) and a wooden flat soundbox. The musician plucks the strings using a horn plectrum attached to the index finger while improvising poetic lyrics, moral teachings, ancient myths, and humorous social commentaries.",
+    "historicalEra": "Angkorian Era (depicted on 12th-century temple lintels)",
+    "location": {
+      "name": "Kampong Speu & Phnom Penh Arts Centers",
+      "province": "Kampong Speu",
+      "latitude": 11.45,
+      "longitude": 104.5167
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Cambodian_musician_playing_Chapey%2C_1880.jpg/960px-Cambodian_musician_playing_Chapey%2C_1880.jpg",
+    "imageCredit": {
+      "author": "Émile Gsell (1838-1879)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cambodian_musician_playing_Chapey,_1880.jpg"
+    },
+    "funFacts": [
+      "Grand Master Kong Nay was the most iconic blind master of Chapei Dang Veng, known as the 'Ray Charles of Cambodia'.",
+      "Chapei masters can improvise rhyming lyrics on any topic given by the audience on the spot."
+    ],
+    "significance": "UNESCO Intangible Cultural Heritage in Need of Urgent Safeguarding (2016).",
+    "tags": [
+      "UNESCO",
+      "Chapei",
+      "Lute",
+      "Kong Nay",
+      "Storytelling"
+    ],
+    "isFeatured": true,
+    "rating": 5.0,
+    "details": {
+      "type": "Instruments",
+      "instrumentFamily": "Plucked Chordophone (Long-necked Lute)",
+      "materialsUsed": [
+        "Kranhung hardwood neck",
+        "Lightwood soundbox board",
+        "Buffalo horn plectrum & tuning pegs"
+      ],
+      "ensembleType": "Solo Storytelling & Chapei Ensemble",
+      "playingMethod": "Plucked with a horn plectrum worn on the right index finger"
+    },
+    "khmer": {
+      "shortDescription": "ចាប៉ីដងវែង ឧបករណ៍ដេញខ្សែបុរាណ ប្រើក្នុងការនិទានរឿង និងច្រៀងឆ្លើយឆ្លង។",
+      "description": "ចាប៉ីដងវែង ជាឧបករណ៍ដេញខ្សែពីរដ៏ល្បី ដែលមានដងឈើឆ្លាក់វែង (រហូតដល់ ១,៨ ម៉ែត្រ) និងប្រអប់សំឡេងឈើរាងសំប៉ែត។ អ្នកលេងដេញខ្សែដោយប្រើក្រចកស្នែងពាក់លើម្រាមចង្អុល ខណៈច្នៃប្រឌិតច្រៀងកំណាព្យ ការអប់រំសីលធម៌ រឿងព្រេងបុរាណ និងការរិះគន់សង្គមបែបកំប្លែង។",
+      "significance": "បេតិកភណ្ឌវប្បធម៌អរូបីរបស់យូណេស្កូ ដែលត្រូវការការពារជាបន្ទាន់ (២០១៦)។",
+      "funFacts": [
+        "លោកគ្រូ កុង ណៃ ជាគ្រូចាប៉ីពិការភ្នែកដ៏ល្បីបំផុត ដែលគេហៅថា «Ray Charles នៃកម្ពុជា»។",
+        "គ្រូចាប៉ីអាចច្នៃប្រឌិតច្រៀងជាកាព្យភ្លាមៗ លើប្រធានបទណាក៏ដោយ ដែលទស្សនិកជនស្នើ។"
+      ],
+      "historicalEra": "សម័យអង្គរ (មានឆ្លាក់លើផ្ដែរប្រាសាទសតវត្សរ៍ទី១២)",
+      "details": {
+        "type": "Instruments",
+        "instrumentFamily": "ឧបករណ៍ដេញខ្សែ (ចាប៉ីដងវែង)",
+        "materialsUsed": [
+          "ដងឈើក្រញូងរឹង",
+          "ក្ដារប្រអប់សំឡេងឈើស្រាល",
+          "ក្រចក និងស្លាបខ្សែធ្វើពីស្នែងក្របី"
+        ],
+        "ensembleType": "ការនិទានរឿងទោល និងក្រុមចាប៉ី",
+        "playingMethod": "ដេញដោយក្រចកស្នែង ពាក់លើម្រាមចង្អុលដៃស្ដាំ"
+      }
+    }
+  },
+  {
+    "id": "tro_khmer",
+    "title": "Tro Khmer",
+    "khmerTitle": "ទ្រខ្មែរ",
+    "category": "INSTRUMENTS",
+    "shortDescription": "Traditional three-stringed spike fiddle with coconut shell soundbox covered in snake skin.",
+    "description": "Tro Khmer is a delicate three-stringed vertical spike fiddle. Its resonator is crafted from a special coconut shell (Dung) covered with python or water snake skin. Played with a horsehair bow positioned between the strings, Tro Khmer produces a sweet, expressive, crying tone essential for classical Mahori court music and wedding ceremonies.",
+    "historicalEra": "Pre-Angkorian / Angkorian Era",
+    "location": {
+      "name": "Department of Performing Arts",
+      "province": "Phnom Penh",
+      "latitude": 11.56,
+      "longitude": 104.925
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Emile_gsell_cambodian_woman.jpg",
+    "imageCredit": {
+      "author": "Emile Gsell",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emile_gsell_cambodian_woman.jpg"
+    },
+    "funFacts": [
+      "The bow hair is permanently woven between the strings so it cannot be separated from the instrument.",
+      "A small wooden bridge rests on the python skin membrane to transfer string vibrations."
+    ],
+    "significance": "Soul of traditional Khmer string chamber ensembles.",
+    "tags": [
+      "Tro Khmer",
+      "Fiddle",
+      "Spike Fiddle",
+      "Mahori",
+      "Wedding Music"
+    ],
+    "isFeatured": false,
+    "rating": 4.8,
+    "details": {
+      "type": "Instruments",
+      "instrumentFamily": "Bowed Chordophone (Spike Fiddle)",
+      "materialsUsed": [
+        "Elephant ivory / Rosewood neck",
+        "Elephant coconut shell resonator",
+        "Python skin soundboard",
+        "Horsehair bow"
+      ],
+      "ensembleType": "Mahori Ensemble & Wedding Orchestra",
+      "playingMethod": "Bowed vertically while resting on the seated musician's lap"
+    },
+    "khmer": {
+      "shortDescription": "ទ្រខ្មែរ ឧបករណ៍អូសខ្សែបី ដែលមានប្រអប់សំឡេងពីលលាដ៍ដូង ស្រោបដោយស្បែកពស់។",
+      "description": "ទ្រខ្មែរ ជាឧបករណ៍អូសខ្សែបីបញ្ឈរដ៏ទន់ភ្លន់។ ប្រអប់សំឡេងរបស់វាធ្វើពីលលាដ៍ដូងពិសេស ស្រោបដោយស្បែកពស់ថ្លាន់ ឬពស់ទឹក។ លេងដោយប្រើធ្នូរោមសេះ ដែលដាក់នៅចន្លោះខ្សែ ទ្រខ្មែរបញ្ចេញសំឡេងផ្អែម ពោរពេញអារម្មណ៍ ដូចសំឡេងយំ ដែលសំខាន់សម្រាប់ភ្លេងមហោរី និងពិធីអាពាហ៍ពិពាហ៍។",
+      "significance": "ព្រលឹងនៃវង់ភ្លេងខ្សែប្រពៃណីខ្មែរ។",
+      "funFacts": [
+        "រោមធ្នូត្រូវបានត្បាញភ្ជាប់នៅចន្លោះខ្សែជាអចិន្ត្រៃយ៍ ដូច្នេះមិនអាចដកចេញពីឧបករណ៍បានទេ។",
+        "ស្ពានឈើតូចមួយដាក់លើស្បែកពស់ ដើម្បីបញ្ជូនរំញ័រខ្សែ។"
+      ],
+      "historicalEra": "សម័យមុនអង្គរ / អង្គរ",
+      "details": {
+        "type": "Instruments",
+        "instrumentFamily": "ឧបករណ៍អូសខ្សែ (ទ្រ)",
+        "materialsUsed": [
+          "ដងភ្លុក ឬឈើក្រញូង",
+          "ប្រអប់សំឡេងលលាដ៍ដូង",
+          "ស្បែកពស់ថ្លាន់",
+          "ធ្នូរោមសេះ"
+        ],
+        "ensembleType": "វង់មហោរី និងភ្លេងការ",
+        "playingMethod": "អូសបញ្ឈរ ដោយដាក់លើភ្លៅអ្នកលេងពេលអង្គុយ"
+      }
+    }
+  },
+  {
+    "id": "kraapeu",
+    "title": "Kraapeu (Crocodile Zither)",
+    "khmerTitle": "ក្រពើ",
+    "category": "INSTRUMENTS",
+    "shortDescription": "Floor-plucked zither hollowed into the shape of a crocodile with 3 strings.",
+    "description": "The Kraapeu (also known as Takhe) is a floor zither carved from a solid log of jackfruit wood shaped to resemble a stylized crocodile. It features three strings (two silk/nylon and one brass) running across raised wooden frets. The player seated on the floor plucks the strings with a pointed ivory or bone plectrum tied to the index finger.",
+    "historicalEra": "Angkorian Court Era",
+    "location": {
+      "name": "Siem Reap Music Conservation Center",
+      "province": "Siem Reap",
+      "latitude": 13.3622,
+      "longitude": 103.859
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Krapeu_%28Sounds_of_Angkor%29.jpg/960px-Krapeu_%28Sounds_of_Angkor%29.jpg",
+    "imageCredit": {
+      "author": "Turaids",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krapeu_(Sounds_of_Angkor).jpg"
+    },
+    "funFacts": [
+      "The head of the instrument is often carved into a crocodile head with mother-of-pearl teeth.",
+      "It produces a resonant buzzing timbre due to raised bamboo frets."
+    ],
+    "significance": "Unique Khmer string instrument bridging court and folk traditions.",
+    "tags": [
+      "Kraapeu",
+      "Crocodile Zither",
+      "Takhe",
+      "Zither",
+      "Plucked"
+    ],
+    "isFeatured": false,
+    "rating": 4.7,
+    "details": {
+      "type": "Instruments",
+      "instrumentFamily": "Plucked Board Zither",
+      "materialsUsed": [
+        "Hollowed Jackfruit wood body",
+        "Mother-of-pearl inlay",
+        "Brass & nylon strings",
+        "Bone frets"
+      ],
+      "ensembleType": "Mahori & Ayai Ensembles",
+      "playingMethod": "Plucked with a bone plectrum tied to index finger while fretting with left hand"
+    },
+    "khmer": {
+      "shortDescription": "ក្រពើ ឧបករណ៍ដេញខ្សែដាក់លើដី មានរាងដូចសត្វក្រពើ និងមានខ្សែបី។",
+      "description": "ក្រពើ (ឬ តាខេ) ជាឧបករណ៍ដេញខ្សែដាក់លើដី ឆ្លាក់ពីកំណាត់ឈើខ្នុរមួយដុំ ឲ្យមានរាងដូចសត្វក្រពើ។ វាមានខ្សែបី (ពីរធ្វើពីសូត្រ ឬនីឡុង និងមួយធ្វើពីលង្ហិន) ឆ្លងកាត់លើទ្រូងឈើខ្ពស់ៗ។ អ្នកលេងអង្គុយលើដី ដេញខ្សែដោយប្រើក្រចកស្រួចធ្វើពីភ្លុក ឬឆ្អឹង ចងនឹងម្រាមចង្អុល។",
+      "significance": "ឧបករណ៍ខ្សែប្លែកពីគេរបស់ខ្មែរ ដែលភ្ជាប់ប្រពៃណីរាជវាំង និងប្រជាប្រិយ។",
+      "funFacts": [
+        "ក្បាលឧបករណ៍ច្រើនតែឆ្លាក់ជារូបក្បាលក្រពើ ដែលមានធ្មេញធ្វើពីគ្រំ។",
+        "វាបញ្ចេញសំឡេងរំពងប្លែក ដោយសារទ្រូងឫស្សីខ្ពស់ៗ។"
+      ],
+      "historicalEra": "សម័យរាជវាំងអង្គរ",
+      "details": {
+        "type": "Instruments",
+        "instrumentFamily": "ឧបករណ៍ដេញខ្សែដាក់ផ្ទាល់ដី",
+        "materialsUsed": [
+          "តួឈើខ្នុរចោះប្រហោង",
+          "គ្រំលម្អ",
+          "ខ្សែលង្ហិន និងនីឡុង",
+          "ទ្រូងឆ្អឹង"
+        ],
+        "ensembleType": "វង់មហោរី និងអាយ៉ៃ",
+        "playingMethod": "ដេញដោយក្រចកឆ្អឹងចងនឹងម្រាមចង្អុល ហើយចុចខ្សែដោយដៃឆ្វេង"
+      }
+    }
+  },
+  {
+    "id": "chhing",
+    "title": "Chhing Finger Cymbals",
+    "khmerTitle": "ឈិង",
+    "category": "INSTRUMENTS",
+    "shortDescription": "Pair of small thick brass finger cymbals providing the foundational pulse for Khmer music.",
+    "description": "The Chhing consists of a pair of small, thick bowl-shaped cymbals forged from bronze or brass, joined by a cord. Held in both hands, one cymbal is struck against the edge of the other to produce two distinct sounds: an open ringing 'Chhing' sound and a muted dull 'Chhap' sound. The Chhing player acts as the conductor regulating the tempo and time cycle of the entire orchestra.",
+    "historicalEra": "Angkorian Era (carved on temple walls throughout Angkor)",
+    "location": {
+      "name": "National Museum of Cambodia",
+      "province": "Phnom Penh",
+      "latitude": 11.5658,
+      "longitude": 104.9288
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Ching_%28musical_instrument%29.jpg/960px-Ching_%28musical_instrument%29.jpg",
+    "imageCredit": {
+      "author": "Paul_012",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ching_(musical_instrument).jpg"
+    },
+    "funFacts": [
+      "Without the Chhing, a Pinpeat or Mahori orchestra cannot maintain rhythm.",
+      "The alternating 'Chhing' (open) and 'Chhap' (closed) strikes define Khmer musical meter."
+    ],
+    "significance": "Metronome and rhythmic heartbeat of Cambodian classical music.",
+    "tags": [
+      "Chhing",
+      "Cymbals",
+      "Percussion",
+      "Rhythm",
+      "Pinpeat"
+    ],
+    "isFeatured": false,
+    "rating": 4.8,
+    "details": {
+      "type": "Instruments",
+      "instrumentFamily": "Percussion Idiophone (Vessel Cymbals)",
+      "materialsUsed": [
+        "Heavy cast bronze / brass alloy",
+        "Braided silk cord"
+      ],
+      "ensembleType": "All traditional Khmer ensembles (Pinpeat, Mahori, Lakhon Khol)",
+      "playingMethod": "Struck edge-to-edge for open ring or clamped together for damped stroke"
+    },
+    "khmer": {
+      "shortDescription": "ឈិង គូឈិងលង្ហិនតូចៗក្រាស់ ដែលផ្ដល់ចង្វាក់មូលដ្ឋានដល់ភ្លេងខ្មែរ។",
+      "description": "ឈិង មានគូឈិងតូចៗក្រាស់ រាងដូចចាន ធ្វើពីសំរិទ្ធ ឬលង្ហិន ភ្ជាប់គ្នាដោយខ្សែ។ កាន់ដោយដៃទាំងពីរ គេគោះឈិងមួយនឹងគែមឈិងមួយទៀត ដើម្បីបញ្ចេញសំឡេងពីរខុសគ្នា៖ សំឡេងរំពង «ឈិង» និងសំឡេងទប់ «ឆាប»។ អ្នកលេងឈិង ធ្វើជាអ្នកដឹកនាំ ដែលកំណត់ល្បឿន និងវដ្ដចង្វាក់នៃវង់ភ្លេងទាំងមូល។",
+      "significance": "នាឡិកាចង្វាក់ និងបេះដូងនៃភ្លេងបុរាណកម្ពុជា។",
+      "funFacts": [
+        "បើគ្មានឈិង វង់ភ្លេងពិណពាទ្យ ឬមហោរី មិនអាចរក្សាចង្វាក់បានទេ។",
+        "ការគោះឆ្លាស់គ្នា «ឈិង» (បើក) និង «ឆាប» (បិទ) កំណត់ចង្វាក់ភ្លេងខ្មែរ។"
+      ],
+      "historicalEra": "សម័យអង្គរ (មានឆ្លាក់លើជញ្ជាំងប្រាសាទទូទាំងតំបន់អង្គរ)",
+      "details": {
+        "type": "Instruments",
+        "instrumentFamily": "ឧបករណ៍វាយ (ឈិងរាងចាន)",
+        "materialsUsed": [
+          "សំរិទ្ធ ឬលង្ហិនចាក់ពុម្ពក្រាស់",
+          "ខ្សែសូត្រក្រងចងភ្ជាប់"
+        ],
+        "ensembleType": "វង់ភ្លេងខ្មែរប្រពៃណីទាំងអស់ (ពិណពាទ្យ មហោរី ល្ខោនខោល)",
+        "playingMethod": "គោះគែមនឹងគែម ដើម្បីបានសំឡេងរំពង ឬគៀបជាប់គ្នា ដើម្បីបានសំឡេងទប់"
+      }
+    }
+  },
+  {
+    "id": "skor_thom",
+    "title": "Skor Thom Barrel Drums",
+    "khmerTitle": "ស្គរធំ",
+    "category": "INSTRUMENTS",
+    "shortDescription": "Pair of large double-headed barrel drums struck with thick wooden beaters in Pinpeat.",
+    "description": "Skor Thom are large paired barrel drums hollowed from solid hardwood logs and covered with buffalo skin heads tuned to different pitches (one high-pitched male drum, one low-pitched female drum). Positioned at an angle on wooden stands, the drummer strikes the drumheads and wooden shells with heavy wooden sticks, providing thunderous rhythmic energy during royal dance battles and shadow theater.",
+    "historicalEra": "Angkorian Era (bas-reliefs at Angkor Wat)",
+    "location": {
+      "name": "Royal Palace Music Pavilion",
+      "province": "Phnom Penh",
+      "latitude": 11.5625,
+      "longitude": 104.9315
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Skor_thom_%28Sounds_of_Angkor%29.jpg/960px-Skor_thom_%28Sounds_of_Angkor%29.jpg",
+    "imageCredit": {
+      "author": "Turaids",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skor_thom_(Sounds_of_Angkor).jpg"
+    },
+    "funFacts": [
+      "The two drums are named Skor Thom Proh (Male Drum - high pitch) and Skor Thom Srey (Female Drum - low pitch).",
+      "During dramatic battle scenes in Lakhon Khol, the Skor Thom rhythms mimic explosive thunder and warfare."
+    ],
+    "significance": "Thunderous rhythm engine of the royal Pinpeat ensemble.",
+    "tags": [
+      "Skor Thom",
+      "Drums",
+      "Pinpeat",
+      "Percussion",
+      "Royal Court"
+    ],
+    "isFeatured": false,
+    "rating": 4.8,
+    "details": {
+      "type": "Instruments",
+      "instrumentFamily": "Percussion Membranophone (Barrel Drum)",
+      "materialsUsed": [
+        "Hollowed solid rosewood log",
+        "Water buffalo skin heads",
+        "Rattan tuning laces",
+        "Hardwood drumsticks"
+      ],
+      "ensembleType": "Pinpeat & Lakhon Khol Ensembles",
+      "playingMethod": "Struck on drumheads and wooden rims with thick wooden sticks"
+    },
+    "khmer": {
+      "shortDescription": "ស្គរធំ គូស្គរមុខពីរដ៏ធំ វាយដោយអន្លុងឈើក្រាស់ៗ ក្នុងវង់ភ្លេងពិណពាទ្យ។",
+      "description": "ស្គរធំ ជាគូស្គរធំៗ ធ្វើពីកំណាត់ឈើរឹងដែលចោះប្រហោង ស្រោបមុខដោយស្បែកក្របី ដែលតម្រូវសំឡេងខុសគ្នា (ស្គរឈ្មោលសំឡេងខ្ពស់ និងស្គរញីសំឡេងទាប)។ ដាក់ទ្រេតលើជើងទម្រឈើ អ្នកវាយវាយលើមុខស្គរ និងគែមឈើដោយអន្លុងឈើធ្ងន់ៗ ផ្ដល់ថាមពលចង្វាក់ដ៏គគ្រឹកគគ្រេង ក្នុងរបាំសមរភូមិ និងល្ខោនស្បែក។",
+      "significance": "ម៉ាស៊ីនចង្វាក់ដ៏គគ្រឹកគគ្រេង នៃវង់ភ្លេងពិណពាទ្យរាជវាំង។",
+      "funFacts": [
+        "ស្គរទាំងពីរមានឈ្មោះថា ស្គរធំប្រុស (សំឡេងខ្ពស់) និងស្គរធំស្រី (សំឡេងទាប)។",
+        "ក្នុងឈុតសមរភូមិនៃល្ខោនខោល ចង្វាក់ស្គរធំធ្វើត្រាប់តាមផ្គរលាន់ និងសង្គ្រាម។"
+      ],
+      "historicalEra": "សម័យអង្គរ (មានចម្លាក់លៀននៅអង្គរវត្ត)",
+      "details": {
+        "type": "Instruments",
+        "instrumentFamily": "ឧបករណ៍វាយ (ស្គររាងធុង)",
+        "materialsUsed": [
+          "កំណាត់ឈើក្រញូងរឹងចោះប្រហោង",
+          "មុខស្គរស្បែកក្របី",
+          "ខ្សែផ្ដៅតម្រូវសំឡេង",
+          "អន្លុងឈើរឹង"
+        ],
+        "ensembleType": "វង់ពិណពាទ្យ និងល្ខោនខោល",
+        "playingMethod": "វាយលើមុខស្គរ និងគែមឈើ ដោយអន្លុងឈើក្រាស់ៗ"
+      }
+    }
+  },
+  {
+    "id": "koh_ker",
+    "title": "Koh Ker",
+    "khmerTitle": "ប្រាសាទកោះកេរ្តិ៍",
+    "category": "ARCHITECTURE",
+    "shortDescription": "A 10th-century royal capital in the forest, crowned by a seven-tiered pyramid temple.",
+    "description": "For a short time in the 10th century, the capital of the Khmer Empire moved away from Angkor to Koh Ker, then called Lingapura or Chok Gargyar. Under King Jayavarman IV, builders raised more than a hundred temples here in only a few decades, with a huge reservoir and colossal statues carved straight from the sandstone. Its landmark, Prasat Thom, is a seven-tiered pyramid about 36 metres high that rises above the jungle of Preah Vihear province.",
+    "historicalEra": "Angkorian Era (10th Century, c. 921–944 AD, Jayavarman IV)",
+    "location": {
+      "name": "Koh Ker",
+      "province": "Preah Vihear",
+      "latitude": 13.7848,
+      "longitude": 104.5388,
+      "addressDetail": "Koh Ker archaeological site, Preah Vihear province"
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Koh_Ker%2C_Prasat_Thom_%286225843693%29.jpg/960px-Koh_Ker%2C_Prasat_Thom_%286225843693%29.jpg",
+    "imageCredit": {
+      "author": "Arian Zwegers",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koh_Ker,_Prasat_Thom_(6225843693).jpg"
+    },
+    "funFacts": [
+      "Koh Ker was the capital of the Khmer Empire instead of Angkor for about two decades, under King Jayavarman IV.",
+      "The Koh Ker style is known for huge, lively statues full of movement, such as wrestling warriors and dancing gods.",
+      "Statues of the warriors Bhima and Duryodhana, looted from Koh Ker's Prasat Chen during the civil war, were returned to Cambodia from the United States in 2014."
+    ],
+    "significance": "Cambodia's newest UNESCO World Heritage Site (2023) and a rare whole capital from a single reign.",
+    "tags": [
+      "UNESCO",
+      "Temple",
+      "Pyramid",
+      "Angkorian",
+      "Preah Vihear",
+      "Jayavarman IV",
+      "Prasat Thom"
+    ],
+    "rating": 4.8,
+    "details": {
+      "type": "Architecture",
+      "builtBy": "King Jayavarman IV",
+      "architecturalStyle": "Koh Ker Style",
+      "unescoStatus": "UNESCO World Heritage Site (2023)",
+      "architecturalFeatures": [
+        "Prasat Thom: a seven-tiered sandstone pyramid about 36 m high",
+        "More than 100 temples built within a few decades",
+        "Rahal, a large reservoir dug for the capital",
+        "Colossal free-standing statues of gods and warriors"
+      ],
+      "constructionPeriod": "c. 921 – 944 AD"
+    },
+    "khmer": {
+      "shortDescription": "រាជធានីសតវត្សរ៍ទី១០ ក្នុងព្រៃ ដែលមានប្រាសាទពីរ៉ាមីតប្រាំពីរថ្នាក់។",
+      "description": "ក្នុងរយៈពេលខ្លីមួយនៃសតវត្សរ៍ទី១០ រាជធានីនៃចក្រភពខ្មែរ បានផ្លាស់ចេញពីអង្គរទៅកោះកេរ្តិ៍ ដែលពេលនោះហៅថា លិង្គបុរៈ ឬ ចុកគគ៌្យារ។ ក្រោមរជ្ជកាលព្រះបាទជ័យវរ្ម័នទី៤ ជាងសំណង់បានកសាងប្រាសាទជាងមួយរយនៅទីនេះ ក្នុងរយៈពេលតែប៉ុន្មានទសវត្សរ៍ ព្រមទាំងបារាយណ៍ធំមួយ និងរូបចម្លាក់ធំៗឆ្លាក់ពីថ្មភក់ផ្ទាល់។ ប្រាសាទធំ ជាពីរ៉ាមីតប្រាំពីរថ្នាក់ កម្ពស់ប្រហែល ៣៦ ម៉ែត្រ ដែលលេចចេញពីព្រៃក្នុងខេត្តព្រះវិហារ។",
+      "significance": "បេតិកភណ្ឌពិភពលោកថ្មីបំផុតរបស់កម្ពុជា (២០២៣) និងជារាជធានីពេញលេញដ៏កម្រពីរជ្ជកាលតែមួយ។",
+      "funFacts": [
+        "កោះកេរ្តិ៍ជារាជធានីនៃចក្រភពខ្មែរជំនួសអង្គរ ប្រហែលពីរទសវត្សរ៍ ក្រោមរជ្ជកាលព្រះបាទជ័យវរ្ម័នទី៤។",
+        "រចនាបថកោះកេរ្តិ៍ល្បីដោយរូបចម្លាក់ធំៗ ពោរពេញដោយចលនា ដូចជាអ្នកចម្បាំងកំពុងប្រយុទ្ធ និងទេវតាកំពុងរាំ។",
+        "រូបចម្លាក់អ្នកចម្បាំង ភីមៈ និងទុរយោធនៈ ដែលត្រូវបានលួចពីប្រាសាទចិន នៃកោះកេរ្តិ៍ ក្នុងសម័យសង្គ្រាមស៊ីវិល ត្រូវបានប្រគល់ពីសហរដ្ឋអាមេរិកមកកម្ពុជាវិញនៅឆ្នាំ ២០១៤។"
+      ],
+      "historicalEra": "សម័យអង្គរ (សតវត្សរ៍ទី១០ ប្រហែល ៩២១–៩៤៤ គ.ស. ព្រះបាទជ័យវរ្ម័នទី៤)",
+      "details": {
+        "type": "Architecture",
+        "builtBy": "ព្រះបាទជ័យវរ្ម័នទី៤",
+        "architecturalStyle": "រចនាបថកោះកេរ្តិ៍",
+        "unescoStatus": "បេតិកភណ្ឌពិភពលោករបស់យូណេស្កូ (២០២៣)",
+        "architecturalFeatures": [
+          "ប្រាសាទធំ៖ ពីរ៉ាមីតថ្មភក់ប្រាំពីរថ្នាក់ កម្ពស់ប្រហែល ៣៦ ម៉ែត្រ",
+          "ប្រាសាទជាងមួយរយ សាងសង់ក្នុងរយៈពេលប៉ុន្មានទសវត្សរ៍",
+          "រហាល បារាយណ៍ធំមួយដែលជីកសម្រាប់រាជធានី",
+          "រូបចម្លាក់ទេវតា និងអ្នកចម្បាំងធំៗ ដែលឈរដោយខ្លួនឯង"
+        ],
+        "constructionPeriod": "ប្រហែល ៩២១ – ៩៤៤ គ.ស."
+      }
+    }
+  },
+  {
+    "id": "ta_prohm",
+    "title": "Ta Prohm",
+    "khmerTitle": "ប្រាសាទតាព្រហ្ម",
+    "category": "ARCHITECTURE",
+    "shortDescription": "The jungle temple where giant tree roots grip the ancient stone galleries.",
+    "description": "Ta Prohm was built by King Jayavarman VII as a Buddhist monastery and university, consecrated in 1186 and dedicated to his mother. Unlike most of Angkor, it was deliberately left much as it was found: silk-cotton and strangler fig trees grow out of its towers, their roots pouring over walls and doorways. A stone inscription records that thousands of people lived inside, and tens of thousands from surrounding villages served the temple.",
+    "historicalEra": "Angkorian Era (late 12th Century, 1186 AD, Jayavarman VII)",
+    "location": {
+      "name": "Angkor Archaeological Park",
+      "province": "Siem Reap",
+      "latitude": 13.435,
+      "longitude": 103.889,
+      "addressDetail": "East of Angkor Thom, Angkor Archaeological Park"
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Tree_roots_and_temple%2C_Ta_Prohm%2C_Angkor%2C_Cambodia.jpg/960px-Tree_roots_and_temple%2C_Ta_Prohm%2C_Angkor%2C_Cambodia.jpg",
+    "imageCredit": {
+      "author": "David Sim",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_roots_and_temple,_Ta_Prohm,_Angkor,_Cambodia.jpg"
+    },
+    "funFacts": [
+      "Its original name was Rajavihara, the 'royal monastery'.",
+      "The temple's foundation stele lists the people who served it, the food they received, and even the hundreds of dancers living there.",
+      "Its tree-covered ruins became world-famous as a film location in the 2001 movie Lara Croft: Tomb Raider."
+    ],
+    "significance": "Shows how the jungle and the temples of Angkor live together; part of the Angkor UNESCO World Heritage Site.",
+    "tags": [
+      "UNESCO",
+      "Temple",
+      "Angkorian",
+      "Siem Reap",
+      "Jayavarman VII",
+      "Jungle",
+      "Tree roots"
+    ],
+    "rating": 4.9,
+    "details": {
+      "type": "Architecture",
+      "builtBy": "King Jayavarman VII",
+      "architecturalStyle": "Bayon Style",
+      "unescoStatus": "UNESCO World Heritage Site (1992, as part of Angkor)",
+      "architecturalFeatures": [
+        "Silk-cotton and fig tree roots growing over the stone",
+        "Concentric galleries around a central sanctuary",
+        "Hall of Dancers with carved apsaras",
+        "Foundation stele describing temple life"
+      ],
+      "constructionPeriod": "Consecrated 1186 AD"
+    },
+    "khmer": {
+      "shortDescription": "ប្រាសាទក្នុងព្រៃ ដែលឫសឈើធំៗព័ទ្ធជាប់នឹងថែវថ្មបុរាណ។",
+      "description": "ប្រាសាទតាព្រហ្ម ត្រូវបានកសាងដោយព្រះបាទជ័យវរ្ម័នទី៧ ជាវត្តអារាម និងសាកលវិទ្យាល័យព្រះពុទ្ធសាសនា ដែលសម្ពោធនៅឆ្នាំ ១១៨៦ ឧទ្ទិសដល់ព្រះមាតារបស់ទ្រង់។ ខុសពីប្រាសាទអង្គរភាគច្រើន ប្រាសាទនេះត្រូវបានទុកចោលដោយចេតនា ស្ទើរតែដូចពេលរកឃើញ៖ ដើមគរ និងដើមជ្រៃដុះចេញពីកំពូល ហើយឫសរបស់វាហូរគ្របលើជញ្ជាំង និងទ្វារ។ សិលាចារឹកមួយកត់ត្រាថា មនុស្សរាប់ពាន់នាក់រស់នៅខាងក្នុង ហើយមនុស្សរាប់ម៉ឺននាក់ពីភូមិជុំវិញបម្រើប្រាសាទនេះ។",
+      "significance": "បង្ហាញពីរបៀបដែលព្រៃ និងប្រាសាទអង្គររស់នៅជាមួយគ្នា ហើយជាផ្នែកនៃបេតិកភណ្ឌពិភពលោកអង្គររបស់យូណេស្កូ។",
+      "funFacts": [
+        "ឈ្មោះដើមរបស់វាគឺ រាជវិហារ មានន័យថា «វត្តអារាមរបស់ព្រះរាជា»។",
+        "សិលាចារឹកគ្រឹះនៃប្រាសាទ រាយឈ្មោះមនុស្សដែលបម្រើវា អាហារដែលពួកគេទទួល និងសូម្បីតែអ្នករាំរាប់រយនាក់ដែលរស់នៅទីនោះ។",
+        "ប្រាសាទដែលគ្របដោយដើមឈើនេះ ល្បីល្បាញទូទាំងពិភពលោក ជាទីតាំងថតកុន Lara Croft: Tomb Raider ក្នុងឆ្នាំ ២០០១។"
+      ],
+      "historicalEra": "សម័យអង្គរ (ចុងសតវត្សរ៍ទី១២ ឆ្នាំ ១១៨៦ គ.ស. ព្រះបាទជ័យវរ្ម័នទី៧)",
+      "details": {
+        "type": "Architecture",
+        "builtBy": "ព្រះបាទជ័យវរ្ម័នទី៧",
+        "architecturalStyle": "រចនាបថបាយ័ន",
+        "unescoStatus": "បេតិកភណ្ឌពិភពលោករបស់យូណេស្កូ (១៩៩២ ជាផ្នែកនៃអង្គរ)",
+        "architecturalFeatures": [
+          "ឫសដើមគរ និងដើមជ្រៃដុះគ្របលើថ្ម",
+          "ថែវជាជាន់ៗព័ទ្ធជុំវិញទីសក្ការៈកណ្ដាល",
+          "សាលអ្នករាំ ដែលមានចម្លាក់អប្សរា",
+          "សិលាចារឹកគ្រឹះ ពិពណ៌នាជីវិតក្នុងប្រាសាទ"
+        ],
+        "constructionPeriod": "សម្ពោធឆ្នាំ ១១៨៦ គ.ស."
+      }
+    }
+  },
+  {
+    "id": "kun_lbokator",
+    "title": "Kun Lbokator",
+    "khmerTitle": "គុនល្បុក្កតោ",
+    "category": "MARTIAL_ARTS",
+    "shortDescription": "Cambodia's ancient battlefield martial art, using elbows, knees, staffs and the krama.",
+    "description": "Kun Lbokator is a complete Khmer martial art: strikes with the hands, elbows, knees and feet, throws and locks, and weapons such as staffs, short sticks and the krama scarf. Fighters similar to its practitioners appear on the bas-reliefs of Angkor's temples. The art almost disappeared during the Khmer Rouge years, when many masters were killed, and was revived from the 2000s by surviving teachers. Students wear a krama around the waist whose colour shows their level.",
+    "historicalEra": "Angkorian roots, revived in the 21st Century",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Bokator_1920_%28MMA%29.jpg/960px-Bokator_1920_%28MMA%29.jpg",
+    "imageCredit": {
+      "author": "Labokatorkh",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bokator_1920_(MMA).jpg"
+    },
+    "funFacts": [
+      "The name is often explained as 'pounding a lion' (lbok = to pound, tao = lion).",
+      "Fighters tie cords called sangvar around their head and arms, once believed to give protection.",
+      "UNESCO added Kun Lbokator to its list of the world's intangible cultural heritage in 2022."
+    ],
+    "significance": "A living link to the soldiers of the Khmer Empire and a symbol of the revival of Khmer culture after the Khmer Rouge.",
+    "tags": [
+      "UNESCO",
+      "Martial Arts",
+      "Bokator",
+      "Self-defence",
+      "Krama",
+      "Angkorian"
+    ],
+    "isFeatured": true,
+    "rating": 4.8,
+    "details": {
+      "type": "MartialArts",
+      "discipline": "Unarmed and armed close combat",
+      "origin": "Battlefield combat of the Khmer armies, carried on by village masters",
+      "techniques": [
+        "Elbow and knee strikes",
+        "Kicks, sweeps and throws",
+        "Joint locks and ground fighting",
+        "Staff, short stick and krama weapons"
+      ],
+      "unescoStatus": "UNESCO Intangible Cultural Heritage (2022)"
+    },
+    "khmer": {
+      "shortDescription": "ក្បាច់គុនសមរភូមិបុរាណរបស់កម្ពុជា ដែលប្រើកែងដៃ ជង្គង់ ដំបង និងក្រមា។",
+      "description": "គុនល្បុក្កតោ ជាក្បាច់គុនខ្មែរពេញលេញ៖ វាយដោយដៃ កែងដៃ ជង្គង់ និងជើង ផ្ដួល និងចាប់សន្លាក់ ព្រមទាំងប្រើអាវុធ ដូចជាដំបង ឈើខ្លី និងក្រមា។ អ្នកប្រយុទ្ធស្រដៀងនឹងអ្នកហាត់គុននេះ មាននៅលើចម្លាក់លៀននៃប្រាសាទអង្គរ។ ក្បាច់គុននេះស្ទើរតែបាត់បង់ក្នុងសម័យខ្មែរក្រហម ដែលគ្រូជាច្រើនត្រូវបានសម្លាប់ ហើយត្រូវបានស្ដារឡើងវិញចាប់ពីទសវត្សរ៍ឆ្នាំ ២០០០ ដោយគ្រូដែលនៅរស់រានមានជីវិត។ សិស្សពាក់ក្រមានៅចង្កេះ ដែលពណ៌របស់វាបង្ហាញពីកម្រិតរបស់ពួកគេ។",
+      "significance": "ខ្សែភ្ជាប់ដ៏រស់រវើកទៅកាន់ទាហាននៃចក្រភពខ្មែរ និងជានិមិត្តរូបនៃការស្ដារវប្បធម៌ខ្មែរឡើងវិញ ក្រោយសម័យខ្មែរក្រហម។",
+      "funFacts": [
+        "ឈ្មោះនេះច្រើនត្រូវបានពន្យល់ថា «វាយសត្វតោ» (ល្បុក = វាយ, តោ = សត្វតោ)។",
+        "អ្នកប្រយុទ្ធចងខ្សែហៅថា សង្វារ ជុំក្បាល និងដៃ ដែលកាលពីមុនគេជឿថាផ្ដល់ការការពារ។",
+        "យូណេស្កូបានបញ្ចូលគុនល្បុក្កតោ ក្នុងបញ្ជីបេតិកភណ្ឌវប្បធម៌អរូបីនៃពិភពលោក នៅឆ្នាំ ២០២២។"
+      ],
+      "historicalEra": "មានឫសគល់ពីសម័យអង្គរ ស្ដារឡើងវិញនៅសតវត្សរ៍ទី២១",
+      "details": {
+        "type": "MartialArts",
+        "discipline": "ការប្រយុទ្ធជិតដោយដៃទទេ និងដោយអាវុធ",
+        "origin": "ការប្រយុទ្ធក្នុងសមរភូមិរបស់កងទ័ពខ្មែរ ដែលគ្រូតាមភូមិបន្តរក្សាទុក",
+        "techniques": [
+          "វាយកែងដៃ និងជង្គង់",
+          "ទាត់ ដាក់ជើង និងផ្ដួល",
+          "ចាប់សន្លាក់ និងប្រយុទ្ធលើដី",
+          "អាវុធដំបង ឈើខ្លី និងក្រមា"
+        ],
+        "unescoStatus": "បេតិកភណ្ឌវប្បធម៌អរូបីរបស់យូណេស្កូ (២០២២)"
+      }
+    }
+  },
+  {
+    "id": "kun_khmer",
+    "title": "Kun Khmer",
+    "khmerTitle": "គុនខ្មែរ",
+    "category": "MARTIAL_ARTS",
+    "shortDescription": "Khmer kickboxing: punches, kicks, elbows and knees in the ring, to live traditional music.",
+    "description": "Kun Khmer, also known as Pradal Serey ('free boxing'), is Cambodia's national ring sport. Fighters use punches, kicks, elbows and knees, and can clinch at close range. Before each fight they perform a slow ritual dance to honour their teachers, and the bout itself is played out to a live band of sralai oboe, drums and chhing cymbals, whose tempo rises with the action. Fights are shown on television every weekend and draw big crowds in Phnom Penh.",
+    "historicalEra": "20th Century ring sport with Angkorian roots",
+    "location": {
+      "name": "Phnom Penh boxing stadiums",
+      "province": "Phnom Penh",
+      "latitude": 11.5564,
+      "longitude": 104.9282
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Cambodia_Kun_Khmer_Battambang_2006_Ian_Taylor_01.jpg/960px-Cambodia_Kun_Khmer_Battambang_2006_Ian_Taylor_01.jpg",
+    "imageCredit": {
+      "author": "Ian Taylor",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cambodia_Kun_Khmer_Battambang_2006_Ian_Taylor_01.jpg"
+    },
+    "audioUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f5/Kun_Khmer_fight_music.wav/Kun_Khmer_fight_music.wav.mp3",
+    "audioCredit": {
+      "author": "Kke802",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kun_Khmer_fight_music.wav"
+    },
+    "funFacts": [
+      "The music during a fight speeds up as the action gets more intense.",
+      "Cambodia used the name Kun Khmer for the kickboxing events when it hosted the 2023 Southeast Asian Games.",
+      "Many fighters wear a cord around the head or arm, given by their teacher for luck and protection."
+    ],
+    "significance": "Cambodia's most popular traditional sport and a proud expression of Khmer identity.",
+    "tags": [
+      "Martial Arts",
+      "Kickboxing",
+      "Pradal Serey",
+      "Sport",
+      "Phnom Penh",
+      "Music"
+    ],
+    "rating": 4.7,
+    "details": {
+      "type": "MartialArts",
+      "discipline": "Kickboxing: stand-up striking and clinch fighting",
+      "origin": "Khmer combat arts, organised as a ring sport in the 20th century",
+      "techniques": [
+        "Punches and roundhouse kicks",
+        "Elbow strikes",
+        "Knee strikes from the clinch",
+        "Ritual teacher-honouring dance before the bout"
+      ]
+    },
+    "khmer": {
+      "shortDescription": "ប្រដាល់ខ្មែរ៖ ដាល់ ទាត់ កែងដៃ និងជង្គង់ នៅលើសង្វៀន ដោយមានភ្លេងប្រពៃណីលេងផ្ទាល់។",
+      "description": "គុនខ្មែរ ដែលគេស្គាល់ផងដែរថា ប្រដាល់សេរី ជាកីឡាសង្វៀនជាតិរបស់កម្ពុជា។ អ្នកប្រដាល់ប្រើការដាល់ ទាត់ កែងដៃ និងជង្គង់ ហើយអាចក្ដោបគ្នានៅចម្ងាយជិត។ មុនការប្រកួតនីមួយៗ ពួកគេរាំថ្វាយបង្គំគ្រូយឺតៗ ហើយការប្រកួតខ្លួនឯងប្រព្រឹត្តទៅតាមភ្លេងផ្ទាល់ពីស្រឡៃ ស្គរ និងឈិង ដែលចង្វាក់កាន់តែលឿនតាមសកម្មភាព។ ការប្រកួតត្រូវបានចាក់ផ្សាយតាមទូរទស្សន៍រៀងរាល់ចុងសប្ដាហ៍ ហើយទាក់ទាញទស្សនិកជនច្រើននៅភ្នំពេញ។",
+      "significance": "កីឡាប្រពៃណីពេញនិយមបំផុតរបស់កម្ពុជា និងជាការបង្ហាញដ៏មានមោទនភាពនៃអត្តសញ្ញាណខ្មែរ។",
+      "funFacts": [
+        "ភ្លេងពេលប្រកួតកាន់តែលឿន នៅពេលសកម្មភាពកាន់តែខ្លាំង។",
+        "កម្ពុជាបានប្រើឈ្មោះ គុនខ្មែរ សម្រាប់ការប្រកួតប្រដាល់ ពេលធ្វើជាម្ចាស់ផ្ទះស៊ីហ្គេមឆ្នាំ ២០២៣។",
+        "អ្នកប្រដាល់ជាច្រើនពាក់ខ្សែនៅក្បាល ឬដៃ ដែលគ្រូឲ្យ សម្រាប់សំណាង និងការការពារ។"
+      ],
+      "historicalEra": "កីឡាសង្វៀនសតវត្សរ៍ទី២០ ដែលមានឫសគល់ពីសម័យអង្គរ",
+      "details": {
+        "type": "MartialArts",
+        "discipline": "ប្រដាល់៖ វាយក្នុងពេលឈរ និងក្ដោបគ្នា",
+        "origin": "ក្បាច់គុនខ្មែរ ដែលរៀបចំជាកីឡាសង្វៀននៅសតវត្សរ៍ទី២០",
+        "techniques": [
+          "ដាល់ និងទាត់ចំហៀង",
+          "វាយកែងដៃ",
+          "តប់ជង្គង់ពេលក្ដោបគ្នា",
+          "រាំថ្វាយបង្គំគ្រូ មុនការប្រកួត"
+        ]
+      }
+    }
+  },
+  {
+    "id": "teanh_prot",
+    "title": "Teanh Prot (Tug of War)",
+    "khmerTitle": "ទាញព្រ័ត្រ",
+    "category": "MARTIAL_ARTS",
+    "shortDescription": "The Khmer New Year tug of war, an old rice-farming ritual for rain and a good harvest.",
+    "description": "Teanh Prot is a tug of war played in villages and pagodas, especially at Khmer New Year. Two teams, often men against women, pull a thick rope while the crowd sings and drums. More than a game, it began as a ritual in rice-farming communities to call for rain and bring a good harvest, and it brings neighbours together. The same image of a cosmic tug appears in stone at Angkor, where gods and demons pull the serpent Vasuki to churn the Ocean of Milk, as in this photo from Preah Khan.",
+    "historicalEra": "Ancient rice-farming ritual, still played every Khmer New Year",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Asura_West_Causeway_Preah_Khan_Angkor1012.jpg",
+    "imageCredit": {
+      "author": "Michael Gunther",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asura_West_Causeway_Preah_Khan_Angkor1012.jpg"
+    },
+    "funFacts": [
+      "In 2015 UNESCO listed 'tugging rituals and games' as shared heritage of Cambodia, the Philippines, South Korea and Viet Nam.",
+      "Games often end without a clear winner: the point is the community and the blessing, not the score.",
+      "The photo shows a demon on the causeway of Preah Khan pulling the serpent Vasuki in the Churning of the Ocean of Milk."
+    ],
+    "significance": "A shared moment of New Year joy that keeps an old farming blessing alive.",
+    "tags": [
+      "UNESCO",
+      "Khmer New Year",
+      "Game",
+      "Tug of war",
+      "Rice farming",
+      "Community"
+    ],
+    "rating": 4.6,
+    "details": {
+      "type": "MartialArts",
+      "discipline": "Ritual team game",
+      "origin": "Rice-farming communities, as a prayer for rain and a good harvest",
+      "techniques": [
+        "Two teams take each end of a thick rope",
+        "Players pull together on the rhythm of songs and drums",
+        "The team that pulls the other across the line wins"
+      ],
+      "unescoStatus": "UNESCO Intangible Cultural Heritage (2015, tugging rituals and games)"
+    },
+    "khmer": {
+      "shortDescription": "ល្បែងទាញព្រ័ត្រក្នុងពិធីចូលឆ្នាំខ្មែរ ជាពិធីបុរាណរបស់អ្នកធ្វើស្រែ ដើម្បីសុំភ្លៀង និងផលដំណាំល្អ។",
+      "description": "ទាញព្រ័ត្រ ជាល្បែងទាញខ្សែ ដែលលេងនៅតាមភូមិ និងវត្ត ជាពិសេសក្នុងពេលចូលឆ្នាំខ្មែរ។ ក្រុមពីរ ច្រើនតែបុរសទល់នឹងស្ត្រី ទាញខ្សែក្រាស់មួយ ខណៈហ្វូងមនុស្សច្រៀង និងវាយស្គរ។ លើសពីល្បែង វាចាប់ផ្ដើមជាពិធីក្នុងសហគមន៍ធ្វើស្រែ ដើម្បីសុំភ្លៀង និងនាំមកនូវផលដំណាំល្អ ហើយវាភ្ជាប់អ្នកជិតខាងចូលគ្នា។ រូបភាពនៃការទាញដ៏ធំនេះ មាននៅលើថ្មនៅអង្គរ ដែលទេវតា និងអសុរទាញនាគវាសុកី ដើម្បីកូរសមុទ្រទឹកដោះ ដូចរូបថតនេះពីប្រាសាទព្រះខ័ន។",
+      "significance": "ពេលវេលានៃក្ដីរីករាយចូលឆ្នាំរួមគ្នា ដែលរក្សាពរជ័យកសិកម្មបុរាណឲ្យនៅរស់។",
+      "funFacts": [
+        "នៅឆ្នាំ ២០១៥ យូណេស្កូបានចុះបញ្ជី «ពិធី និងល្បែងទាញព្រ័ត្រ» ជាបេតិកភណ្ឌរួមរបស់កម្ពុជា ហ្វីលីពីន កូរ៉េខាងត្បូង និងវៀតណាម។",
+        "ល្បែងច្រើនតែបញ្ចប់ដោយគ្មានអ្នកឈ្នះច្បាស់លាស់៖ គោលបំណងគឺសហគមន៍ និងពរជ័យ មិនមែនពិន្ទុទេ។",
+        "រូបថតបង្ហាញពីអសុរម្នាក់ នៅលើផ្លូវចូលប្រាសាទព្រះខ័ន កំពុងទាញនាគវាសុកី ក្នុងរឿងកូរសមុទ្រទឹកដោះ។"
+      ],
+      "historicalEra": "ពិធីបុរាណរបស់អ្នកធ្វើស្រែ ដែលនៅតែលេងរៀងរាល់ចូលឆ្នាំខ្មែរ",
+      "details": {
+        "type": "MartialArts",
+        "discipline": "ល្បែងជាក្រុមក្នុងពិធី",
+        "origin": "សហគមន៍ធ្វើស្រែ ជាការបួងសួងសុំភ្លៀង និងផលដំណាំល្អ",
+        "techniques": [
+          "ក្រុមពីរកាន់ចុងខ្សែក្រាស់ម្ខាងៗ",
+          "អ្នកលេងទាញព្រមគ្នាតាមចង្វាក់ចម្រៀង និងស្គរ",
+          "ក្រុមដែលទាញក្រុមម្ខាងទៀតឆ្លងបន្ទាត់ ជាអ្នកឈ្នះ"
+        ],
+        "unescoStatus": "បេតិកភណ្ឌវប្បធម៌អរូបីរបស់យូណេស្កូ (២០១៥ ពិធី និងល្បែងទាញព្រ័ត្រ)"
+      }
+    }
+  },
+  {
+    "id": "khmer_script",
+    "title": "Khmer Script",
+    "khmerTitle": "អក្សរខ្មែរ",
+    "category": "LITERATURE",
+    "shortDescription": "One of Southeast Asia's oldest scripts, carved in stone for over 1,400 years.",
+    "description": "The Khmer script grew from the Pallava script of southern India and has been used to write the Khmer language since at least the 7th century. The oldest dated inscription in Khmer, from Angkor Borei in Takeo province, was carved in 611 AD. Temple walls across the empire carry inscriptions in Khmer and Sanskrit that record kings, donations and daily life. Today the same script is written in two main styles: the slanted Aksar Chriang for everyday writing and the rounded Aksar Mul for titles and signs.",
+    "historicalEra": "Pre-Angkorian (7th Century AD) to today",
+    "location": {
+      "name": "Angkor Borei",
+      "province": "Takeo",
+      "latitude": 10.9963,
+      "longitude": 104.9897
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Ancient_Khmer_script.jpg/960px-Ancient_Khmer_script.jpg",
+    "imageCredit": {
+      "author": "Petr Ruzicka",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Khmer_script.jpg"
+    },
+    "funFacts": [
+      "Khmer has 33 consonants, and most have a small subscript form that stacks under another consonant.",
+      "Vowel signs can sit before, after, above or below the consonant they belong to.",
+      "The Thai and Lao scripts are both descended from the Khmer script."
+    ],
+    "significance": "The written memory of Khmer civilisation, from Angkor's inscriptions to today's books and phones.",
+    "tags": [
+      "Writing",
+      "Alphabet",
+      "Inscription",
+      "Angkor Borei",
+      "Takeo",
+      "Pre-Angkorian",
+      "Language"
+    ],
+    "rating": 4.8,
+    "details": {
+      "type": "Literature",
+      "literaryForm": "Abugida: consonants carrying vowel signs",
+      "writtenIn": "Khmer, and also Pali and Sanskrit",
+      "notableWorks": [
+        "Angkor Borei inscription (611 AD), the oldest dated text in Khmer",
+        "Inscriptions of Angkor Wat and the Bayon",
+        "Chbab, traditional poems of good conduct"
+      ]
+    },
+    "khmer": {
+      "shortDescription": "អក្សរមួយក្នុងចំណោមអក្សរចាស់ជាងគេបំផុតនៃអាស៊ីអាគ្នេយ៍ ដែលឆ្លាក់លើថ្មអស់រយៈពេលជាង ១ ៤០០ ឆ្នាំ។",
+      "description": "អក្សរខ្មែរ មានប្រភពពីអក្សរបល្លវៈ នៃឥណ្ឌាខាងត្បូង ហើយត្រូវបានប្រើដើម្បីសរសេរភាសាខ្មែរ តាំងពីយ៉ាងហោចណាស់សតវត្សរ៍ទី៧។ សិលាចារឹកជាភាសាខ្មែរដែលមានកាលបរិច្ឆេទចាស់ជាងគេ មកពីអង្គរបុរី ខេត្តតាកែវ ត្រូវបានឆ្លាក់នៅឆ្នាំ ៦១១ នៃគ.ស.។ ជញ្ជាំងប្រាសាទទូទាំងចក្រភព មានសិលាចារឹកជាភាសាខ្មែរ និងសំស្ក្រឹត ដែលកត់ត្រាអំពីព្រះមហាក្សត្រ ការបរិច្ចាគ និងជីវិតប្រចាំថ្ងៃ។ សព្វថ្ងៃ អក្សរដដែលនេះសរសេរជាពីររបៀបសំខាន់៖ អក្សរជ្រៀង សម្រាប់ការសរសេរប្រចាំថ្ងៃ និងអក្សរមូល សម្រាប់ចំណងជើង និងផ្លាកសញ្ញា។",
+      "significance": "ការចងចាំជាលាយលក្ខណ៍អក្សរនៃអរិយធម៌ខ្មែរ ពីសិលាចារឹកអង្គរ ដល់សៀវភៅ និងទូរស័ព្ទសព្វថ្ងៃ។",
+      "funFacts": [
+        "អក្សរខ្មែរមានព្យញ្ជនៈ ៣៣ ហើយភាគច្រើនមានជើងតូចៗ ដែលដាក់ពីក្រោមព្យញ្ជនៈមួយទៀត។",
+        "ស្រៈអាចនៅខាងមុខ ខាងក្រោយ ខាងលើ ឬខាងក្រោមព្យញ្ជនៈដែលវាភ្ជាប់។",
+        "អក្សរថៃ និងអក្សរឡាវ សុទ្ធតែមានប្រភពពីអក្សរខ្មែរ។"
+      ],
+      "historicalEra": "សម័យមុនអង្គរ (សតវត្សរ៍ទី៧ គ.ស.) រហូតមកដល់សព្វថ្ងៃ",
+      "details": {
+        "type": "Literature",
+        "literaryForm": "អក្សរព្យញ្ជនៈ និងស្រៈ (abugida)",
+        "writtenIn": "ភាសាខ្មែរ ព្រមទាំងភាសាបាលី និងសំស្ក្រឹត",
+        "notableWorks": [
+          "សិលាចារឹកអង្គរបុរី (៦១១ គ.ស.) អត្ថបទខ្មែរចាស់ជាងគេដែលមានកាលបរិច្ឆេទ",
+          "សិលាចារឹកនៅអង្គរវត្ត និងបាយ័ន",
+          "ច្បាប់ កំណាព្យប្រៀនប្រដៅសីលធម៌បុរាណ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "reamker",
+    "title": "Reamker",
+    "khmerTitle": "រាមកេរ្តិ៍",
+    "category": "LITERATURE",
+    "shortDescription": "Cambodia's own Ramayana: the epic of Preah Ream, Neang Seda and the monkey general Hanuman.",
+    "description": "The Reamker, 'the glory of Rama', is the Khmer version of the Indian Ramayana. Prince Preah Ream rescues his wife Neang Seda from the demon king Krong Reap with the help of the white monkey general Hanuman. The story is carved on the walls of Angkor Wat, painted along the galleries of the Silver Pagoda in Phnom Penh, and performed as masked Lakhon Khol dance and Sbek Thom shadow theatre. The Khmer telling has its own characters and Buddhist values, and written versions survive from the 16th–17th centuries.",
+    "historicalEra": "Angkorian carvings; written Khmer version from the 16th–17th Century",
+    "location": {
+      "name": "Silver Pagoda, Royal Palace",
+      "province": "Phnom Penh",
+      "latitude": 11.5617,
+      "longitude": 104.931
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Silver_pagoda%2C_Phnom_Penh_Fresques_du_Ramayana.jpg/960px-Silver_pagoda%2C_Phnom_Penh_Fresques_du_Ramayana.jpg",
+    "imageCredit": {
+      "author": "Pierre André",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silver_pagoda,_Phnom_Penh_Fresques_du_Ramayana.jpg"
+    },
+    "funFacts": [
+      "The Reamker mural in the Silver Pagoda runs around the whole courtyard gallery and was painted in the early 20th century.",
+      "The Battle of Lanka from the story is one of the most famous bas-reliefs at Angkor Wat.",
+      "Hanuman is one of the best-loved characters and appears often in Khmer dance and art."
+    ],
+    "significance": "The great epic behind Khmer dance, shadow theatre, painting and temple carving.",
+    "tags": [
+      "Epic",
+      "Ramayana",
+      "Hanuman",
+      "Silver Pagoda",
+      "Phnom Penh",
+      "Lakhon Khol",
+      "Literature"
+    ],
+    "rating": 4.8,
+    "details": {
+      "type": "Literature",
+      "literaryForm": "Epic poem",
+      "writtenIn": "Khmer verse",
+      "notableWorks": [
+        "Reamker mural, Silver Pagoda, Phnom Penh",
+        "Battle of Lanka bas-relief, Angkor Wat",
+        "Lakhon Khol and Sbek Thom performances of the story"
+      ]
+    },
+    "khmer": {
+      "shortDescription": "រាមាយណៈ ជំនាន់ខ្មែរ៖ រឿងរបស់ព្រះរាម នាងសីតា និងមេទ័ពស្វាហនុមាន។",
+      "description": "រាមកេរ្តិ៍ «កេរ្តិ៍ឈ្មោះនៃព្រះរាម» ជារាមាយណៈឥណ្ឌាជំនាន់ខ្មែរ។ ព្រះរាមជួយសង្គ្រោះនាងសីតា ជាមហេសី ពីក្រុងរាពណ៍ ស្ដេចយក្ស ដោយមានជំនួយពីហនុមាន មេទ័ពស្វាស។ រឿងនេះត្រូវបានឆ្លាក់លើជញ្ជាំងអង្គរវត្ត គូរតាមថែវនៃវត្តព្រះកែវមរកត នៅភ្នំពេញ និងសម្ដែងជាល្ខោនខោល និងល្ខោនស្បែកធំ។ រាមកេរ្តិ៍ខ្មែរមានតួអង្គ និងគុណតម្លៃព្រះពុទ្ធសាសនាផ្ទាល់ខ្លួន ហើយមានច្បាប់សរសេរដែលនៅសល់ពីសតវត្សរ៍ទី១៦-១៧។",
+      "significance": "វីរកថាដ៏ធំ នៅពីក្រោយរបាំខ្មែរ ល្ខោនស្បែក គំនូរ និងចម្លាក់ប្រាសាទ។",
+      "funFacts": [
+        "គំនូររាមកេរ្តិ៍នៅវត្តព្រះកែវមរកត លាតសន្ធឹងជុំវិញថែវទីធ្លាទាំងមូល ហើយត្រូវបានគូរនៅដើមសតវត្សរ៍ទី២០។",
+        "សមរភូមិក្រុងលង្កា ក្នុងរឿងនេះ ជាចម្លាក់លៀនមួយដ៏ល្បីបំផុតនៅអង្គរវត្ត។",
+        "ហនុមាន ជាតួអង្គមួយដែលគេស្រឡាញ់ជាងគេ ហើយលេចឡើងជាញឹកញាប់ក្នុងរបាំ និងសិល្បៈខ្មែរ។"
+      ],
+      "historicalEra": "ចម្លាក់សម័យអង្គរ និងច្បាប់សរសេរខ្មែរពីសតវត្សរ៍ទី១៦–១៧",
+      "details": {
+        "type": "Literature",
+        "literaryForm": "វីរកថាជាកាព្យ",
+        "writtenIn": "កាព្យខ្មែរ",
+        "notableWorks": [
+          "គំនូររាមកេរ្តិ៍ នៅវត្តព្រះកែវមរកត ភ្នំពេញ",
+          "ចម្លាក់លៀនសមរភូមិក្រុងលង្កា នៅអង្គរវត្ត",
+          "ការសម្ដែងរឿងនេះជាល្ខោនខោល និងល្ខោនស្បែកធំ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sampeah",
+    "title": "Sampeah Greeting",
+    "khmerTitle": "ការសំពះ",
+    "category": "BELIEFS",
+    "shortDescription": "The Khmer greeting: palms pressed together like a lotus bud, held higher to show more respect.",
+    "description": "Instead of shaking hands, Cambodians greet each other with the sampeah: palms pressed together, fingers pointing up like a lotus bud, with a slight bow. The higher the hands are held, the more respect is shown. It is also used to say thank you, sorry and goodbye. Returning a sampeah is polite, and children learn early which level to use for friends, elders, parents and teachers, and monks.",
+    "historicalEra": "Ancient Khmer custom, used every day",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Sampeah.jpg",
+    "imageCredit": {
+      "author": "n ole",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sampeah.jpg"
+    },
+    "funFacts": [
+      "Hands at chest height greet friends and people of the same age; at the chin or mouth, older people and superiors.",
+      "Hands at the nose show respect to parents, grandparents and teachers, and at the eyebrows to monks and the King.",
+      "The highest sampeah, at the forehead, is for praying to the Buddha."
+    ],
+    "significance": "The everyday sign of respect and humility at the heart of Khmer manners.",
+    "tags": [
+      "Greeting",
+      "Etiquette",
+      "Respect",
+      "Daily life",
+      "Customs"
+    ],
+    "rating": 4.9,
+    "details": {
+      "type": "Customs",
+      "practiceType": "Greeting and sign of respect",
+      "whenPracticed": "Every day: hello, thank you, sorry and goodbye",
+      "meaning": "Respect and humility: the higher the hands, the greater the respect",
+      "howItsDone": [
+        "Press your palms together, fingers pointing up",
+        "Raise your hands to the right height for the person",
+        "Bow your head slightly",
+        "Lower your hands after the greeting is returned"
+      ]
+    },
+    "khmer": {
+      "shortDescription": "ការគោរពខ្មែរ៖ ប្រណម្យដៃដូចផ្កាឈូកកំពុងក្រពុំ ហើយលើកខ្ពស់ជាងមុន ដើម្បីបង្ហាញការគោរពកាន់តែច្រើន។",
+      "description": "ជំនួសឲ្យការចាប់ដៃ ប្រជាជនកម្ពុជាគោរពគ្នាដោយការសំពះ៖ ប្រណម្យបាតដៃ ម្រាមដៃចង្អុលឡើងលើដូចផ្កាឈូកក្រពុំ ព្រមទាំងឱនក្បាលបន្តិច។ ដៃលើកកាន់តែខ្ពស់ ការគោរពកាន់តែច្រើន។ គេក៏សំពះផងដែរ ដើម្បីអរគុណ សុំទោស និងលាគ្នា។ ការសំពះតបវិញជាការគួរសម ហើយកុមាររៀនតាំងពីតូច ថាត្រូវសំពះកម្រិតណា សម្រាប់មិត្តភក្តិ មនុស្សចាស់ ឪពុកម្ដាយ និងគ្រូ ព្រមទាំងព្រះសង្ឃ។",
+      "significance": "សញ្ញានៃការគោរព និងការបន្ទាបខ្លួនប្រចាំថ្ងៃ ដែលជាបេះដូងនៃសុជីវធម៌ខ្មែរ។",
+      "funFacts": [
+        "ដៃនៅកម្រិតទ្រូង សម្រាប់មិត្តភក្តិ និងមនុស្សវ័យដូចគ្នា ហើយនៅកម្រិតចង្កា ឬមាត់ សម្រាប់មនុស្សចាស់ និងថ្នាក់លើ។",
+        "ដៃនៅកម្រិតច្រមុះ សម្រាប់ឪពុកម្ដាយ ជីដូនជីតា និងគ្រូ ហើយនៅកម្រិតចិញ្ចើម សម្រាប់ព្រះសង្ឃ និងព្រះមហាក្សត្រ។",
+        "ការសំពះខ្ពស់បំផុត នៅកម្រិតថ្ងាស គឺសម្រាប់បួងសួងព្រះពុទ្ធ។"
+      ],
+      "historicalEra": "ទំនៀមទម្លាប់ខ្មែរបុរាណ ដែលប្រើរៀងរាល់ថ្ងៃ",
+      "details": {
+        "type": "Customs",
+        "practiceType": "ការគោរព និងសញ្ញានៃការគោរព",
+        "whenPracticed": "រៀងរាល់ថ្ងៃ៖ ជំរាបសួរ អរគុណ សុំទោស និងលាគ្នា",
+        "meaning": "ការគោរព និងការបន្ទាបខ្លួន៖ ដៃកាន់តែខ្ពស់ ការគោរពកាន់តែច្រើន",
+        "howItsDone": [
+          "ប្រណម្យបាតដៃ ម្រាមដៃចង្អុលឡើងលើ",
+          "លើកដៃឲ្យខ្ពស់សមនឹងមនុស្សដែលយើងគោរព",
+          "ឱនក្បាលបន្តិច",
+          "ទម្លាក់ដៃ ក្រោយពេលគេសំពះតបវិញ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "khmer_wedding",
+    "title": "Khmer Wedding",
+    "khmerTitle": "អាពាហ៍ពិពាហ៍ខ្មែរ",
+    "category": "BELIEFS",
+    "shortDescription": "A day of processions, blessings and outfit changes, ending with family tying red threads on the couple's wrists.",
+    "description": "A traditional Khmer wedding is a series of ceremonies, once spread over three days and now often held in one or two. It begins with the groom's procession bringing trays of fruit and gifts to the bride's home. Monks give blessings, and in a symbolic hair-cutting ceremony the couple are prepared for their new life. Candles are passed around them seven times, and in the knot-tying ceremony relatives tie red threads around their wrists with wishes for happiness. The bride and groom change into many silk outfits during the day, each one tied to a ceremony.",
+    "historicalEra": "Ancient Khmer tradition, still followed today",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Traditional_Khmer_wedding_dress.jpg/960px-Traditional_Khmer_wedding_dress.jpg",
+    "imageCredit": {
+      "author": "Ttee9898",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traditional_Khmer_wedding_dress.jpg"
+    },
+    "funFacts": [
+      "The photo shows the outfits worn for the knot-tying ceremony: the groom on the left and the bride on the right.",
+      "Wedding music played by a small ensemble guides each step of the ceremonies.",
+      "Guests usually give money in an envelope, which is written down so the couple can give back at the guest's own family events."
+    ],
+    "significance": "Joins two families as well as two people, with blessings from elders, monks and ancestors.",
+    "tags": [
+      "Wedding",
+      "Ceremony",
+      "Family",
+      "Silk",
+      "Customs",
+      "Blessing"
+    ],
+    "rating": 4.8,
+    "details": {
+      "type": "Customs",
+      "practiceType": "Life ceremony",
+      "whenPracticed": "Usually in the dry season, on a day chosen with an achar or fortune teller",
+      "meaning": "Unites two families and blesses the couple's new life together",
+      "howItsDone": [
+        "Groom's procession brings gifts to the bride's family",
+        "Monks chant blessings",
+        "Hair-cutting ceremony prepares the couple for a new life",
+        "Candles are passed around the couple seven times",
+        "Relatives tie red threads on the couple's wrists with good wishes"
+      ]
+    },
+    "khmer": {
+      "shortDescription": "មួយថ្ងៃពោរពេញដោយក្បួនដង្ហែ ពរជ័យ និងការប្ដូរសម្លៀកបំពាក់ ដែលបញ្ចប់ដោយក្រុមគ្រួសារចងអំបោះក្រហមលើដៃគូស្វាមីភរិយា។",
+      "description": "អាពាហ៍ពិពាហ៍ខ្មែរប្រពៃណី ជាពិធីជាបន្តបន្ទាប់ ដែលកាលពីមុនធ្វើរយៈពេលបីថ្ងៃ ហើយសព្វថ្ងៃច្រើនធ្វើតែមួយ ឬពីរថ្ងៃ។ វាចាប់ផ្ដើមដោយក្បួនហែជំនូនរបស់កូនកំលោះ យកផ្លែឈើ និងអំណោយជាច្រើនថាស ទៅផ្ទះកូនក្រមុំ។ ព្រះសង្ឃសូត្រមន្តប្រទានពរ ហើយក្នុងពិធីកាត់សក់ ប្ដីប្រពន្ធត្រូវបានរៀបចំសម្រាប់ជីវិតថ្មី។ ពពិលត្រូវបានបង្វិលជុំវិញពួកគេប្រាំពីរជុំ ហើយក្នុងពិធីសំពះផ្ទឹម ញាតិមិត្តចងអំបោះក្រហមលើកដៃពួកគេ ព្រមទាំងជូនពរឲ្យមានសុភមង្គល។ កូនកំលោះ និងកូនក្រមុំ ប្ដូរសម្លៀកបំពាក់សូត្រជាច្រើនឈុតក្នុងមួយថ្ងៃ ដែលឈុតនីមួយៗភ្ជាប់នឹងពិធីមួយ។",
+      "significance": "ភ្ជាប់គ្រួសារពីរ ក៏ដូចជាមនុស្សពីរនាក់ ដោយមានពរជ័យពីមនុស្សចាស់ ព្រះសង្ឃ និងដូនតា។",
+      "funFacts": [
+        "រូបថតបង្ហាញសម្លៀកបំពាក់សម្រាប់ពិធីចងដៃ៖ កូនកំលោះនៅខាងឆ្វេង និងកូនក្រមុំនៅខាងស្ដាំ។",
+        "ភ្លេងការ ដែលលេងដោយវង់ភ្លេងតូចមួយ នាំផ្លូវគ្រប់ដំណាក់កាលនៃពិធី។",
+        "ភ្ញៀវច្រើនតែជូនប្រាក់ក្នុងស្រោមសំបុត្រ ដែលត្រូវបានកត់ត្រាទុក ដើម្បីឲ្យប្ដីប្រពន្ធអាចតបវិញ នៅពេលភ្ញៀវមានពិធីក្នុងគ្រួសារ។"
+      ],
+      "historicalEra": "ប្រពៃណីខ្មែរបុរាណ ដែលនៅតែប្រតិបត្តិរហូតមកដល់សព្វថ្ងៃ",
+      "details": {
+        "type": "Customs",
+        "practiceType": "ពិធីជីវិត",
+        "whenPracticed": "ច្រើននៅរដូវប្រាំង នៅថ្ងៃដែលអាចារ្យ ឬគ្រូទាយជ្រើសរើស",
+        "meaning": "ភ្ជាប់គ្រួសារពីរ និងប្រទានពរដល់ជីវិតថ្មីរបស់ប្ដីប្រពន្ធ",
+        "howItsDone": [
+          "ក្បួនហែជំនូនរបស់កូនកំលោះ នាំអំណោយទៅជូនគ្រួសារកូនក្រមុំ",
+          "ព្រះសង្ឃសូត្រមន្តប្រទានពរ",
+          "ពិធីកាត់សក់ ត្រៀមប្ដីប្រពន្ធសម្រាប់ជីវិតថ្មី",
+          "បង្វិលពពិលជុំវិញប្ដីប្រពន្ធប្រាំពីរជុំ",
+          "ញាតិមិត្តចងអំបោះក្រហមលើកដៃប្ដីប្រពន្ធ ព្រមទាំងជូនពរ"
+        ]
+      }
+    }
+  },
+  {
+    "id": "neak_ta",
+    "title": "Neak Ta & Spirit Houses",
+    "khmerTitle": "អ្នកតា និងខ្ទមអ្នកតា",
+    "category": "BELIEFS",
+    "shortDescription": "Small shrines where Cambodians offer incense, fruit and water to the guardian spirits of the land.",
+    "description": "Long before Hinduism and Buddhism arrived, Khmer villagers honoured Neak Ta, the guardian spirits of a place: a village, a field, a mountain or a great tree. Their shrines, often small houses on a pillar, stand outside homes, shops, pagodas and offices. People bring incense, fruit, rice and water, ask for protection and luck, and tell the spirit about big family events. These beliefs live comfortably side by side with Buddhism.",
+    "historicalEra": "Pre-Angkorian animist beliefs, still alive today",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/The_spirit_house.jpg/960px-The_spirit_house.jpg",
+    "imageCredit": {
+      "author": "SOPHEAP92",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_spirit_house.jpg"
+    },
+    "funFacts": [
+      "Each village usually has its own Neak Ta, often thought of as a founding ancestor or a local hero.",
+      "New homes and businesses set up a spirit house so the spirit of the land will protect them.",
+      "Offerings are often renewed on holy days and before important events."
+    ],
+    "significance": "Shows the old bond between Khmer people and their land, older than the temples themselves.",
+    "tags": [
+      "Spirits",
+      "Shrine",
+      "Offerings",
+      "Beliefs",
+      "Animism",
+      "Pre-Angkorian"
+    ],
+    "rating": 4.7,
+    "details": {
+      "type": "Customs",
+      "practiceType": "Offerings to guardian spirits",
+      "whenPracticed": "Daily or on holy days, and before big family events",
+      "meaning": "Asking the guardian spirits of the land for protection and good fortune",
+      "howItsDone": [
+        "Light incense at the spirit house",
+        "Offer fruit, rice, water or flowers",
+        "Join your palms and ask for protection",
+        "Renew the offerings on holy days"
+      ]
+    },
+    "khmer": {
+      "shortDescription": "ខ្ទមតូចៗ ដែលប្រជាជនកម្ពុជាដុតធូប និងសែនផ្លែឈើ និងទឹក ដល់អ្នកតាអ្នករក្សាទឹកដី។",
+      "description": "យូរលង់មុនពេលសាសនាហិណ្ឌូ និងព្រះពុទ្ធសាសនាមកដល់ អ្នកភូមិខ្មែរបានគោរពអ្នកតា ដែលជាវិញ្ញាណអ្នករក្សាទីកន្លែងមួយ៖ ភូមិ វាលស្រែ ភ្នំ ឬដើមឈើធំ។ ខ្ទមរបស់អ្នកតា ច្រើនជាផ្ទះតូចៗលើសសរ ដែលមាននៅខាងក្រៅផ្ទះ ហាង វត្ត និងការិយាល័យ។ ប្រជាជននាំធូប ផ្លែឈើ បាយ និងទឹកមកសែន សុំការការពារ និងសំណាង ហើយប្រាប់អ្នកតាពីព្រឹត្តិការណ៍ធំៗក្នុងគ្រួសារ។ ជំនឿទាំងនេះរស់នៅយ៉ាងសុខដុមជាមួយព្រះពុទ្ធសាសនា។",
+      "significance": "បង្ហាញពីចំណងចាស់រវាងប្រជាជនខ្មែរ និងទឹកដីរបស់ខ្លួន ដែលចាស់ជាងប្រាសាទទៅទៀត។",
+      "funFacts": [
+        "ភូមិនីមួយៗតែងមានអ្នកតាផ្ទាល់ខ្លួន ដែលគេច្រើនគិតថាជាដូនតាអ្នកបង្កើតភូមិ ឬវីរបុរសក្នុងតំបន់។",
+        "ផ្ទះ និងអាជីវកម្មថ្មីៗ តែងសាងខ្ទមអ្នកតា ដើម្បីឲ្យវិញ្ញាណនៃទឹកដីការពារពួកគេ។",
+        "គេតែងប្ដូរគ្រឿងសែនថ្មីនៅថ្ងៃសីល និងមុនព្រឹត្តិការណ៍សំខាន់ៗ។"
+      ],
+      "historicalEra": "ជំនឿបុរាណលើវិញ្ញាណ មុនសម័យអង្គរ ដែលនៅតែមានរហូតមកដល់សព្វថ្ងៃ",
+      "details": {
+        "type": "Customs",
+        "practiceType": "ការសែនព្រេនដល់វិញ្ញាណអ្នករក្សា",
+        "whenPracticed": "រៀងរាល់ថ្ងៃ ឬនៅថ្ងៃសីល និងមុនព្រឹត្តិការណ៍ធំៗក្នុងគ្រួសារ",
+        "meaning": "សុំការការពារ និងសំណាងល្អ ពីវិញ្ញាណអ្នករក្សាទឹកដី",
+        "howItsDone": [
+          "ដុតធូបនៅខ្ទមអ្នកតា",
+          "សែនផ្លែឈើ បាយ ទឹក ឬផ្កា",
+          "ប្រណម្យដៃ ហើយសុំការការពារ",
+          "ប្ដូរគ្រឿងសែនថ្មីនៅថ្ងៃសីល"
+        ]
+      }
+    }
+  },
+  {
+    "id": "monks_pagoda",
+    "title": "Monks & Pagoda Life",
+    "khmerTitle": "ព្រះសង្ឃ និងជីវិតក្នុងវត្ត",
+    "category": "BELIEFS",
+    "shortDescription": "Saffron robes, morning alms rounds and the village pagoda at the centre of Khmer life.",
+    "description": "Theravada Buddhism has been the main religion of Cambodia since the end of the Angkor period, and it is the state religion today. Every village has its pagoda (wat), which is a place of worship, a school, a community hall and a home for monks. Each morning monks walk barefoot through the streets to receive food from families. Many young men become monks or novices for a time, to learn, to make merit for their parents and to gain a good education.",
+    "historicalEra": "Theravada Buddhism since the 13th–14th Century",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Monks_in_Cambodia.jpg/960px-Monks_in_Cambodia.jpg",
+    "imageCredit": {
+      "author": "Mark J. Sebastian",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monks_in_Cambodia.jpg"
+    },
+    "funFacts": [
+      "Cambodia has two Buddhist orders: the larger Mohanikay and the Thommayut.",
+      "Monks may not touch women, so a woman hands an offering to a monk by placing it near him or on a cloth.",
+      "Festivals such as Pchum Ben and Khmer New Year are celebrated largely at the pagoda."
+    ],
+    "significance": "The pagoda is the spiritual and social heart of every Khmer community.",
+    "tags": [
+      "Buddhism",
+      "Monks",
+      "Pagoda",
+      "Wat",
+      "Alms",
+      "Beliefs",
+      "Theravada"
+    ],
+    "rating": 4.8,
+    "details": {
+      "type": "Customs",
+      "practiceType": "Buddhist religious life",
+      "whenPracticed": "Every day, with special ceremonies on holy days and festivals",
+      "meaning": "Making merit, learning the Buddha's teaching, and caring for the community",
+      "howItsDone": [
+        "Monks walk the morning alms round to receive food",
+        "Families give food and receive a blessing",
+        "Young men may ordain as novices or monks for a time",
+        "The community gathers at the pagoda on holy days"
+      ]
+    },
+    "khmer": {
+      "shortDescription": "ចីវរពណ៌លឿង ការបិណ្ឌបាតពេលព្រឹក និងវត្តនៅកណ្ដាលជីវិតខ្មែរ។",
+      "description": "ព្រះពុទ្ធសាសនាថេរវាទ ជាសាសនាចម្បងរបស់កម្ពុជា តាំងពីចុងសម័យអង្គរ ហើយសព្វថ្ងៃជាសាសនារបស់រដ្ឋ។ ភូមិនីមួយៗមានវត្ត ដែលជាកន្លែងគោរពបូជា សាលារៀន សាលាសហគមន៍ និងជាលំនៅរបស់ព្រះសង្ឃ។ រៀងរាល់ព្រឹក ព្រះសង្ឃនិមន្តជើងទទេរតាមផ្លូវ ដើម្បីទទួលចង្ហាន់ពីក្រុមគ្រួសារ។ យុវជនជាច្រើនបួសជាសាមណេរ ឬភិក្ខុមួយរយៈ ដើម្បីរៀនសូត្រ ធ្វើបុណ្យឧទ្ទិសដល់ឪពុកម្ដាយ និងទទួលបានការអប់រំល្អ។",
+      "significance": "វត្តជាបេះដូងខាងវិញ្ញាណ និងសង្គមនៃសហគមន៍ខ្មែរគ្រប់ទីកន្លែង។",
+      "funFacts": [
+        "កម្ពុជាមាននិកាយព្រះពុទ្ធសាសនាពីរ៖ មហានិកាយ ដែលធំជាង និងធម្មយុត្តិកនិកាយ។",
+        "ព្រះសង្ឃមិនអាចប៉ះពាល់ស្ត្រីបានទេ ដូច្នេះស្ត្រីប្រគេនរបស់ ដោយដាក់វាក្បែរព្រះអង្គ ឬលើក្រណាត់។",
+        "ពិធីបុណ្យ ដូចជាភ្ជុំបិណ្ឌ និងចូលឆ្នាំខ្មែរ ត្រូវបានប្រារព្ធភាគច្រើននៅវត្ត។"
+      ],
+      "historicalEra": "ព្រះពុទ្ធសាសនាថេរវាទ តាំងពីសតវត្សរ៍ទី១៣–១៤",
+      "details": {
+        "type": "Customs",
+        "practiceType": "ជីវិតខាងសាសនាព្រះពុទ្ធ",
+        "whenPracticed": "រៀងរាល់ថ្ងៃ និងពិធីពិសេសនៅថ្ងៃសីល និងថ្ងៃបុណ្យ",
+        "meaning": "ការធ្វើបុណ្យ ការរៀនធម៌ព្រះពុទ្ធ និងការថែទាំសហគមន៍",
+        "howItsDone": [
+          "ព្រះសង្ឃនិមន្តបិណ្ឌបាតពេលព្រឹក ដើម្បីទទួលចង្ហាន់",
+          "ក្រុមគ្រួសារប្រគេនចង្ហាន់ ហើយទទួលពរ",
+          "យុវជនអាចបួសជាសាមណេរ ឬភិក្ខុមួយរយៈ",
+          "សហគមន៍ជួបជុំគ្នានៅវត្តនៅថ្ងៃសីល"
+        ]
+      }
+    }
+  }
+]

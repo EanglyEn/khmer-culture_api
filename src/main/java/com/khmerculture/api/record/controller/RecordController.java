@@ -42,6 +42,12 @@ public class RecordController {
         return recordService.search(new RecordSearch(q, category, province, limit, offset));
     }
 
+    /** One record picked at random, optionally from a single category. */
+    @GetMapping("/random")
+    public CultureRecord random(@RequestParam(required = false) Category category) {
+        return recordService.random(category);
+    }
+
     @GetMapping("/{id}")
     public CultureRecord get(@PathVariable long id) {
         return recordService.get(id);

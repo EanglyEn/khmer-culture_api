@@ -70,10 +70,17 @@ API, delete `culture.db`, and start it again.
 | --- | --- | --- |
 | GET | `/health` | Health check |
 | GET | `/api/v1/records` | List/search; supports `q`, `category`, `province`, `limit`, `offset` |
+| GET | `/api/v1/records/random` | One random record; optional `category` |
 | GET | `/api/v1/records/{id}` | Get one record |
 | POST | `/api/v1/records` | Create a record |
 | PUT | `/api/v1/records/{id}` | Replace a record |
 | DELETE | `/api/v1/records/{id}` | Delete a record |
+| GET | `/api/v1/categories` | Every category with its record count |
+| GET | `/api/v1/provinces` | Provinces in use with record counts, most first |
+| GET | `/api/v1/tags` | Tags in use with record counts, most first |
+
+The three browse routes return a list of `{ "name": "...", "count": 3 }`.
+`/records/random` returns `404` when no record matches.
 
 Categories: `festival`, `food`, `craft`, `dance`, `music`, `site`, `custom`,
 and `other`.
