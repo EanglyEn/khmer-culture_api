@@ -4,6 +4,7 @@ import com.fasterxml.jackson.databind.JsonNode;
 import com.khmerculture.api.common.NotFoundException;
 import com.khmerculture.api.item.model.CategorySummary;
 import com.khmerculture.api.item.model.ItemCategory;
+import com.khmerculture.api.item.model.ItemField;
 import com.khmerculture.api.item.model.ItemSearch;
 import com.khmerculture.api.item.repository.ItemRepository;
 import java.util.Arrays;
@@ -45,11 +46,12 @@ public class ItemService {
      */
     public void addAll(List<JsonNode> items) {
         for (JsonNode item : items) {
-            String id = item.path("id").asText("");
-            if (id.isBlank() || item.path("title").asText("").isBlank()) {
+            String id = ItemField.ID.textOf(item);
+            String title = ItemField.TITLE.textOf(item);
+            if (id == null || id.isBlank() || title == null || title.isBlank()) {
                 throw new IllegalArgumentException("Every item needs an id and a title: " + id);
             }
-            if (ItemCategory.find(item.path("category").asText(null)).isEmpty()) {
+            if (ItemCategory.find(ItemField.CATEGORY.textOf(item)).isEmpty()) {
                 throw new IllegalArgumentException("Item " + id + " has an unknown category");
             }
             repository.insert(item);

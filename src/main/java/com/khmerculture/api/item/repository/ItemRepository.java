@@ -3,6 +3,7 @@ package com.khmerculture.api.item.repository;
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.khmerculture.api.item.model.ItemField;
 import com.khmerculture.api.item.model.ItemSearch;
 import java.sql.ResultSet;
 import java.sql.SQLException;
@@ -74,11 +75,11 @@ public class ItemRepository {
     /** Adds an item after the existing ones. The caller has checked that it has an id, title and category. */
     public void insert(JsonNode item) {
         MapSqlParameterSource params = new MapSqlParameterSource()
-                .addValue("id", item.get("id").asText())
-                .addValue("category", item.get("category").asText())
-                .addValue("title", item.get("title").asText())
-                .addValue("khmerTitle", item.path("khmerTitle").asText(null))
-                .addValue("featured", item.path("isFeatured").asBoolean(false) ? 1 : 0)
+                .addValue("id", ItemField.ID.textOf(item))
+                .addValue("category", ItemField.CATEGORY.textOf(item))
+                .addValue("title", ItemField.TITLE.textOf(item))
+                .addValue("khmerTitle", ItemField.KHMER_TITLE.textOf(item))
+                .addValue("featured", ItemField.FEATURED.booleanOf(item) ? 1 : 0)
                 .addValue("data", writeJson(item));
         jdbc.update("""
                 INSERT INTO items (id, category, title, khmer_title, featured, position, data)
