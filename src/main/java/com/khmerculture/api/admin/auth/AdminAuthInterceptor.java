@@ -1,12 +1,15 @@
-package com.khmerculture.api.admin;
+package com.khmerculture.api.admin.auth;
 
+import com.khmerculture.api.admin.AdminProperties;
 import com.khmerculture.api.common.ApiError;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
+import java.util.Optional;
 import java.util.Set;
+import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
 import org.springframework.stereotype.Component;
@@ -15,18 +18,23 @@ import org.springframework.web.servlet.HandlerInterceptor;
 import tools.jackson.databind.ObjectMapper;
 
 @Component
-public class AdminKeyInterceptor implements HandlerInterceptor {
+public class AdminAuthInterceptor implements HandlerInterceptor {
 
-    public static final String HEADER = "X-Admin-Key";
+    public static final String KEY_HEADER = "X-Admin-Key";
     public static final String ADMIN_PATH = "/api/v1/admin";
+    public static final String LOGIN_PATH = ADMIN_PATH + "/login";
+    public static final String ADMIN_EMAIL_ATTRIBUTE = "adminEmail";
 
+    private static final String BEARER = "Bearer ";
     private static final Set<String> READ_METHODS = Set.of("GET", "HEAD", "OPTIONS");
 
     private final AdminProperties properties;
+    private final AdminAuthService authService;
     private final ObjectMapper objectMapper;
 
-    public AdminKeyInterceptor(AdminProperties properties, ObjectMapper objectMapper) {
+    public AdminAuthInterceptor(AdminProperties properties, AdminAuthService authService, ObjectMapper objectMapper) {
         this.properties = properties;
+        this.authService = authService;
         this.objectMapper = objectMapper;
     }
 
@@ -36,27 +44,33 @@ public class AdminKeyInterceptor implements HandlerInterceptor {
         if (CorsUtils.isPreFlightRequest(request) || !needsAdmin(request)) {
             return true;
         }
-        if (!properties.isConfigured()) {
-            return reject(response, HttpStatus.SERVICE_UNAVAILABLE,
-                    "Admin is not set up: start the API with ADMIN_API_KEY");
+        Optional<String> email = authService.emailForToken(bearerToken(request));
+        if (email.isPresent()) {
+            request.setAttribute(ADMIN_EMAIL_ATTRIBUTE, email.get());
+            return true;
         }
-        if (!matches(request.getHeader(HEADER))) {
-            return reject(response, HttpStatus.UNAUTHORIZED, "Missing or wrong " + HEADER);
+        if (keyMatches(request.getHeader(KEY_HEADER))) {
+            return true;
         }
-        return true;
+        return reject(response, "Sign in as an admin (session expired or missing)");
     }
 
-    static boolean isAdminPath(String path) {
-        return path.equals(ADMIN_PATH) || path.startsWith(ADMIN_PATH + "/");
+    static String bearerToken(HttpServletRequest request) {
+        String header = request.getHeader(HttpHeaders.AUTHORIZATION);
+        return header != null && header.startsWith(BEARER) ? header.substring(BEARER.length()).trim() : null;
     }
 
     private boolean needsAdmin(HttpServletRequest request) {
         String path = request.getRequestURI().substring(request.getContextPath().length());
-        return isAdminPath(path) || !READ_METHODS.contains(request.getMethod());
+        if (path.equals(LOGIN_PATH)) {
+            return false;
+        }
+        boolean adminPath = path.equals(ADMIN_PATH) || path.startsWith(ADMIN_PATH + "/");
+        return adminPath || !READ_METHODS.contains(request.getMethod());
     }
 
-    private boolean matches(String given) {
-        if (given == null) {
+    private boolean keyMatches(String given) {
+        if (given == null || !properties.isConfigured()) {
             return false;
         }
         return MessageDigest.isEqual(
@@ -64,8 +78,8 @@ public class AdminKeyInterceptor implements HandlerInterceptor {
                 properties.apiKey().getBytes(StandardCharsets.UTF_8));
     }
 
-    private boolean reject(HttpServletResponse response, HttpStatus status, String message) throws IOException {
-        response.setStatus(status.value());
+    private boolean reject(HttpServletResponse response, String message) throws IOException {
+        response.setStatus(HttpStatus.UNAUTHORIZED.value());
         response.setContentType(MediaType.APPLICATION_JSON_VALUE);
         response.setCharacterEncoding(StandardCharsets.UTF_8.name());
         objectMapper.writeValue(response.getOutputStream(), ApiError.of(message));

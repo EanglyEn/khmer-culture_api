@@ -1,14 +1,14 @@
 package com.khmerculture.api.admin;
 
+import com.khmerculture.api.admin.auth.AdminAuthInterceptor;
 import com.khmerculture.api.item.service.ItemService;
 import com.khmerculture.api.record.service.RecordService;
-import java.util.Map;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping(AdminKeyInterceptor.ADMIN_PATH)
+@RequestMapping(AdminAuthInterceptor.ADMIN_PATH)
 public class AdminController {
 
     private final ItemService itemService;
@@ -17,11 +17,6 @@ public class AdminController {
     public AdminController(ItemService itemService, RecordService recordService) {
         this.itemService = itemService;
         this.recordService = recordService;
-    }
-
-    @GetMapping("/session")
-    public Map<String, String> session() {
-        return Map.of("status", "ok");
     }
 
     @GetMapping("/summary")

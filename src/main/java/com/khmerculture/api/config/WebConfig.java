@@ -1,6 +1,6 @@
 package com.khmerculture.api.config;
 
-import com.khmerculture.api.admin.AdminKeyInterceptor;
+import com.khmerculture.api.admin.auth.AdminAuthInterceptor;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.servlet.config.annotation.CorsRegistry;
 import org.springframework.web.servlet.config.annotation.InterceptorRegistry;
@@ -10,16 +10,16 @@ import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 public class WebConfig implements WebMvcConfigurer {
 
     private final CorsProperties corsProperties;
-    private final AdminKeyInterceptor adminKeyInterceptor;
+    private final AdminAuthInterceptor adminAuthInterceptor;
 
-    public WebConfig(CorsProperties corsProperties, AdminKeyInterceptor adminKeyInterceptor) {
+    public WebConfig(CorsProperties corsProperties, AdminAuthInterceptor adminAuthInterceptor) {
         this.corsProperties = corsProperties;
-        this.adminKeyInterceptor = adminKeyInterceptor;
+        this.adminAuthInterceptor = adminAuthInterceptor;
     }
 
     @Override
     public void addInterceptors(InterceptorRegistry registry) {
-        registry.addInterceptor(adminKeyInterceptor).addPathPatterns("/api/**");
+        registry.addInterceptor(adminAuthInterceptor).addPathPatterns("/api/**");
     }
 
     @Override

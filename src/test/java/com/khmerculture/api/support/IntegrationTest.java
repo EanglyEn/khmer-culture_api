@@ -2,7 +2,7 @@ package com.khmerculture.api.support;
 
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 
-import com.khmerculture.api.admin.AdminKeyInterceptor;
+import com.khmerculture.api.admin.auth.AdminAuthInterceptor;
 import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.nio.file.Files;
@@ -47,7 +47,7 @@ public abstract class IntegrationTest {
 
         @Bean
         MockMvcBuilderCustomizer adminKeyOnEveryRequest() {
-            return builder -> builder.defaultRequest(get("/").header(AdminKeyInterceptor.HEADER, ADMIN_KEY));
+            return builder -> builder.defaultRequest(get("/").header(AdminAuthInterceptor.KEY_HEADER, ADMIN_KEY));
         }
     }
 }
