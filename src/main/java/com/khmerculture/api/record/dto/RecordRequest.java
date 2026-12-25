@@ -7,7 +7,6 @@ import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
 import java.util.List;
 
-/** JSON body for creating or replacing a record. */
 public record RecordRequest(
         @NotBlank @Size(max = 200) String title,
         @NotNull Category category,
@@ -15,7 +14,6 @@ public record RecordRequest(
         @Size(max = 100) String province,
         @Size(max = 50) List<@NotBlank @Size(max = 50) String> tags) {
 
-    /** Trims text, turns blank optional fields into null, and removes duplicate tags. */
     public RecordData toRecordData() {
         List<String> cleanTags = tags == null
                 ? List.of()

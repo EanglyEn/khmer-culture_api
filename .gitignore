@@ -4,3 +4,4 @@ culture.db-*
 *.iml
 .idea/
 .vscode/
+admin.local.properties

@@ -1,7 +1,8 @@
 package com.khmerculture.api.item.service;
 
-import com.fasterxml.jackson.databind.JsonNode;
+import com.khmerculture.api.common.ConflictException;
 import com.khmerculture.api.common.NotFoundException;
+import com.khmerculture.api.common.ValidationException;
 import com.khmerculture.api.item.model.CategorySummary;
 import com.khmerculture.api.item.model.ItemCategory;
 import com.khmerculture.api.item.model.ItemField;
@@ -12,16 +13,21 @@ import java.util.List;
 import java.util.Map;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
+import tools.jackson.databind.JsonNode;
+import tools.jackson.databind.node.ObjectNode;
 
-/** Use cases for the cultural items the apps show. */
 @Service
 @Transactional
 public class ItemService {
 
-    private final ItemRepository repository;
+    private static final String RESOURCE = "Item";
 
-    public ItemService(ItemRepository repository) {
+    private final ItemRepository repository;
+    private final ItemValidator validator;
+
+    public ItemService(ItemRepository repository, ItemValidator validator) {
         this.repository = repository;
+        this.validator = validator;
     }
 
     public List<JsonNode> search(ItemSearch search) {
@@ -29,10 +35,9 @@ public class ItemService {
     }
 
     public JsonNode get(String id) {
-        return repository.findById(id).orElseThrow(() -> new NotFoundException("Item", id));
+        return repository.findById(id).orElseThrow(() -> new NotFoundException(RESOURCE, id));
     }
 
-    /** Every category in the apps' order, with its item count (0 when it has none). */
     public List<CategorySummary> categories() {
         Map<String, Long> counts = repository.countByCategory();
         return Arrays.stream(ItemCategory.values())
@@ -40,25 +45,66 @@ public class ItemService {
                 .toList();
     }
 
-    /**
-     * Adds items in order. Each needs a text {@code id} and {@code title} and a known
-     * {@code category}; anything else is kept as given.
-     */
+    public JsonNode create(JsonNode item) {
+        ObjectNode valid = checked(item);
+        String id = ItemField.ID.textOf(valid);
+        if (repository.exists(id)) {
+            throw new ConflictException("Item " + id + " already exists");
+        }
+        repository.insert(valid);
+        return get(id);
+    }
+
+    public JsonNode replace(String id, JsonNode item) {
+        String bodyId = item != null && item.isObject() ? ItemField.ID.textOf(item) : null;
+        if (bodyId != null && !bodyId.equalsIgnoreCase(id)) {
+            throw new ValidationException(List.of("id: must match the address (" + id + "); create a new item to change it"));
+        }
+        JsonNode existing = get(id);
+        ObjectNode withId = item != null && item.isObject() ? ((ObjectNode) item).deepCopy() : null;
+        if (withId != null) {
+            withId.put(ItemField.ID.key(), ItemField.ID.textOf(existing));
+        }
+        ObjectNode valid = checked(withId);
+        repository.update(valid);
+        return get(id);
+    }
+
+    public void delete(String id) {
+        if (!repository.deleteById(id)) {
+            throw new NotFoundException(RESOURCE, id);
+        }
+    }
+
     public void addAll(List<JsonNode> items) {
         for (JsonNode item : items) {
-            String id = ItemField.ID.textOf(item);
-            String title = ItemField.TITLE.textOf(item);
-            if (id == null || id.isBlank() || title == null || title.isBlank()) {
-                throw new IllegalArgumentException("Every item needs an id and a title: " + id);
+            List<String> problems = validator.problems(item);
+            if (!problems.isEmpty()) {
+                throw new IllegalStateException("Item " + ItemField.ID.textOf(item) + " is not valid: " + problems);
             }
-            if (ItemCategory.find(ItemField.CATEGORY.textOf(item)).isEmpty()) {
-                throw new IllegalArgumentException("Item " + id + " has an unknown category");
-            }
-            repository.insert(item);
+            repository.insert(normalized((ObjectNode) item));
         }
+    }
+
+    public long count() {
+        return repository.countAll();
     }
 
     public boolean isEmpty() {
         return repository.countAll() == 0;
+    }
+
+    private ObjectNode checked(JsonNode item) {
+        List<String> problems = validator.problems(item);
+        if (!problems.isEmpty()) {
+            throw new ValidationException(problems);
+        }
+        return normalized(((ObjectNode) item).deepCopy());
+    }
+
+    private static ObjectNode normalized(ObjectNode item) {
+        ItemCategory.find(ItemField.CATEGORY.textOf(item))
+                .ifPresent(category -> item.put(ItemField.CATEGORY.key(), category.name()));
+        return item;
     }
 }

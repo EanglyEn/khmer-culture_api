@@ -3,10 +3,6 @@ package com.khmerculture.api.item.model;
 import java.util.Arrays;
 import java.util.Optional;
 
-/**
- * The ten groups of cultural items, the same as {@code CultureCategory} in the Android and
- * Flutter apps. Written in JSON by its constant name, e.g. {@code FINE_ARTS}.
- */
 public enum ItemCategory {
     ARCHITECTURE("Architectural Wonders", "ប្រាសាទ និងស្ថាបត្យកម្ម",
             "Ancient stone temples, royal palaces, and monumental Khmer architecture."),
@@ -51,7 +47,21 @@ public enum ItemCategory {
         return description;
     }
 
-    /** Finds a category by its name, ignoring case, e.g. "fine_arts". */
+    public DetailsType detailsType() {
+        return switch (this) {
+            case ARCHITECTURE -> DetailsType.ARCHITECTURE;
+            case DANCE -> DetailsType.DANCE;
+            case FINE_ARTS -> DetailsType.FINE_ARTS;
+            case CLOTHING -> DetailsType.CLOTHING;
+            case FESTIVALS -> DetailsType.FESTIVALS;
+            case CUISINE -> DetailsType.CUISINE;
+            case INSTRUMENTS -> DetailsType.INSTRUMENTS;
+            case MARTIAL_ARTS -> DetailsType.MARTIAL_ARTS;
+            case LITERATURE -> DetailsType.LITERATURE;
+            case BELIEFS -> DetailsType.CUSTOMS;
+        };
+    }
+
     public static Optional<ItemCategory> find(String key) {
         if (key == null) {
             return Optional.empty();

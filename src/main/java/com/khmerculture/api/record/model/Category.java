@@ -6,7 +6,6 @@ import java.util.Arrays;
 import java.util.Locale;
 import java.util.stream.Collectors;
 
-/** Kind of cultural heritage a record describes. Written as lowercase text in JSON and the database. */
 public enum Category {
     FESTIVAL,
     FOOD,

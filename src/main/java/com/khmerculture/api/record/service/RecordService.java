@@ -5,6 +5,7 @@ import com.khmerculture.api.common.PageResponse;
 import com.khmerculture.api.record.dto.RecordRequest;
 import com.khmerculture.api.record.model.Category;
 import com.khmerculture.api.record.model.CultureRecord;
+import com.khmerculture.api.record.model.ExploreItem;
 import com.khmerculture.api.record.model.NameCount;
 import com.khmerculture.api.record.model.RecordSearch;
 import com.khmerculture.api.record.repository.RecordRepository;
@@ -14,7 +15,6 @@ import java.util.Map;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-/** Use cases for cultural heritage records. */
 @Service
 @Transactional
 public class RecordService {
@@ -59,7 +59,6 @@ public class RecordService {
                 category == null ? "No records found" : "No records found in category '" + category + "'"));
     }
 
-    /** Counts for every category, so categories with no records show 0. */
     public List<NameCount> categoryCounts() {
         Map<String, Long> counts = repository.countByCategory();
         return Arrays.stream(Category.values())
@@ -73,6 +72,14 @@ public class RecordService {
 
     public List<NameCount> tagCounts() {
         return repository.countByTag();
+    }
+
+    public List<ExploreItem> exploreItems(RecordSearch search) {
+        return repository.search(search).stream().map(ExploreItem::from).toList();
+    }
+
+    public long count() {
+        return repository.countAll();
     }
 
     public boolean isEmpty() {

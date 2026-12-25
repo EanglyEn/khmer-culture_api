@@ -1,21 +1,24 @@
 package com.khmerculture.api.item.controller;
 
-import com.fasterxml.jackson.databind.JsonNode;
+import tools.jackson.databind.JsonNode;
 import com.khmerculture.api.item.model.CategorySummary;
 import com.khmerculture.api.item.model.ItemCategory;
 import com.khmerculture.api.item.model.ItemSearch;
 import com.khmerculture.api.item.service.ItemService;
+import java.net.URI;
 import java.util.List;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PutMapping;
+import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
 
-/**
- * The cultural items the Android and Flutter apps show, in the same JSON shape as the apps'
- * built-in data, so either app can use the response as is.
- */
 @RestController
 @RequestMapping("/api/v1/items")
 public class ItemController {
@@ -26,7 +29,6 @@ public class ItemController {
         this.itemService = itemService;
     }
 
-    /** All items in the apps' order, optionally filtered. Not paged: the apps load the whole list. */
     @GetMapping
     public List<JsonNode> list(
             @RequestParam(required = false) String q,
@@ -43,5 +45,26 @@ public class ItemController {
     @GetMapping("/{id}")
     public JsonNode get(@PathVariable String id) {
         return itemService.get(id);
+    }
+
+    @PostMapping
+    public ResponseEntity<JsonNode> create(@RequestBody JsonNode item) {
+        JsonNode created = itemService.create(item);
+        URI location = ServletUriComponentsBuilder.fromCurrentRequest()
+                .path("/{id}")
+                .buildAndExpand(created.get("id").asString())
+                .toUri();
+        return ResponseEntity.created(location).body(created);
+    }
+
+    @PutMapping("/{id}")
+    public JsonNode replace(@PathVariable String id, @RequestBody JsonNode item) {
+        return itemService.replace(id, item);
+    }
+
+    @DeleteMapping("/{id}")
+    public ResponseEntity<Void> delete(@PathVariable String id) {
+        itemService.delete(id);
+        return ResponseEntity.noContent().build();
     }
 }

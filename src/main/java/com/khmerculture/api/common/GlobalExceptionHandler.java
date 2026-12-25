@@ -16,7 +16,6 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
 import org.springframework.web.method.annotation.HandlerMethodValidationException;
 import org.springframework.web.method.annotation.MethodArgumentTypeMismatchException;
 
-/** Turns exceptions into {@link ApiError} JSON so every error response has the same shape. */
 @RestControllerAdvice
 public class GlobalExceptionHandler {
 
@@ -27,7 +26,16 @@ public class GlobalExceptionHandler {
         return respond(HttpStatus.NOT_FOUND, ApiError.of(ex.getMessage()));
     }
 
-    /** Invalid JSON body fields, for example a blank title. */
+    @ExceptionHandler(ConflictException.class)
+    public ResponseEntity<ApiError> handleConflict(ConflictException ex) {
+        return respond(HttpStatus.CONFLICT, ApiError.of(ex.getMessage()));
+    }
+
+    @ExceptionHandler(ValidationException.class)
+    public ResponseEntity<ApiError> handleValidation(ValidationException ex) {
+        return badRequest("Validation failed", ex.details());
+    }
+
     @ExceptionHandler(MethodArgumentNotValidException.class)
     public ResponseEntity<ApiError> handleInvalidBody(MethodArgumentNotValidException ex) {
         List<String> details = ex.getBindingResult().getFieldErrors().stream()
@@ -36,10 +44,9 @@ public class GlobalExceptionHandler {
         return badRequest("Validation failed", details);
     }
 
-    /** Invalid query parameters, for example {@code limit=500}. */
     @ExceptionHandler(HandlerMethodValidationException.class)
     public ResponseEntity<ApiError> handleInvalidParams(HandlerMethodValidationException ex) {
-        List<String> details = ex.getAllValidationResults().stream()
+        List<String> details = ex.getParameterValidationResults().stream()
                 .flatMap(result -> result.getResolvableErrors().stream()
                         .map(error -> result.getMethodParameter().getParameterName() + ": "
                                 + error.getDefaultMessage()))
@@ -47,7 +54,6 @@ public class GlobalExceptionHandler {
         return badRequest("Validation failed", details);
     }
 
-    /** A parameter of the wrong type, for example {@code category=sport} or a non-numeric id. */
     @ExceptionHandler(MethodArgumentTypeMismatchException.class)
     public ResponseEntity<ApiError> handleTypeMismatch(MethodArgumentTypeMismatchException ex) {
         String detail = ex.getName() + ": invalid value '" + ex.getValue() + "'";
@@ -60,7 +66,6 @@ public class GlobalExceptionHandler {
         return badRequest("Invalid request parameter", List.of(detail));
     }
 
-    /** A body that is not valid JSON, or holds a value such as an unknown category. */
     @ExceptionHandler(HttpMessageNotReadableException.class)
     public ResponseEntity<ApiError> handleUnreadable(HttpMessageNotReadableException ex) {
         String detail = ex.getMostSpecificCause() instanceof IllegalArgumentException cause
@@ -69,7 +74,6 @@ public class GlobalExceptionHandler {
         return badRequest("Invalid request body", List.of(detail));
     }
 
-    /** Everything else: Spring's own errors (unknown route, wrong method) keep their status; the rest are 500. */
     @ExceptionHandler(Exception.class)
     public ResponseEntity<ApiError> handleOther(Exception ex) {
         if (ex instanceof ErrorResponse response) {

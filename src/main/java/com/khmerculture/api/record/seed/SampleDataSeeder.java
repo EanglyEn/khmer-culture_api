@@ -1,7 +1,7 @@
 package com.khmerculture.api.record.seed;
 
-import com.fasterxml.jackson.core.type.TypeReference;
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.core.type.TypeReference;
+import tools.jackson.databind.ObjectMapper;
 import com.khmerculture.api.record.dto.RecordRequest;
 import com.khmerculture.api.record.service.RecordService;
 import java.io.IOException;
@@ -15,10 +15,6 @@ import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.core.io.ClassPathResource;
 import org.springframework.stereotype.Component;
 
-/**
- * Adds the records from {@value #SAMPLE_FILE} on startup when the database is empty.
- * Turn it off with {@code SEED_SAMPLE_DATA=false}.
- */
 @Component
 @ConditionalOnProperty(name = "app.seed-sample-data", havingValue = "true", matchIfMissing = true)
 public class SampleDataSeeder implements ApplicationRunner {

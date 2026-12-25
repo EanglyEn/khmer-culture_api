@@ -1,8 +1,8 @@
 package com.khmerculture.api.record.repository;
 
-import com.fasterxml.jackson.core.JsonProcessingException;
-import com.fasterxml.jackson.core.type.TypeReference;
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.core.JacksonException;
+import tools.jackson.core.type.TypeReference;
+import tools.jackson.databind.ObjectMapper;
 import com.khmerculture.api.record.model.Category;
 import com.khmerculture.api.record.model.CultureRecord;
 import com.khmerculture.api.record.model.NameCount;
@@ -19,7 +19,6 @@ import org.springframework.jdbc.core.namedparam.MapSqlParameterSource;
 import org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate;
 import org.springframework.stereotype.Repository;
 
-/** Reads and writes records in the SQLite {@code records} table. Tags are stored as a JSON array. */
 @Repository
 public class RecordRepository {
 
@@ -70,7 +69,6 @@ public class RecordRepository {
                 .findFirst();
     }
 
-    /** Record count per category value; categories with no records are absent. */
     public Map<String, Long> countByCategory() {
         Map<String, Long> counts = new HashMap<>();
         jdbc.query("SELECT category, COUNT(*) AS n FROM records GROUP BY category",
@@ -80,7 +78,6 @@ public class RecordRepository {
         return counts;
     }
 
-    /** Provinces ignoring case and blanks, most records first. */
     public List<NameCount> countByProvince() {
         return jdbc.query("""
                 SELECT MIN(TRIM(province)) AS name, COUNT(*) AS n
@@ -91,7 +88,6 @@ public class RecordRepository {
                 """, this::mapNameCount);
     }
 
-    /** Tags across all records (stored as JSON arrays), most records first. */
     public List<NameCount> countByTag() {
         return jdbc.query("""
                 SELECT tag.value AS name, COUNT(DISTINCT records.id) AS n
@@ -164,7 +160,7 @@ public class RecordRepository {
     private String writeTags(List<String> tags) {
         try {
             return objectMapper.writeValueAsString(tags);
-        } catch (JsonProcessingException e) {
+        } catch (JacksonException e) {
             throw new IllegalStateException("Could not convert tags to JSON", e);
         }
     }
@@ -175,12 +171,11 @@ public class RecordRepository {
         }
         try {
             return objectMapper.readValue(json, STRING_LIST);
-        } catch (JsonProcessingException e) {
+        } catch (JacksonException e) {
             throw new IllegalStateException("Stored tags are not valid JSON: " + json, e);
         }
     }
 
-    /** The WHERE clause and its parameters for a search, shared by the list and count queries. */
     private record Filter(String where, MapSqlParameterSource params) {
 
         static Filter from(RecordSearch search) {
@@ -205,7 +200,6 @@ public class RecordRepository {
             return new Filter(where.toString(), params);
         }
 
-        /** Makes %, _ and \ in user text match literally inside LIKE. */
         private static String escapeLike(String value) {
             return value.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_");
         }
