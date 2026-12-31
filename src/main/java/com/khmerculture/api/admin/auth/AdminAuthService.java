@@ -45,7 +45,7 @@ public class AdminAuthService {
     public LoginResult login(String email, String password) {
         String normalized = normalize(email);
         if (attempts.isBlocked(normalized)) {
-            throw new TooManyRequestsException("Too many wrong passwords. Try again in 15 minutes.");
+            throw new TooManyRequestsException("Too many attempts. Try again in 15 minutes.");
         }
         Optional<AdminUser> user = repository.findByEmail(normalized);
         String hash = user.map(AdminUser::passwordHash).orElse(unknownUserHash);
