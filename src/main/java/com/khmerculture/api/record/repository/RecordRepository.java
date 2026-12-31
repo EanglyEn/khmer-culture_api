@@ -10,7 +10,8 @@ import com.khmerculture.api.record.model.RecordData;
 import com.khmerculture.api.record.model.RecordSearch;
 import java.sql.ResultSet;
 import java.sql.SQLException;
-import java.time.Instant;
+import java.time.OffsetDateTime;
+import java.time.ZoneOffset;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -83,7 +84,7 @@ public class RecordRepository {
                 SELECT MIN(TRIM(province)) AS name, COUNT(*) AS n
                 FROM records
                 WHERE province IS NOT NULL AND TRIM(province) <> ''
-                GROUP BY TRIM(province) COLLATE NOCASE
+                GROUP BY LOWER(TRIM(province))
                 ORDER BY n DESC, name
                 """, this::mapNameCount);
     }
@@ -91,7 +92,7 @@ public class RecordRepository {
     public List<NameCount> countByTag() {
         return jdbc.query("""
                 SELECT tag.value AS name, COUNT(DISTINCT records.id) AS n
-                FROM records, json_each(records.tags) AS tag
+                FROM records, jsonb_array_elements_text(records.tags) AS tag(value)
                 GROUP BY tag.value
                 ORDER BY n DESC, name
                 """, this::mapNameCount);
@@ -102,13 +103,13 @@ public class RecordRepository {
     }
 
     public CultureRecord insert(RecordData data) {
-        String now = Instant.now().toString();
+        OffsetDateTime now = OffsetDateTime.now(ZoneOffset.UTC);
         MapSqlParameterSource params = fieldParams(data)
                 .addValue("createdAt", now)
                 .addValue("updatedAt", now);
         Long id = jdbc.queryForObject("""
                 INSERT INTO records (title, category, description, province, tags, created_at, updated_at)
-                VALUES (:title, :category, :description, :province, :tags, :createdAt, :updatedAt)
+                VALUES (:title, :category, :description, :province, CAST(:tags AS JSONB), :createdAt, :updatedAt)
                 RETURNING id
                 """, params, Long.class);
         return findById(id).orElseThrow();
@@ -116,12 +117,12 @@ public class RecordRepository {
 
     public Optional<CultureRecord> update(long id, RecordData data) {
         MapSqlParameterSource params = fieldParams(data)
-                .addValue("updatedAt", Instant.now().toString())
+                .addValue("updatedAt", OffsetDateTime.now(ZoneOffset.UTC))
                 .addValue("id", id);
         int updated = jdbc.update("""
                 UPDATE records
                 SET title = :title, category = :category, description = :description,
-                    province = :province, tags = :tags, updated_at = :updatedAt
+                    province = :province, tags = CAST(:tags AS JSONB), updated_at = :updatedAt
                 WHERE id = :id
                 """, params);
         return updated == 0 ? Optional.empty() : findById(id);
@@ -153,8 +154,8 @@ public class RecordRepository {
                 rs.getString("description"),
                 rs.getString("province"),
                 readTags(rs.getString("tags")),
-                Instant.parse(rs.getString("created_at")),
-                Instant.parse(rs.getString("updated_at")));
+                rs.getObject("created_at", OffsetDateTime.class).toInstant(),
+                rs.getObject("updated_at", OffsetDateTime.class).toInstant());
     }
 
     private String writeTags(List<String> tags) {
@@ -183,10 +184,10 @@ public class RecordRepository {
             MapSqlParameterSource params = new MapSqlParameterSource();
 
             if (search.query() != null) {
-                where.append(" AND (title LIKE :pattern ESCAPE '\\'"
-                        + " OR description LIKE :pattern ESCAPE '\\'"
-                        + " OR province LIKE :pattern ESCAPE '\\'"
-                        + " OR tags LIKE :pattern ESCAPE '\\')");
+                where.append(" AND (title ILIKE :pattern ESCAPE '\\'"
+                        + " OR description ILIKE :pattern ESCAPE '\\'"
+                        + " OR province ILIKE :pattern ESCAPE '\\'"
+                        + " OR tags::text ILIKE :pattern ESCAPE '\\')");
                 params.addValue("pattern", "%" + escapeLike(search.query()) + "%");
             }
             if (search.category() != null) {
@@ -194,7 +195,7 @@ public class RecordRepository {
                 params.addValue("category", search.category().value());
             }
             if (search.province() != null) {
-                where.append(" AND province = :province COLLATE NOCASE");
+                where.append(" AND LOWER(province) = LOWER(:province)");
                 params.addValue("province", search.province());
             }
             return new Filter(where.toString(), params);

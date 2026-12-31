@@ -5,9 +5,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 import com.khmerculture.api.record.dto.RecordRequest;
 import com.khmerculture.api.record.model.Category;
 import com.khmerculture.api.record.repository.RecordRepository;
-import com.khmerculture.api.support.IntegrationTest;
+import com.khmerculture.api.support.TestPostgres;
 import jakarta.validation.Validator;
-import java.nio.file.Path;
 import java.util.EnumSet;
 import java.util.List;
 import java.util.Set;
@@ -21,11 +20,9 @@ import org.springframework.test.context.DynamicPropertySource;
 @SpringBootTest
 class SampleDataSeederTest {
 
-    private static final Path DATABASE = IntegrationTest.newTempDatabase();
-
     @DynamicPropertySource
     static void seededDatabase(DynamicPropertyRegistry registry) {
-        registry.add("spring.datasource.url", () -> "jdbc:sqlite:" + DATABASE);
+        TestPostgres.useNewDatabase(registry);
         registry.add("app.seed-sample-data", () -> "true");
     }
 

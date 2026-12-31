@@ -11,6 +11,7 @@ import com.khmerculture.api.item.repository.ItemRepository;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Map;
+import org.springframework.dao.DuplicateKeyException;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import tools.jackson.databind.JsonNode;
@@ -51,7 +52,11 @@ public class ItemService {
         if (repository.exists(id)) {
             throw new ConflictException("Item " + id + " already exists");
         }
-        repository.insert(valid);
+        try {
+            repository.insert(valid);
+        } catch (DuplicateKeyException e) {
+            throw new ConflictException("Item " + id + " already exists");
+        }
         return get(id);
     }
 

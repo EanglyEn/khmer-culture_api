@@ -30,8 +30,8 @@ public class ItemRepository {
         StringBuilder where = new StringBuilder(" WHERE 1 = 1");
         MapSqlParameterSource params = new MapSqlParameterSource();
         if (search.query() != null) {
-            where.append(" AND (title LIKE :pattern ESCAPE '\\' OR khmer_title LIKE :pattern ESCAPE '\\'"
-                    + " OR data LIKE :pattern ESCAPE '\\')");
+            where.append(" AND (title ILIKE :pattern ESCAPE '\\' OR khmer_title ILIKE :pattern ESCAPE '\\'"
+                    + " OR data::text ILIKE :pattern ESCAPE '\\')");
             params.addValue("pattern", "%" + escapeLike(search.query()) + "%");
         }
         if (search.category() != null) {
@@ -40,13 +40,13 @@ public class ItemRepository {
         }
         if (search.featured() != null) {
             where.append(" AND featured = :featured");
-            params.addValue("featured", search.featured() ? 1 : 0);
+            params.addValue("featured", search.featured());
         }
-        return jdbc.query("SELECT data FROM items" + where + " ORDER BY position", params, this::mapData);
+        return jdbc.query("SELECT data FROM items" + where + " ORDER BY position, id", params, this::mapData);
     }
 
     public Optional<JsonNode> findById(String id) {
-        return jdbc.query("SELECT data FROM items WHERE id = :id", new MapSqlParameterSource("id", id), this::mapData)
+        return jdbc.query("SELECT data FROM items WHERE id = LOWER(:id)", new MapSqlParameterSource("id", id), this::mapData)
                 .stream()
                 .findFirst();
     }
@@ -66,7 +66,7 @@ public class ItemRepository {
     }
 
     public boolean exists(String id) {
-        Long count = jdbc.queryForObject("SELECT COUNT(*) FROM items WHERE id = :id",
+        Long count = jdbc.queryForObject("SELECT COUNT(*) FROM items WHERE id = LOWER(:id)",
                 new MapSqlParameterSource("id", id), Long.class);
         return count != null && count > 0;
     }
@@ -75,20 +75,20 @@ public class ItemRepository {
         jdbc.update("""
                 UPDATE items
                 SET category = :category, title = :title, khmer_title = :khmerTitle,
-                    featured = :featured, data = :data
-                WHERE id = :id
+                    featured = :featured, data = CAST(:data AS JSON)
+                WHERE id = LOWER(:id)
                 """, fieldParams(item));
     }
 
     public boolean deleteById(String id) {
-        return jdbc.update("DELETE FROM items WHERE id = :id", new MapSqlParameterSource("id", id)) > 0;
+        return jdbc.update("DELETE FROM items WHERE id = LOWER(:id)", new MapSqlParameterSource("id", id)) > 0;
     }
 
     public void insert(JsonNode item) {
         jdbc.update("""
                 INSERT INTO items (id, category, title, khmer_title, featured, position, data)
                 VALUES (:id, :category, :title, :khmerTitle, :featured,
-                        (SELECT COALESCE(MAX(position), 0) + 1 FROM items), :data)
+                        (SELECT COALESCE(MAX(position), 0) + 1 FROM items), CAST(:data AS JSON))
                 """, fieldParams(item));
     }
 
@@ -98,7 +98,7 @@ public class ItemRepository {
                 .addValue("category", ItemField.CATEGORY.textOf(item))
                 .addValue("title", ItemField.TITLE.textOf(item))
                 .addValue("khmerTitle", ItemField.KHMER_TITLE.textOf(item))
-                .addValue("featured", ItemField.FEATURED.booleanOf(item) ? 1 : 0)
+                .addValue("featured", ItemField.FEATURED.booleanOf(item))
                 .addValue("data", writeJson(item));
     }
 

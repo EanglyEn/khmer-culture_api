@@ -1,6 +1,8 @@
 package com.khmerculture.api.admin.auth;
 
 import java.time.Instant;
+import java.time.OffsetDateTime;
+import java.time.ZoneOffset;
 import java.util.Optional;
 import org.springframework.jdbc.core.namedparam.MapSqlParameterSource;
 import org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate;
@@ -30,7 +32,7 @@ public class AdminAccountRepository {
                 """, new MapSqlParameterSource()
                 .addValue("email", email)
                 .addValue("hash", passwordHash)
-                .addValue("now", Instant.now().toEpochMilli()));
+                .addValue("now", OffsetDateTime.now(ZoneOffset.UTC)));
     }
 
     public void createSession(String tokenHash, long userId, Instant expiresAt) {
@@ -40,7 +42,7 @@ public class AdminAccountRepository {
                 """, new MapSqlParameterSource()
                 .addValue("token", tokenHash)
                 .addValue("userId", userId)
-                .addValue("expiresAt", expiresAt.toEpochMilli()));
+                .addValue("expiresAt", expiresAt.atOffset(ZoneOffset.UTC)));
     }
 
     public Optional<String> findSessionEmail(String tokenHash, Instant now) {
@@ -49,7 +51,7 @@ public class AdminAccountRepository {
                         WHERE s.token_hash = :token AND s.expires_at > :now
                         """, new MapSqlParameterSource()
                         .addValue("token", tokenHash)
-                        .addValue("now", now.toEpochMilli()),
+                        .addValue("now", now.atOffset(ZoneOffset.UTC)),
                         (rs, row) -> rs.getString("email"))
                 .stream()
                 .findFirst();
@@ -61,6 +63,6 @@ public class AdminAccountRepository {
 
     public void deleteExpiredSessions(Instant now) {
         jdbc.update("DELETE FROM admin_sessions WHERE expires_at <= :now",
-                new MapSqlParameterSource("now", now.toEpochMilli()));
+                new MapSqlParameterSource("now", now.atOffset(ZoneOffset.UTC)));
     }
 }

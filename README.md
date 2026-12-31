@@ -2,23 +2,40 @@
 
 A Java 17 and Spring Boot REST API for Khmer cultural heritage records. It
 stores festivals, food, crafts, dance, music, sites, customs, and other records
-in SQLite.
+in PostgreSQL.
 
 ## Run locally
 
-Install Java 17+ and Maven 3.6.3+, then run:
+Install Java 17+ and PostgreSQL 18 (Maven is not needed; the wrapper downloads it). Create the database once, using your own
+password:
 
-```bash
-mvn spring-boot:run
+```sql
+CREATE ROLE khmer_culture LOGIN PASSWORD 'your-password';
+CREATE DATABASE khmer_culture OWNER khmer_culture;
 ```
 
-The API listens at `http://localhost:8080`. The SQLite database is created as
-`culture.db` in the project directory.
+Put the password in `admin.local.properties` in the project directory (ignored by git), or set
+`DATABASE_PASSWORD`:
 
-Run the tests with:
+```properties
+spring.datasource.password=your-password
+```
+
+Then run:
 
 ```bash
-mvn test
+./mvnw spring-boot:run
+```
+
+On Windows, use `.\mvnw` instead of `./mvnw`.
+
+The API listens at `http://localhost:8080` and creates its tables on startup.
+
+Run the tests with the command below. They start their own temporary PostgreSQL, so they need no
+database setup:
+
+```bash
+./mvnw test
 ```
 
 ## Project structure
@@ -50,7 +67,9 @@ Tests mirror the same packages under `src/test/java`.
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `DATABASE_URL` | `jdbc:sqlite:./culture.db` | JDBC URL for the SQLite database |
+| `DATABASE_URL` | `jdbc:postgresql://localhost:5432/khmer_culture` | JDBC URL for the PostgreSQL database |
+| `DATABASE_USERNAME` | `khmer_culture` | Database user |
+| `DATABASE_PASSWORD` | (empty) | Database password |
 | `CORS_ORIGINS` | `http://localhost:3000,http://localhost:5173` | Comma-separated frontend origins |
 | `SEED_SAMPLE_DATA` | `true` | Add sample records when the database is empty |
 
@@ -62,7 +81,7 @@ cover every category, for example Khmer New Year, Fish Amok, Hol silk, Apsara
 dance, Chapei Dang Veng, and Angkor Wat, and their tags include the Khmer name.
 A database that already has records is left unchanged. To start with an empty
 database instead, set `SEED_SAMPLE_DATA=false`. To reload the samples, stop the
-API, delete `culture.db`, and start it again.
+API, run `TRUNCATE records RESTART IDENTITY;` in the database, and start it again.
 
 ## Routes
 
